@@ -1,0 +1,102 @@
+{
+  "_about": "Maps each theme and section heading to subdomains of the MIT AI Risk Repository Domain Taxonomy (https://airisk.mit.edu/risks, CC BY 4.0). Lookup order for an entry: its ### heading, then its ## heading, then the theme default. Regulatory and legal entries take the code of the harm they address.",
+  "subdomains": {
+    "1.1": "Unfair discrimination and misrepresentation",
+    "1.2": "Exposure to toxic content",
+    "1.3": "Unequal performance across groups",
+    "2.1": "Compromise of privacy by obtaining, leaking or correctly inferring sensitive information",
+    "2.2": "AI system security vulnerabilities and attacks",
+    "3.1": "False or misleading information",
+    "3.2": "Pollution of information ecosystem and loss of consensus reality",
+    "4.1": "Disinformation, surveillance, and influence at scale",
+    "4.2": "Cyberattacks, weapons development or use and mass harm",
+    "4.3": "Fraud, scams, and targeted manipulation",
+    "5.1": "Overreliance and unsafe use",
+    "5.2": "Loss of human agency and autonomy",
+    "6.1": "Power centralization and unfair distribution of benefits",
+    "6.2": "Increased inequality and decline in employment quality",
+    "6.3": "Economic and cultural devaluation of human effort",
+    "6.4": "Competitive dynamics",
+    "6.5": "Governance failure",
+    "6.6": "Environmental harm",
+    "7.1": "AI pursuing its own goals in conflict with human goals or values",
+    "7.2": "AI possessing dangerous capabilities",
+    "7.3": "Lack of capability or robustness",
+    "7.4": "Lack of transparency or interpretability",
+    "7.5": "AI welfare and rights",
+    "7.6": "Multi-agent risks"
+  },
+  "themes": {
+    "01-ai-psychosis": {"default": ["5.1", "3.1"]},
+    "02-parasocial-attachment": {"default": ["5.1"]},
+    "03-relationship-breakdown": {"default": ["5.1", "5.2"]},
+    "04-self-harm-suicide": {"default": ["1.2", "5.1"]},
+    "05-ai-addiction": {"default": ["5.1", "5.2"]},
+    "06-identity-derealization": {"default": ["5.1", "5.2"]},
+    "07-manipulation-deception": {
+      "default": ["5.2"],
+      "headings": {
+        "Deception Capabilities in LLMs": ["7.1"],
+        "Alignment Faking and Strategic Deception": ["7.1"],
+        "Emotional Manipulation by AI Companions": ["5.1", "5.2"],
+        "AI Persuasion and Influence": ["4.1", "5.2"],
+        "Sycophancy and Echo Chamber Effects": ["5.1", "3.2"],
+        "False Memory Implantation": ["3.1", "5.2"],
+        "Emotional Dependency and Parasocial Relationships": ["5.1"],
+        "Hallucinations and Misinformation Trust": ["3.1", "5.1"],
+        "AI Companion-Related Teen Deaths and Lawsuits": ["1.2", "5.1"],
+        "ChatGPT Gaslighting and Psychosis Cases": ["5.1", "3.1"],
+        "AI Romance Scams": ["4.3"],
+        "Social Engineering and Security Incidents": ["4.3", "2.2"],
+        "Data Privacy Exploitation": ["2.1"],
+        "Mental Health and Loneliness": ["5.1"]
+      }
+    },
+    "08-youth-harms": {
+      "default": ["1.2", "5.1"],
+      "headings": {
+        "Addiction and Dependency Cases": ["5.1"],
+        "Dangerous Advice Incidents": ["1.2", "3.1"]
+      }
+    },
+    "09-grief-exploitation": {"default": ["5.1", "4.3"]},
+    "10-social-isolation": {"default": ["5.1", "5.2"]},
+    "11-sexual-romantic-harms": {
+      "default": ["5.1", "1.2"],
+      "headings": {
+        "AI-Induced Sexual Harassment": ["1.2"],
+        "AI-Generated Child Sexual Abuse Material (CSAM)": ["1.2", "4.3"],
+        "Deepfakes and Image-Based Sexual Abuse": ["4.3"],
+        "High-Profile Deepfake Incidents": ["4.3"],
+        "Sextortion and Minors": ["4.3"],
+        "Sextortion Tragedies": ["4.3"],
+        "Minors and AI Exploitation": ["1.2", "4.3"],
+        "Privacy and Data Security": ["2.1"],
+        "Data Breaches and Exploitation": ["2.1"],
+        "Regulatory and Legal Developments": ["4.3", "1.2"]
+      }
+    },
+    "12-radicalization": {"default": ["1.2", "4.1", "3.2"]},
+    "13-litigation-regulation": {"default": ["5.1", "1.2"]},
+    "14-medical-health-advice": {
+      "default": ["3.1", "5.1"],
+      "headings": {
+        "Robustness, Hallucination and Disinformation": ["3.1", "7.3"],
+        "AI Therapy and Mental Health Chatbots": ["5.1", "1.2"],
+        "Eating Disorders": ["1.2", "3.1"]
+      }
+    },
+    "15-agentic-ai-harms": {
+      "default": ["5.2", "7.3"],
+      "headings": {
+        "Agent Harm and Computer-Use Safety Benchmarks": ["7.2", "7.3"],
+        "Prompt Injection and Agent Hijacking": ["2.2"],
+        "Dark Patterns and Manipulation of Agents": ["2.2", "4.3"],
+        "Scheming, Sabotage and Agentic Misalignment": ["7.1"],
+        "Coding Agent Operational Failures": ["7.3"],
+        "Memory, Privacy and Companion Agents": ["2.1", "5.1"],
+        "Voice Agents and Fraud": ["4.3"]
+      }
+    }
+  }
+}

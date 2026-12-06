@@ -2,8 +2,16 @@
 """Extract research entries from markdown files into CSV format."""
 import re
 import csv
+import json
 import os
 from pathlib import Path
+
+FIELDNAMES = ['topic', 'title', 'oneline', 'source', 'url', 'mit_subdomain']
+
+# Theme and heading -> MIT AI Risk Repository subdomain codes
+MIT_MAP = json.loads(
+    (Path(__file__).parent / 'mit_taxonomy.json').read_text(encoding='utf-8')
+)['themes']
 
 def extract_topic_from_filename(filename):
     """Convert filename like '01-ai-psychosis.md' to 'AI Psychosis'."""
@@ -24,7 +32,15 @@ def parse_md_file(filepath):
         content = f.read()
 
     topic = extract_topic_from_filename(os.path.basename(filepath))
+    theme_map = MIT_MAP.get(Path(filepath).stem, {})
+    headings_map = theme_map.get('headings', {})
+    default_codes = theme_map.get('default', [])
     entries = []
+    h2 = h3 = ''
+    current_codes = default_codes
+
+    def codes_for(h2, h3):
+        return headings_map.get(h3) or headings_map.get(h2) or default_codes
 
     # Find all bullet points (lines starting with -)
     # Pattern matches: - description **Reference:** or **Source:** ... [Link](url) or [Source Name](url)
@@ -44,8 +60,14 @@ def parse_md_file(filepath):
                 entry_text = ' '.join(current_entry)
                 parsed = parse_entry(entry_text, topic)
                 if parsed:
+                    parsed['mit_subdomain'] = '; '.join(current_codes)
                     entries.append(parsed)
             current_entry = [line[2:]]  # Remove '- ' prefix
+            current_codes = codes_for(h2, h3)
+        elif line.startswith('## '):
+            h2, h3 = line[3:].strip(), ''
+        elif line.startswith('### '):
+            h3 = line[4:].strip()
         elif current_entry and line.strip() and not line.startswith('#'):
             current_entry.append(line.strip())
 
@@ -54,6 +76,7 @@ def parse_md_file(filepath):
         entry_text = ' '.join(current_entry)
         parsed = parse_entry(entry_text, topic)
         if parsed:
+            parsed['mit_subdomain'] = '; '.join(current_codes)
             entries.append(parsed)
 
     return entries
@@ -151,7 +174,7 @@ def process_all_files(research_dir):
             csv_path = research_path / csv_filename
 
             with open(csv_path, 'w', newline='', encoding='utf-8') as f:
-                writer = csv.DictWriter(f, fieldnames=['topic', 'title', 'oneline', 'source', 'url'])
+                writer = csv.DictWriter(f, fieldnames=FIELDNAMES)
                 writer.writeheader()
                 writer.writerows(entries)
 
@@ -161,7 +184,7 @@ def process_all_files(research_dir):
 
     (research_path / 'all.md').write_text('\n'.join(all_md), encoding='utf-8')
     with open(research_path / 'all.csv', 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=['topic', 'title', 'oneline', 'source', 'url'])
+        writer = csv.DictWriter(f, fieldnames=FIELDNAMES)
         writer.writeheader()
         writer.writerows(all_entries)
     print(f"  -> Created all.md and all.csv with {len(all_entries)} entries")

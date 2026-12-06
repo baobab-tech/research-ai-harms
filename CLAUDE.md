@@ -7,6 +7,7 @@ Research collection on documented harms from LLMs and AI chatbots to users. Publ
 - `docs/research/NN-topic.md`: one file per theme, the source of truth. Edit these by hand or with agents.
 - `docs/research/NN-topic.csv`, `all.md`, `all.csv`: generated. Never edit; regenerate.
 - `docs/research/extract_to_csv.py`: parses the numbered MD files and writes every generated file.
+- `docs/research/mit_taxonomy.json`: maps each theme and `##`/`###` heading to MIT AI Risk Repository subdomain codes, written to the `mit_subdomain` CSV column. When you add or rename a heading, add it here if the theme default code does not fit.
 - `docs/arxiv-api.md`, `docs/openalex-api.md`: API notes for finding papers.
 - `README.md`: theme list grouped by category, methodology, last update date.
 

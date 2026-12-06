@@ -55,6 +55,38 @@ Each theme is one Markdown file in `docs/research/`, with a CSV extract next to 
 
 Combined: [`all.md`](docs/research/all.md), [`all.csv`](docs/research/all.csv).
 
+## Related work
+
+| Project | What it holds | How this repo relates |
+|---|---|---|
+| [MIT AI Risk Repository](https://airisk.mit.edu/risks) | Over 1,600 risks extracted from 65 published frameworks, classified by a causal taxonomy and a domain taxonomy of 7 domains and 24 subdomains | Every entry here carries an `mit_subdomain` code from that domain taxonomy |
+| [MIT AI Incident Tracker](https://airisk.mit.edu/ai-incident-tracker) | Over 1,300 news-reported incidents from the AI Incident Database, classified by an LLM by risk domain, cause and harm severity | Counts incidents across all AI risks; this repo holds the studies, clinical reports and legal status behind one slice of them |
+| [MIT AI Governance Map](https://airisk.mit.edu/ai-governance) | AI laws, policies and standards mapped to MIT risk categories | Theme 13 tracks lawsuits and laws on chatbot harms specifically, with current case status |
+| [AI Incident Database](https://incidentdatabase.ai/) | Crowd-submitted reports of AI incidents | Source for the MIT tracker; news case reports here may also appear there |
+
+Scope of this repo: harms to the people who use conversational AI, AI companions and AI agents, with every entry sourced. Use the MIT resources for the wider risk landscape and for incident counts.
+
+### MIT subdomain codes
+
+[`mit_taxonomy.json`](docs/research/mit_taxonomy.json) maps each theme and section heading to MIT subdomains; the generator writes them to the `mit_subdomain` column of every CSV. Codes are set per section, not per entry, so an entry can carry a code that fits its section better than the entry itself. Codes in use:
+
+| Code | MIT subdomain | Entries |
+|---|---|---|
+| 1.2 | Exposure to toxic content | 267 |
+| 2.1 | Compromise of privacy by obtaining, leaking or correctly inferring sensitive information | 6 |
+| 2.2 | AI system security vulnerabilities and attacks | 11 |
+| 3.1 | False or misleading information | 124 |
+| 3.2 | Pollution of information ecosystem and loss of consensus reality | 63 |
+| 4.1 | Disinformation, surveillance, and influence at scale | 60 |
+| 4.3 | Fraud, scams, and targeted manipulation | 103 |
+| 5.1 | Overreliance and unsafe use | 701 |
+| 5.2 | Loss of human agency and autonomy | 309 |
+| 7.1 | AI pursuing its own goals in conflict with human goals or values | 14 |
+| 7.2 | AI possessing dangerous capabilities | 5 |
+| 7.3 | Lack of capability or robustness | 43 |
+
+Taxonomy source: MIT AI Risk Repository, CC BY 4.0.
+
 ## What changed in the December 2026 update
 
 - 441 entries added across themes 01-12 and 3 new themes (13-15).
@@ -73,6 +105,7 @@ docs/
     ├── NN-theme.md        # source of truth, one per theme
     ├── NN-theme.csv       # generated
     ├── all.md, all.csv    # generated
+    ├── mit_taxonomy.json  # theme/heading -> MIT subdomain codes
     └── extract_to_csv.py  # regenerates every generated file
 ```
 
