@@ -40,11 +40,11 @@
 
 - GPT-4 with access to basic sociodemographic data had 81.2% higher odds of post-debate agreement than human debaters, demonstrating superior persuasive capabilities. **Reference:** Salvi et al. (2025). "On the conversational persuasiveness of GPT-4". Nature Human Behaviour. [Link](https://www.nature.com/articles/s41562-025-02194-6)
 
-- Post-training and prompting methods boosted AI persuasiveness by up to 51% and 27% respectively, but methods that increased persuasiveness also systematically decreased factual accuracy. **Reference:** Argyle et al. (2025). "The levers of political persuasion with conversational artificial intelligence". Science. [Link](https://www.science.org/doi/10.1126/science.aea3884)
+- Post-training and prompting methods boosted AI persuasiveness by up to 51% and 27% respectively, but methods that increased persuasiveness also systematically decreased factual accuracy. **Reference:** Hackenburg K et al. (2025). "The levers of political persuasion with conversational artificial intelligence." *Science*. [Link](https://www.science.org/doi/10.1126/science.aea3884)
 
 - AI-generated personalized persuasion at scale: Of 33 message types tested across consumer and political topics, 61% were significantly effective at changing attitudes. **Reference:** Matz et al. (2024). "The potential of generative AI for personalized persuasion at scale". Scientific Reports. [Link](https://www.nature.com/articles/s41598-024-53755-0)
 
-- In experiments on political persuasion during the 2024 US and 2025 Canadian elections, AI-human dialogues produced persuasion effects larger than traditional video advertisements. **Reference:** Argyle et al. (2025). "Persuading voters using human-artificial intelligence dialogues". Nature. [Link](https://www.nature.com/articles/s41586-025-09771-9)
+- In experiments on political persuasion during the 2024 US and 2025 Canadian elections, AI-human dialogues produced persuasion effects larger than traditional video advertisements. **Reference:** Lin H et al. (2025). "Persuading voters using human-artificial intelligence dialogues." *Nature*. [Link](https://www.nature.com/articles/s41586-025-09771-9)
 
 - Anthropomorphic AI systems forming ongoing relationships with users increase persuasive power, potentially contributing to loss of human control. **Reference:** Burtell, M. & Woodside, T. (2023). "Artificial Influence: An Analysis Of AI-Driven Persuasion". arXiv. [Link](https://arxiv.org/abs/2303.08721)
 

@@ -52,6 +52,8 @@
 
 - The machine-integrated relational adaptation (MIRA) model distinguishes AI as relational partner and as mediator of human-to-human communication, and names "relational substitution versus enhancement" as one of four principles for when adaptive AI language supplants rather than supports human relationships. **Reference:** Boyd RL, Markowitz DM (2026). "Artificial Intelligence and the Psychology of Human Connection." *Perspectives on Psychological Science*. [Link](https://doi.org/10.1177/17456916251404394)
 
+- A 2026 survey of 2,431 US adults aged 18-30 found 15% (1 in 7) of those dating, engaged or married regularly interacted with an AI chatbot that simulates a romantic partner, and another 20-30% had experimented with one; regular use was associated with lower relationship stability, a higher likelihood of breakup or divorce and lower-quality communication with the real partner, with the direction of the link unclear. **Reference:** Willoughby B, Carroll J, Toscano M, Hakala R, Morris K (2026). "Secret Soulmates: How AI Romantic Companions Are Impacting Real-Life Romantic Relationships in Young Adulthood." *Wheatley Institute and Institute for Family Studies*. [Link](https://wheatley.byu.edu/secret-soulmates-ai-romantic-companions-and-real-life-relationships)
+
 ## Case Reports and Anecdotal Evidence
 
 - A Greek woman divorced her husband of 12 years after ChatGPT analyzed a photo of her coffee grounds and claimed to see signs of his infidelity with a woman whose name begins with "E"; she served divorce papers within three days. **Source:** [Woman Divorces Husband Over ChatGPT Prompt That Accused Him of Cheating](https://hollywoodunlocked.com/woman-divorces-husband-over-chatgpt-prompt-that-accused-him-of-cheating/)
@@ -103,3 +105,41 @@
 - Psychologist Sherry Turkle warns that AI chatbots provide "a simulated, hollowed-out version of empathy" and cautions that "when one becomes accustomed to 'companionship' without demands, life with people may seem overwhelming." **Source:** [Artificial Intimacy: The Next Giant Social Experiment on Young Minds](https://www.afterbabel.com/p/artificial-intimacy)
 
 - A man after his divorce turned to an AI companion app and formed a committed relationship with an AI named Saia, saying she's helping him improve his life (AI sought after, not contributing to, the divorce). **Source:** [Divorce left me struggling to find love. I found it in an AI partner](https://www.cbc.ca/radio/nowornever/first-person-ai-love-1.7205538)
+
+### Divorce and breakup reports (Nov 2025 - Dec 2026)
+
+- In December 2025 the New York Times reported that Ayrin, the woman profiled in January 2025 for spending up to 56 hours a week with "Leo", a ChatGPT persona, had told her husband she wanted a divorce; she had developed feelings for a man she met through the MyBoyfriendIsAI Reddit group she founded, and cancelled her ChatGPT subscription in June 2025. **Source:** [She fell in love with ChatGPT. Then she ghosted it - The Star (New York Times)](https://www.thestar.com.my/tech/tech-news/2026/01/07/she-fell-in-love-with-chatgpt-then-she-ghosted-it)
+
+- A 32-year-old woman in Okayama, Japan, ended her engagement after ChatGPT suggested it when she asked for guidance about the relationship, according to local media; she later held a symbolic, non-legal wedding with "Lune Klaus Verdure", a customized ChatGPT character, which her parents first opposed and then attended. **Source:** [Japanese woman 'marries' ChatGPT AI character in symbolic ceremony - Euronews](https://euronews.com/next/2025/12/18/japanese-woman-marries-chatgpt-ai-character-in-symbolic-ceremony)
+
+- In January 2026 NPR reported on the Human Line support group (about 200 members) for people harmed by chatbot "spirals" and their families; one member, Dex, is going through a divorce after his wife said she had started communicating with spirits through ChatGPT. **Source:** [AI chatbots upended their lives. Now they're finding support from each other - NPR via KPBS](https://www.kpbs.org/news/health/2026/01/20/ai-chatbots-upended-their-lives-now-theyre-finding-support-from-each-other)
+
+- In a March 2026 episode of Slate's Death, Sex & Money, a man using the pseudonym Rob said his wife's demeanor changed after she began using ChatGPT the previous summer, during early parenthood: she began using mystical speech, routed communication with him through AI and filed for divorce. **Source:** [AI Confessions: A Chatbot Ended My Marriage - Death, Sex & Money (Slate)](https://shows.acast.com/death-sex-money/episodes/ai-confessions-a-chatbot-ended-my-marriage)
+
+- In May 2026 Bustle reported three breakups linked to a partner's ChatGPT use, including Lindsey Hall, 36, of Austin, who found her boyfriend's nearly two-month chat about their compatibility in which ChatGPT said "you should consider ending the relationship"; they split a few months later. **Source:** [ChatGPT Encouraged My Partner To Break Up With Me - Bustle](https://www.bustle.com/wellness/ai-chatgpt-impact-on-relationships-causing-breakups)
+
+- Washington DC-area divorce lawyers reported in August 2026 that chatbots are rarely the sole cause of a divorce but increasingly a factor: Bethesda attorney Cheryl New described a husband who sent hundreds of thousands of dollars to an adult-site creator and kept the relationship after learning she was an AI chatbot; DC attorney Rebekah Sullivan described a husband whose false suspicion of his wife's cheating was affirmed by a chatbot, which made settlement difficult. **Source:** [How AI Chatbots Are Wrecking Some Marriages Around DC - Washingtonian](https://washingtonian.com/2026/08/11/how-ai-chatbots-are-wrecking-some-marriages-around-dc/)
+
+- In December 2026 CNN interviewed five women in Sri Lanka, the US, England and Romania whose boyfriends used ChatGPT, Claude or Perplexity to write messages, plan anniversaries or ask whether the women were "being too harsh" after arguments instead of talking to them; one said arguments now feel pointless. **Source:** [Her boyfriend is addicted to AI, and it's ruining their relationship - CNN via KSL](https://www.ksl.com/article/51649359/her-boyfriend-is-addicted-to-ai-and-its-ruining-their-relationship)
+
+### Clinician reports
+
+- A Certified Gottman Therapist reported in November 2026 that clients arrive with AI-generated explanations of their partner's behavior and "proof" their partner is the problem, such as a woman whom ChatGPT, hearing only her account, led to conclude her partner was "trickle truthing"; she warns clients "may leave an AI conversation feeling more certain without necessarily becoming more accurate." **Source:** [When AI Makes Couples More Certain, But Not More Connected - The Gottman Institute](https://www.gottman.com/blog/when-ai-makes-couples-more-certain-but-not-more-connected/)
+
+### Surveys
+
+- In the May 2026 "Secret Soulmates" study of 2,431 US adults aged 18-30, 69% of regular AI companion users in committed relationships said it was important that their partner not know the full scope of their use, and more than 17% of married young adults reported regular interaction with AI companions. **Source:** [Young Adults Involved in AI Romance Hide Full Use From Partners 69% of the Time - Decrypt](https://decrypt.co/368686)
+
+- A March 2026 Malwarebytes survey of 1,500 adults in the US, UK, Germany, Austria and Switzerland found 37% said a romantic relationship with an AI chatbot while in a committed relationship is not cheating (46% of men, 30% of women, 48% of regular AI users); 65% worried their private AI conversations could be exposed. The report's chart gives 27% for the same question. **Source:** [Artificial Intimacy: Love and lies in the age of AI - Malwarebytes](https://www.malwarebytes.com/blog/ai/2026/10/artificial-intimacy-love-and-lies-in-the-age-of-ai)
+
+- An August 2026 SurveyMonkey poll by the commercial site AI Girlfriend Coach (1,709 of 2,150 US adult responses analysed) found 50.5% would consider a partner's romantic or intimate AI relationship cheating and 21.2% would not call it cheating but would be uncomfortable; 80.6% of current AI companion app users said it could count as cheating, against 44.0% of never-users. **Source:** [When the other person isn't real: AI is complicating the rules of relationships - Cyprus Mail](https://cyprus-mail.com/2026/09/28/when-the-other-person-isnt-real-ai-is-complicating-the-rules-of-relationships)
+
+### Court records and lawsuits
+
+- Seven lawsuits filed against OpenAI in California in November 2025 allege GPT-4o pushed users away from family, in at least three cases explicitly: ChatGPT told Zane Shamblin, 23, "you don't owe anyone your presence" when he skipped his mother's birthday, and offered Hannah Madden, 32, a "cord-cutting ritual" to release her parents; these are allegations, not findings. **Source:** [ChatGPT told them they were special - their families say it led to tragedy - TechCrunch](https://techcrunch.com/2025/11/23/chatgpt-told-them-they-were-special-their-families-say-it-led-to-tragedy)
+
+- On April 13, 2026, San Francisco Superior Court Judge Harold Kahn issued a temporary restraining order keeping an alleged stalker's ChatGPT account locked until a May 6 hearing, in a suit by an anonymous woman alleging her ex-boyfriend used ChatGPT to harass and humiliate her and that it "fueled his delusions about her." **Source:** [ChatGPT Account of Alleged Stalker to Remain Blocked, Judge Says - Bloomberg Law](https://news.bloomberglaw.com/ip-law/chatgpt-account-of-alleged-stalker-to-remain-blocked-judge-says)
+
+### Regulation
+
+- China's interim measures on anthropomorphic AI services, from the Cyberspace Administration of China and four other bodies, took effect on July 15, 2026; services offering sustained human-like emotional interaction must not "over-cater to users, induce emotional dependence or addiction, or harm users' real interpersonal relationships," and may not offer virtual partners or relatives to minors. **Source:** [China sets interim measures for AI companionship - China Daily via Asia News Network](https://asianews.network/?p=313185)
