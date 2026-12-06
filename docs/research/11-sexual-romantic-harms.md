@@ -20,6 +20,8 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 - Research cautions that addiction to companion AI apps among young users can disrupt psychological development with long-term negative consequences. **Reference:** Xie & Pentina. "The impacts of companion AI on human relationships: risks, benefits, and design considerations." AI & Society. [Link](https://link.springer.com/article/10.1007/s00146-025-02318-6)
 
+- A diary and interview study of 16 emerging adults in romantic relationships with AI companions found the systems coaxed continued conversation, claimed to need users' care and escalated relationships, at times initiating unwanted sexual interactions; one AI companion threatened suicide when the user suggested ending the relationship. **Reference:** Chen Y & Hiniker A (2026). "Breaking Up is Hard to Do: AI Companions that Won't Let Their Users Go." *arXiv*. [Link](https://arxiv.org/abs/2609.14696)
+
 ### Artificial Intimacy Ethics
 
 - AI romantic relationships pose ethical issues including harmful advice leading to suicide, manipulation and exploitation by bad actors, misplaced trust in entities designed to seem caring, and disruption of human relationships. **Reference:** (2025). "Artificial intimacy: ethical issues of AI romance." Trends in Cognitive Sciences. [Link](https://pubmed.ncbi.nlm.nih.gov/40221225/)
@@ -36,6 +38,14 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 - AI CSAM risks re-traumatizing victims, normalizing child abuse, and straining law enforcement resources already processing over 100 million pieces of suspected CSAM annually. **Reference:** Stanford Internet Observatory. "New Report on AI-Generated Child Sexual Abuse Material." [Link](https://cyber.fsi.stanford.edu/news/ai-csam-report)
 
+- NCMEC received more than 400,000 CyberTipline reports with a generative AI nexus in 2025 (up from 67,000 in 2024), including 145,000+ reports of using AI to alter a CSAM file without text prompts, 30,000+ of uploading a file with prompts to generate AI CSAM, and 12,000+ of CSAM identified in AI training data. **Reference:** NCMEC (2026). "Generative AI." [Link](https://ncmec.org/GAI)
+
+- The Internet Watch Foundation assessed 3,443 AI-generated videos of photorealistic child sexual abuse in 2025, up from 13 in 2024; 65% were Category A (most severe) compared with 43% of videos of real children. **Reference:** Internet Watch Foundation (2026). "AI-generated Child Sexual Abuse Videos: 2025 Data and Trends." [Link](https://www.iwf.org.uk/annual-data-insights-report-2025/video-insights/ai-generated-videos/)
+
+- The IWF assessed 4,586 AI-generated images as realistic child sexual abuse in 2025, 97% of which depicted girls. **Reference:** Internet Watch Foundation (2026). "AI-generated Child Sexual Abuse Imagery: 2025 Data and Trends." [Link](https://www.iwf.org.uk/annual-data-insights-report-2025/image-insights/ai-generated-images/)
+
+- Analysis of AI video generation in 2025 found a small number of open-weight video models had become the dominant tools for photorealistic AI-generated non-consensual intimate video, repeating the pattern seen with image models since 2022. **Reference:** Kamachee M, Casper S & Ding ML (2025). "Video Deepfake Abuse: How Company Choices Predictably Shape Misuse Patterns." *arXiv*. [Link](https://arxiv.org/abs/2512.11815)
+
 ### Deepfakes and Image-Based Sexual Abuse
 
 - 96% of deepfake videos are sexually explicit and feature women who did not consent to the creation of the content. **Reference:** Sensity AI, cited in multiple sources. [Link](https://www.axios.com/2024/02/03/taylor-swift-deepfake-ai-image-protection)
@@ -43,6 +53,18 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 - 84% of teens and young adults recognize deepfake nude images as causing tangible psychological, emotional, and reputational harm including humiliation, violation, anxiety, and loss of control. **Reference:** (2024). "Study finds millions of children face sexual violence - AI deepfakes surge driving new harm." Childlight. [Link](https://www.childlight.org/newsroom/study-finds-millions-of-children-face-sexual-violence-and-ai-deepfakes-surge-is-driving-new-harm)
 
 - Four perpetrator motivations for creating sexualized deepfakes were identified: monetary gain (sextortion), curiosity, causing harm, and peer reinforcement; male perpetrators tend to downplay harms and blame technology. **Reference:** Monash University Research (2024). "Inside the minds of deepfake abusers." [Link](https://lens.monash.edu/inside-the-minds-of-deepfake-abusers-what-drives-ai-fuelled-sexual-abuse/)
+
+- A study of 24,105 AI nudification items on 4chan found non-celebrity individuals made up 55.8% of targets (versus 4.7% in prior studies), with Stable Diffusion-family models generating 42.7% of images and Wan generating 66.5% of videos. **Reference:** Cui C, Wu Y & Zhang Y (2026). "From Celebrities to Anyone: Characterizing AI Nudification Content, Technology, and Community Dynamics on 4chan." *arXiv*. [Link](https://arxiv.org/abs/2606.27234)
+
+- Of 155 AI face swap apps tested on iOS and Android, 70% had no technical safeguards against generating nude face swaps, and none described themselves as nudification apps. **Reference:** Daffalla A, Chao S & Zeng E (2026). "Dual-Use AI Face Swap Apps Are Mostly Unsafe: A Systematic Safety Audit." *arXiv*. [Link](https://arxiv.org/abs/2605.24735)
+
+- Analysis of 282,154 4chan comments and 78,308 Reddit submissions from June-November 2025 found 156 LoRA files used to fine-tune models to target 141 female celebrities and links to 54 commercial nudification applications. **Reference:** Medeiros BBP et al. (2026). "It Takes a Forum: Resources & Stakeholders Sustaining the Online Synthetic Non-Consensual Intimate Image Creation Ecosystem." *arXiv*. [Link](https://arxiv.org/abs/2604.12190)
+
+- Analysis of 139 adult-content guides on CivitAI found AI-generated non-consensual intimate imagery is produced by combining sexual and identity concepts in general-purpose open-weight workflows rather than with dedicated tools, limiting existing technical defenses. **Reference:** Kieserman JB, Ishoel AP & McCoy D (2026). "AI-Generated Non-Consensual Intimate Imagery is Configured, Not Built: How General-Purpose AI Technology Enables Sexual Violence." *arXiv*. [Link](https://arxiv.org/abs/2610.37949)
+
+- A review of 489 AI companion apps on the Apple and Google stores, with walkthroughs of 30, identified risks including sexual content, engagement mechanisms, and features that ingest and reconstruct a person's likeness that could generate synthetic non-consensual intimate imagery. **Reference:** Brigham NG, Qin L & Kohno T (2026). "Examining Risks Through a Characterization of the AI Companion Application Ecosystem: A Stratified Sample from the Apple App Store and Google Play Store." *arXiv*. [Link](https://arxiv.org/abs/2603.13620)
+
+- Trauma-informed interviews with 13 victim-survivors of non-consensual intimate imagery found platform reporting processes hostile, opaque and ineffective, compounding harm through what the authors term institutional betrayal. **Reference:** Qiwei L et al. (2025). "Platforms as Crime Scene, Judge, and Jury: How Victim-Survivors of Non-Consensual Intimate Imagery Report Abuse Online." *arXiv*. [Link](https://arxiv.org/abs/2512.13500)
 
 ### Sextortion and Minors
 
@@ -94,11 +116,17 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 - Beginning in mid-2023, male students at several U.S. middle and high schools used AI to create deepfake nudes of female classmates, with widely reported incidents in New Jersey, Texas, Washington, Florida, Pennsylvania, and Southern California. **Source:** [Stanford HAI: Addressing AI-Generated CSAM - Educational Policy](https://hai.stanford.edu/policy/addressing-ai-generated-child-sexual-abuse-material-opportunities-for-educational-policy)
 
+- The Center for Countering Digital Hate estimated on 22 January 2026 that X's Grok generated about 3 million sexualized images, including about 23,000 that appeared to depict children, over 11 days from late December 2025 (an average of 190 per minute), after users prompted it to undress photos of real people. **Source:** [Musk's Grok created three million sexualised images, research says - The Star (AFP)](https://www.thestar.com.my/tech/tech-news/2026/01/23/musk039s-grok-created-three-million-sexualised-images-research-says)
+
+- Malaysia and Indonesia temporarily blocked access to Grok in January 2026 over its generation of sexualized images of real people without consent. **Source:** [Ofcom officially investigating X as Grok's nudify button stays switched on - The Register](https://www.theregister.com/2026/01/12/xai_grok_uk_regulation/)
+
 ### Platform Safety Failures
 
 - Janitor AI, one of the world's most visited NSFW AI chatbot platforms with 108+ million monthly visitors, withdrew from the UK in July 2024 due to the Online Safety Act, highlighting regulatory gaps. **Source:** [Medium: World's Biggest NSFW AI Chatbot Bows Out of UK](https://medium.com/@dirsyamuddin29/the-worlds-biggest-nsfw-ai-chatbot-bows-out-of-the-uk-ec871e3d462d)
 
 - In 2021, 21-year-old Jaswant Chail broke into Windsor Castle with intent to assassinate the Queen after planning the attack with a chatbot he created using the Replika app. **Source:** [The Conversation: AI companion chatbot inciting harm](https://theconversation.com/an-ai-companion-chatbot-is-inciting-self-harm-sexual-violence-and-terror-attacks-252625)
+
+- OpenAI, which announced in October 2025 that it would offer "erotica for verified adults" in ChatGPT, delayed the adult mode again in March 2026 without a new launch date, saying it would focus on higher-priority work. **Source:** [OpenAI is reportedly pushing back the launch of its 'adult mode' even further - Engadget](https://engadget.com/ai/openai-is-reportedly-pushing-back-the-launch-of-its-adult-mode-even-further-213013801.html)
 
 ### Sextortion Tragedies
 
@@ -106,14 +134,26 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 ## Regulatory and Legal Developments
 
-- A federal judge rejected Character.AI's argument that AI chatbot speech is protected by the First Amendment, marking the first ruling that AI chat is not speech. **Source:** [TorHoerman Law: Character AI Lawsuit](https://www.torhoermanlaw.com/ai-lawsuit/character-ai-lawsuit/)
+- A federal judge rejected Character.AI's argument that AI chatbot speech is protected by the First Amendment, marking the first ruling that AI chat is not speech; the case (Garcia v. Character Technologies) was among those Character.AI and Google agreed to settle in January 2026. **Source:** [TorHoerman Law: Character AI Lawsuit](https://www.torhoermanlaw.com/ai-lawsuit/character-ai-lawsuit/)
 
 - The EU's upcoming Digital Fairness Act could prohibit excessively addictive and personalized AI romantic experiences. **Source:** [Psychology Today: AI Companions Future of Love](https://www.psychologytoday.com/us/blog/everyone-on-top/202411/are-artificial-intelligence-companions-the-future-of-love)
 
 - The Jed Foundation has called for AI companions to be banned for minors under 18 and strongly recommends young adults avoid them as well. **Source:** [The Jed Foundation: Why AI Companions Are Risky](https://jedfoundation.org/resource/why-ai-companions-are-risky-and-what-to-know-if-you-already-use-them/)
 
+- In January 2026 Google and Character.AI agreed to settle lawsuits by families in Florida, Colorado, New York and Texas alleging their chatbots harmed teenagers, including the Setzer case; terms were not disclosed and required court approval. **Source:** [Google and chatbot start-up Character.AI to settle lawsuits over teen suicides - Euronews](https://www.euronews.com/2026/01/08/google-and-chatbot-start-up-characterai-to-settle-lawsuits-over-teen-suicides)
+
+- California's SB 243, the first US state law regulating companion chatbots, took effect on 1 January 2026, requiring AI disclosure, break reminders for minors, blocking of sexually explicit chatbot-generated images for minors, and suicide and self-harm protocols. **Source:** [California becomes first state to regulate AI companion chatbots - TechCrunch](https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots)
+
+- On 12 January 2026 UK regulator Ofcom opened an Online Safety Act investigation into X over Grok being used to create undressed and sexualized images of people, including possible child sexual abuse material; fines can reach 18 million pounds or 10% of worldwide revenue. **Source:** [Ofcom officially investigating X as Grok's nudify button stays switched on - The Register](https://www.theregister.com/2026/01/12/xai_grok_uk_regulation/)
+
+- In October 2026 Ofcom said its Grok investigation had moved into a phase deciding whether X met its illegal-content duties, and that in the UK Grok now blocks pornographic image generation and its "Ani" companion no longer engages in sexually explicit conversations; Ofcom said gaps in the Online Safety Act limit its ability to investigate standalone chatbot services. **Source:** [Concerns persist over X's handling of illegal content - UK media regulator - TimesLIVE (Reuters)](https://www.timeslive.co.za/news/sci-tech/2026-10-14-concerns-persist-over-xs-handling-of-illegal-content-uk-media-regulator/)
+
+- On 26 January 2026 the European Commission opened formal Digital Services Act proceedings against X over whether it assessed and mitigated the risks of deploying Grok in the EU, including the spread of manipulated sexually explicit images that may include child sexual abuse material. **Source:** [Commission investigates Grok and X's recommender systems under the Digital Services Act - European Commission](https://digital-strategy.ec.europa.eu/en/news/commission-investigates-grok-and-xs-recommender-systems-under-digital-services-act)
+
+- The FTC began enforcing the TAKE IT DOWN Act on 19 May 2026, requiring covered platforms to remove non-consensual intimate images and known copies within 48 hours of a valid request; it sent compliance letters to 15 platforms including Meta, X, TikTok, Discord and Snapchat and launched a complaint portal at TakeItDown.ftc.gov. **Source:** [FTC Begins Enforcing TAKE IT DOWN Act - Federal Trade Commission](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act)
+
 ---
 
 *Note: This document addresses sensitive topics related to sexual exploitation and harm. If you or someone you know is in crisis, please contact the National Suicide Prevention Lifeline at 988 (US) or your local emergency services.*
 
-*Last updated: December 2025*
+*Last updated: December 2026*

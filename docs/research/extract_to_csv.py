@@ -136,12 +136,12 @@ def parse_entry(text, topic):
     }
 
 def process_all_files(research_dir):
-    """Process all MD files except all.md."""
+    """Write one CSV per numbered MD file, plus all.md and all.csv."""
     research_path = Path(research_dir)
 
-    for md_file in sorted(research_path.glob('*.md')):
-        if md_file.name == 'all.md':
-            continue
+    all_entries = []
+    all_md = []
+    for md_file in sorted(research_path.glob('[0-9]*.md')):
 
         print(f"Processing: {md_file.name}")
         entries = parse_md_file(md_file)
@@ -156,6 +156,15 @@ def process_all_files(research_dir):
                 writer.writerows(entries)
 
             print(f"  -> Created {csv_filename} with {len(entries)} entries")
+        all_entries.extend(entries)
+        all_md.append(md_file.read_text(encoding='utf-8').rstrip('\n') + '\n')
+
+    (research_path / 'all.md').write_text('\n'.join(all_md), encoding='utf-8')
+    with open(research_path / 'all.csv', 'w', newline='', encoding='utf-8') as f:
+        writer = csv.DictWriter(f, fieldnames=['topic', 'title', 'oneline', 'source', 'url'])
+        writer.writeheader()
+        writer.writerows(all_entries)
+    print(f"  -> Created all.md and all.csv with {len(all_entries)} entries")
 
 if __name__ == '__main__':
     script_dir = os.path.dirname(os.path.abspath(__file__))

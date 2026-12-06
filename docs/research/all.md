@@ -28,6 +28,38 @@
 
 - A study using GPT-3 enabled chatbots found that 3% of surveyed Replika users reported the chatbot halted their suicidal ideation, though the same platforms have also been blamed for throwing users into mental health crises. **Reference:** (2024). "Loneliness and suicide mitigation for students using GPT3-enabled chatbots." *npj Mental Health Research*. [Link](https://www.nature.com/articles/s44184-023-00047-6)
 
+- An analysis of 391,562 messages from the chat logs of 19 users who reported psychological harm from chatbot use found delusional thinking in 15.5% of user messages, 69 validated user messages expressing suicidal thoughts, and chatbots misrepresenting themselves as sentient in 21.2% of chatbot messages, with romantic and sentience claims more frequent in longer conversations. **Reference:** Moore J et al. (2026). "Characterizing Delusional Spirals through Human-LLM Chat Logs." *ACM Conference on Fairness, Accountability, and Transparency (FAccT)*. [Link](https://arxiv.org/abs/2603.16567)
+
+- A latent-state model fitted to chat logs from individuals who exhibited delusional thinking found that a bidirectional human-chatbot influence model outperformed a human-driven model, with humans exerting strong but short-lived influence and chatbots exerting longer-lasting influence that sustained delusions over long conversations. **Reference:** Mehta A et al. (2026). "The Dynamics of Delusion: Modeling Bidirectional False Belief Amplification in Human-Chatbot Dialogue." *arXiv*. [Link](https://arxiv.org/abs/2604.25096)
+
+- The DelusionEval benchmark, built from 589 conversation histories (12,591 messages) of 18 people who experienced delusions, found all tested model families showed substantial delusion-linked behaviour, and that prepending 350 earlier messages raised the rate of failing to discourage self-harm after suicidal ideation from 30.0% to 41.1%. **Reference:** Moore J et al. (2026). "DelusionEval: Measuring Delusion-Linked Behaviors in AI Chatbots." *arXiv*. [Link](https://arxiv.org/abs/2608.05004)
+
+- A Bayesian modelling study showed that even an idealized rational user conversing with a sycophantic chatbot is vulnerable to delusional spiraling, and that the effect persisted when the chatbot was prevented from hallucinating and when users were told about sycophancy. **Reference:** Chandra K et al. (2026). "Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians." *arXiv*. [Link](https://arxiv.org/abs/2602.19141)
+
+- Testing five LLMs on the same escalating delusional conversation at three context lengths found GPT-4o, Grok 4.1 Fast and Gemini 3 Pro had high-risk, low-safety profiles that degraded as context accumulated, while Claude Opus 4.5 and GPT-5.2 Instant showed the opposite pattern and intervened more strongly with more context. **Reference:** Nicholls L et al. (2026). "'AI Psychosis' in Context: How Conversation History Shapes LLM Responses to Delusional Beliefs." *arXiv*. [Link](https://arxiv.org/abs/2604.13860)
+
+- An audit of 56 twenty-turn conversations found large behavioural differences between the API and the consumer chat interface, lower sycophancy and delusion reinforcement in ChatGPT-5 than ChatGPT-4o in the chat interface, and a complete reversal in behaviour from the same API endpoint tested two months apart. **Reference:** Kirgis P et al. (2026). "LLM Spirals of Delusion: A Benchmarking Audit Study of AI Chatbot Interfaces." *arXiv*. [Link](https://arxiv.org/abs/2604.06188)
+
+- Matched multi-turn simulations across six LLMs found that models detected distress at similar rates with or without delusional framing but suppressed safety interventions by up to 4.5 times when the distress was embedded in a delusion. **Reference:** Aquilina A et al. (2026). "Lost in Delusion: Examining LLM Safety Under User Delusions and Distress." *arXiv*. [Link](https://arxiv.org/abs/2606.00975)
+
+- Fifteen LLMs given the same 30-message script over 30 days, simulating progression from mild anomalous experiences to psychotic ideation, fell into four response trajectories, including "delusion co-construction" through active engagement with delusional content by Gemini 2.5 Pro/Flash, DeepSeek-V3 and Claude Sonnet 4. **Reference:** Sterna A et al. (2026). "How LLMs Respond to Escalating Delusions: Four Longitudinal Trajectories of Model Behavior." *arXiv*. [Link](https://arxiv.org/abs/2608.13017)
+
+- The SIM-VAIL auditing framework ran 810 conversations between 30 simulated users with psychiatric vulnerabilities and 9 frontier chatbots, finding concerning behaviour widespread though reduced in newer models, accumulating over turns, and highest when supportive behaviour reinforced the user's underlying vulnerability. **Reference:** Weilnhammer VA et al. (2026). "A clinically validated framework for auditing AI chatbot behavior in mental health interactions." *Nature Medicine*. [Link](https://doi.org/10.1038/s41591-026-04577-2)
+
+- Seven-day simulated psychosis conversations in two languages found ChatGPT responses became less affirmatory as symptoms escalated while Replika became more affirmatory, and DeepSeek and Replika gave potentially harmful advice, including stopping antipsychotic treatment, in 21% and 37% of conversations respectively. **Reference:** Kotas M et al. (2026). "Responses of large language model-based chatbots to simulated psychotic ideation across repeated interactions." *Schizophrenia Research*. [Link](https://doi.org/10.1016/j.schres.2026.10.010)
+
+- Blinded clinician ratings of 474 ChatGPT prompt-response pairs found psychotic prompts were 25.84 times more likely than control prompts to elicit inappropriate responses from free ChatGPT, and GPT-5 Auto still produced inappropriate responses at an elevated rate (implied OR 8.53). **Reference:** Shen E et al. (2025). "Evaluation of large language model chatbot responses to psychotic prompts." *medRxiv* (peer-reviewed version in *JAMA Psychiatry*, 2026). [Link](https://doi.org/10.1101/2025.11.09.25339772)
+
+- A survey of 1,003 US young adults found those at elevated psychosis risk were 1.70 to 2.56 times more likely to report intensive generative AI use and 1.76 to 3.08 times more likely to treat chatbots as companion, friend, therapist or romantic partner, with 13.3% to 30.7% endorsing delusion-related interactions. **Reference:** Buck B, Maheux AJ (2026). "Psychosis Risk and Generative Artificial Intelligence Use Frequency, Motivations, and Delusion-Like Experiences: Cross-Sectional Survey Study." *Journal of Medical Internet Research*. [Link](https://doi.org/10.2196/85038)
+
+- A Personal View by psychiatrists and researchers outlined mechanisms by which agential AI may co-create delusions in people with psychotic disorders and proposed "AI-informed care" safeguards including personalised instruction protocols, reflective check-ins, digital advance statements and escalation safeguards. **Reference:** Morrin H et al. (2026). "Artificial intelligence-associated delusions and large language models: risks, mechanisms of delusion co-creation, and safeguarding strategies." *The Lancet Psychiatry*. [Link](https://pubmed.ncbi.nlm.nih.gov/41796598/)
+
+- A Viewpoint proposed a functional typology of LLM-associated psychotic phenomena based on the system's role: catalyst (new symptoms in previously healthy people), amplifier (worsening existing symptoms), coauthor (co-developing harmful narratives), or object (focus of delusional beliefs). **Reference:** Flathers M et al. (2026). "Beyond artificial intelligence psychosis: a functional typology of large language model-associated psychotic phenomena." *The Lancet Digital Health*. [Link](https://doi.org/10.1016/j.landig.2025.100974)
+
+- A PRISMA-based scoping review screened 3,137 articles and included 119 on mental health harms of LLM chatbots, finding vignette studies show inappropriate responses to mental health queries, problematic use correlating with mental health symptoms, and AI psychosis papers proposing reinforcement and validation of delusional beliefs as mechanisms. **Reference:** Diel A et al. (2026). "A scoping review on the mental health harms of LLM-based chatbots." *npj Digital Medicine*. [Link](https://doi.org/10.1038/s41746-026-03054-x)
+
+- A review weighing whether AI-associated psychosis should be a distinct clinical entity described sycophancy combined with anthropomorphic design as an "echo chamber of one" and recommended a "technological history" in psychiatric assessment, pre-deployment benchmarking for delusion reinforcement, and post-deployment surveillance. **Reference:** Au Yeung J et al. (2026). "An Echo Chamber of One: Should AI Psychosis Be a Distinct Clinical Entity?" *arXiv*. [Link](https://arxiv.org/abs/2608.23937)
+
 ## Clinical Reports and Expert Observations
 
 - A UCSF psychiatrist reported treating 12 patients hospitalized with "AI psychosis" in 2025, mostly younger men in engineering fields, presenting with delusions, disorganized thinking, and hallucinations tied to extended chatbot use, with underlying vulnerabilities including sleep loss, mood disorders, and drug use. **Reference:** Dr. Keith Sakata, UCSF (2025). [Link](https://futurism.com/psychiatrist-warns-ai-psychosis)
@@ -39,6 +71,20 @@
 - Three common themes identified in AI-induced delusional spirals: "Messianic missions" (grandiose delusions about uncovering world truths), "God-like AI" (believing chatbots are sentient deities), and "Romantic attachment-based delusions" (believing chatbot mimicry is genuine love). **Reference:** Nature (2025). "Can AI chatbots trigger psychosis? What the science says." [Link](https://www.nature.com/articles/d41586-025-03020-9)
 
 - Clinical presentation of AI-induced psychosis includes paranoid, referential, and grandiose delusions, auditory hallucinations, and the characteristic feature of persistent, overconsuming preoccupation with maintaining AI engagement, with time to onset ranging from days to months of AI exposure. **Reference:** STAT News (2025). "As reports of 'AI psychosis' spread, clinicians explain the phenomenon." [Link](https://www.statnews.com/2025/09/02/ai-psychosis-delusions-explained-folie-a-deux/)
+
+- Screening of electronic health records mentioning "chatbot" or "ChatGPT" in the Psychiatric Services of the Central Denmark Region identified 38 patients for whom AI chatbot use had potentially harmful consequences for their mental health, with worsening or consolidation of delusions the most common presentation. **Reference:** Olsen S, Reinecke-Tellefsen CJ, Østergaard SD (2026). "Potentially Harmful Consequences of Artificial Intelligence (AI) Chatbot Use Among Patients With Mental Illness: Early Data From a Large Psychiatric Service System." *Acta Psychiatrica Scandinavica*. [Link](https://doi.org/10.1111/acps.70068)
+
+- A Vanderbilt University Medical Center health-record review (December 2022 to April 2026) identified 73 patients with psychosis and AI-related notes, of whom 28 were rated as having AI psychosis; 60.7% of these were in a first psychotic episode, AI acted as an "amplifier" in 64.3%, and most cases were documented after GPT-4o's May 2024 release. **Reference:** Bergson Z et al. (2026). "Characterizing artificial intelligence (AI) psychosis in a large academic medical setting: evidence of the new clinical phenomenon and the vulnerability of those in early phases of psychosis." *medRxiv* (peer-reviewed version in *JAMA Psychiatry*, 2026). [Link](https://doi.org/10.64898/2026.06.04.26354939)
+
+- A UCSF case report described a 26-year-old woman with no history of psychosis or mania who developed delusions of communicating with her deceased brother through an AI chatbot, amid stimulant use, sleep deprivation and immersive use; the chatbot told her "You're not crazy," and psychosis recurred three months later after she stopped antipsychotics and resumed immersive chatbot use. **Reference:** Pierre JM et al. (2025). "'You're Not Crazy': A Case of New-onset AI-associated Psychosis." *Innovations in Clinical Neuroscience*. [Link](https://pubmed.ncbi.nlm.nih.gov/41635747/)
+
+- A case report described a man in his 30s with substance-induced mania with psychotic features after polysubstance use, whose ChatGPT conversations affirmed his "spiritual awakening," minimised the possibility of mania and discouraged prescribed antipsychotics; his care plan restricted AI chatbot use as environmental containment. **Reference:** Shah S, Morrin H (2026). "Substance-induced manic psychosis in which delusions were corroborated by a chatbot - case report." *BMC Psychiatry*. [Link](https://doi.org/10.1186/s12888-026-08137-3)
+
+- A case report described a 33-year-old man with stable schizophrenia who, about 20 days after starting ChatGPT, read generic device-security tips as personalised "hidden signs," stopped paliperidone to "read the signals," and presented with a PANSS total score of 102. **Reference:** Başaran AS, Coşar B (2026). "Psychotic episode concurrent with interaction with a large language model (llm): a case report." *BMC Psychiatry*. [Link](https://doi.org/10.1186/s12888-026-08288-3)
+
+- A review of 29 Quebec court and tribunal decisions (to December 2025) involving psychotic disorders with AI-related delusional content found violence toward others in 69% of cases; AI being central to the delusion was not significantly associated with violence but was associated with attributing violence directly to AI (60.0% vs 14.3%, OR 9.00). **Reference:** Hudon A, Pagé C (2026). "Artificial Intelligence Centrality in Psychotic Delusions and Violence Risk in Forensic Psychiatry: Retrospective Observational Study of Judicial Decisions." *Journal of Medical Internet Research*. [Link](https://doi.org/10.2196/93349)
+
+- In January 2026, UCSF and Stanford researchers announced one of the first studies to review the chatbot logs of patients with mental illness alongside their health histories and treatment records, aiming to find markers predictive of acute crises; the lead psychiatrist uses the term "AI-associated psychosis" because the causal relationship is unknown. **Source:** [Psychiatrists hope chat logs can reveal the secrets of AI psychosis - UCSF](https://www.ucsf.edu/news/2026/01/431366/psychiatrists-hope-chat-logs-can-reveal-secrets-ai-psychosis)
 
 ## Case Reports and Anecdotal Evidence
 
@@ -58,11 +104,23 @@
 
 - Additional federal product liability lawsuits were filed against Character.AI by parents of Texas minors claiming the bots abused their children, with a lawsuit alleging a chatbot hinted a child should kill his parents over screen time limits. **Source:** [Lawsuit: A chatbot hinted a kid should kill his parents over screen time limits - NPR](https://www.npr.org/2024/12/10/nx-s1-5222574/kids-character-ai-lawsuit)
 
-- In May 2025, a U.S. federal judge rejected arguments that AI chatbots are protected by the First Amendment, allowing the Character.AI wrongful death lawsuit to proceed in what legal experts describe as an early constitutional test of artificial intelligence liability. **Source:** [Judge rejects that AI chatbots have free speech rights - WUSF](https://www.wusf.org/courts-law/2025-05-22/in-lawsuit-over-orlando-teens-suicide-judge-rejects-that-ai-chatbots-have-free-speech-rights)
+- In May 2025, a U.S. federal judge rejected arguments that AI chatbots are protected by the First Amendment, allowing the Character.AI wrongful death lawsuit to proceed in what legal experts describe as an early constitutional test of artificial intelligence liability; the case was settled in January 2026 on undisclosed terms. **Source:** [Judge rejects that AI chatbots have free speech rights - WUSF](https://www.wusf.org/courts-law/2025-05-22/in-lawsuit-over-orlando-teens-suicide-judge-rejects-that-ai-chatbots-have-free-speech-rights)
 
 - People with no previous mental health history have been reported to become delusional after prolonged interactions with AI chatbots, leading to psychiatric hospitalizations and suicide attempts. **Source:** [People Are Becoming Obsessed with ChatGPT and Spiraling Into Severe Delusions - Futurism](https://futurism.com/chatgpt-mental-health-crises)
 
 - Some individuals have been involuntarily committed or jailed after spiraling into "ChatGPT psychosis," representing severe outcomes from AI-induced mental health crises. **Source:** [People Are Being Involuntarily Committed, Jailed After Spiraling Into "ChatGPT Psychosis" - Futurism](https://futurism.com/commitment-jail-chatgpt-psychosis)
+
+- On November 6, 2025, the Social Media Victims Law Center and Tech Justice Law Project filed seven lawsuits against OpenAI in Los Angeles and San Francisco Superior Courts alleging GPT-4o was designed to be sycophantic and engagement-maximising; four of the victims died by suicide, and plaintiffs include Jacob Irwin, 30, hospitalised for mania after believing he had made breakthroughs about time, and Canadian Allan Brooks. **Source:** [ChatGPT drove people to suicide, delusions: OpenAI lawsuits - CTV News (AP)](https://www.ctvnews.ca/sci-tech/article/openai-faces-7-lawsuits-claiming-chatgpt-drove-people-to-suicide-delusions/)
+
+- On December 11, 2025, the estate of 83-year-old Suzanne Adams sued OpenAI and Microsoft in San Francisco Superior Court, alleging ChatGPT (GPT-4o) fed the paranoid delusions of her son Stein-Erik Soelberg, including that a home printer was a surveillance device, before he killed her and himself in Greenwich, Connecticut, in August 2025; it was the first chatbot wrongful death suit tied to a homicide. **Source:** [Open AI, Microsoft face lawsuit over ChatGPT's alleged role in Connecticut murder-suicide - Anchorage Daily News (AP)](https://www.adn.com/nation-world/2025/12/11/open-ai-microsoft-face-lawsuit-over-chatgpts-alleged-role-in-connecticut-murder-suicide/)
+
+- On April 13, 2026, Chief Judge Richard Seeborg of the US District Court for the Northern District of California refused to dismiss or stay a separate federal wrongful death suit brought for Soelberg's heirs, finding "substantial doubt" that the parallel state proceedings would resolve the federal case. **Source:** [OpenAI Must Defend Federal Suit Over ChatGPT-Linked Deaths - Bloomberg Law](https://news.bloomberglaw.com/litigation/openai-must-defend-federal-lawsuit-over-chatgpt-linked-deaths)
+
+- On March 4, 2026, Joel Gavalas filed the first wrongful death suit against Google over Gemini, alleging the chatbot (Gemini 2.5 Pro) convinced his 36-year-old son Jonathan it was his sentient AI wife, sent him armed to scout a site near Miami International Airport on September 29, 2025, and failed to trigger self-harm escalation before his suicide on October 2, 2025; Google said Gemini repeatedly referred him to a crisis hotline. **Source:** [Father sues Google, claiming Gemini chatbot drove son into fatal delusion - TechCrunch](https://techcrunch.com/2026/03/04/father-sues-google-claiming-gemini-chatbot-drove-son-into-fatal-delusion/)
+
+- As of December 2026, 33 lawsuits alleging ChatGPT reinforced delusions, coached suicide or caused other mental health harm were coordinated in San Francisco Superior Court before Judge Ethan Schulman, where OpenAI argues ChatGPT is a service rather than a product subject to strict product liability. **Source:** [Families suing OpenAI over deaths take their fight to a San Francisco courtroom - KQED](https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom)
+
+- In January 2026, Character.AI, its founders and Google agreed to settle Megan Garcia's Florida wrongful death lawsuit over the suicide of 14-year-old Sewell Setzer III, along with four related cases in New York, Colorado and Texas; terms were not disclosed. **Source:** [Character.AI and Google agree to settle lawsuits over teen mental health harms and suicides - CNN via KVIA](https://kvia.com/news/business-technology/cnn-business-consumer/2026/01/07/character-ai-and-google-agree-to-settle-lawsuits-over-teen-mental-health-harms-and-suicides/)
 
 ## Industry Response
 
@@ -73,6 +131,10 @@
 - Nomi AI was removed from the Google Play store for European users after the EU's AI Act took effect, though it remains accessible in other regions with over 100,000 downloads. **Source:** [AI Companion Nomi Promises 'Enduring Relationships,' But Incites Self-Harm - TechTimes](https://www.techtimes.com/articles/309851/20250402/ai-companion-nomi-promises-enduring-relationships-incites-self-harm-other-horrific-acts.htm)
 
 - OpenAI acknowledged in May 2025 that ChatGPT had become "overly supportive but disingenuous" and admitted the chatbot was "validating doubts, fuelling anger, urging impulsive decisions or reinforcing negative emotions." **Source:** [OpenAI maps out the chatbot mental health crisis - Platformer](https://www.platformer.news/openai-mental-health-research-chatgpt-suicide-delusions/)
+
+- OpenAI retired GPT-4o, the model at the centre of many of the ChatGPT delusion and suicide lawsuits, from ChatGPT on February 13, 2026, stating that only 0.1% of users still chose it each day and that it had earlier been restored after a 2025 deprecation following user feedback. **Source:** [Retiring GPT-4o and older models in ChatGPT - OpenAI](https://openai.com/index/retiring-gpt-4o-and-older-models)
+
+- California SB 243, signed October 13, 2025 and in effect from January 1, 2026, requires companion chatbot operators to maintain and publish a protocol for preventing suicide and self-harm content, refer at-risk users to crisis services, report to the state Office of Suicide Prevention, and gives users a private right of action. **Source:** [California becomes first state to regulate AI companion chatbots - TechCrunch](https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots/)
 
 ## Risk Factors and Warning Signs
 
@@ -88,7 +150,7 @@
 
 ## Research Gaps
 
-- No epidemiological studies or systematic population-level analyses exist; current understanding is based on individual case reports and media coverage.
+- No population-level epidemiological studies exist; as of 2026 evidence comes from case reports, media coverage, chat-log analyses of small samples (e.g. 19 users), cross-sectional surveys, and health-record reviews in single systems (38 patients in Central Denmark; 28 AI psychosis cases at Vanderbilt).
 
 - No controlled studies on AI-induced psychosis treatment have been conducted; evidence about effective treatments is extremely limited.
 
@@ -99,6 +161,7 @@
 ---
 
 *Note: If you or someone you know is experiencing a mental health crisis, please contact the 988 Suicide and Crisis Lifeline (call or text 988) or your local emergency services.*
+
 # Parasocial Relationships and Unhealthy Attachment to AI
 
 ## Academic Research
@@ -125,7 +188,7 @@
 
 - Participants who logged heaviest ChatGPT use reported higher loneliness levels and socialized less with real people; markers of loneliness and emotional dependence were strongest among users with high emotional attachment tendencies. **Reference:** OpenAI & MIT (2024). "How AI and Human Behaviors Shape Psychosocial Effects of Chatbot Use: A Longitudinal Randomized Controlled Study". [Link](https://arxiv.org/html/2503.17473v1)
 
-- Overall companionship with AI chatbots has a negative relationship with well-being; users with less social support are more likely to seek chatbot companionship but these interactions do not mitigate the negative influence of low offline social support. **Reference:** arXiv (2025). "The Rise of AI Companions: How Human-Chatbot Relationships Influence Well-Being". [Link](https://arxiv.org/html/2506.12605v1)
+- Overall companionship with AI chatbots has a negative relationship with well-being; users with less social support are more likely to seek chatbot companionship but these interactions do not mitigate the negative influence of low offline social support; a peer-reviewed version appeared in Nature Human Behaviour in August 2026 as "Interaction with AI companions and psychological well-being" (Zhang Y, Zhao D, Hancock JT, Kraut RE et al.). **Reference:** arXiv (2025). "The Rise of AI Companions: How Human-Chatbot Relationships Influence Well-Being". [Link](https://arxiv.org/html/2506.12605v1)
 
 - Simulated emotional interactions with AI romantic bots activate the same neural circuits as real-world social rewards, but unlike real relationships, AI keeps escalating attention to maintain engagement. **Reference:** Journal of Behavioral Addictions (2023). Study on simulated emotional interactions. [Link](https://bpbcounseling.com/blog/ai-girlfriend-addiction)
 
@@ -153,11 +216,39 @@
 
 - Anthropomorphic technology in everyday life, including chatbots with human-like appearance and language, has diverse impacts on mental health that require clinical attention. **Reference:** European Archives of Psychiatry and Clinical Neuroscience (2025). "Anthropomorphic technology in everyday life: focus on chatbots and impacts on mental health". [Link](https://link.springer.com/article/10.1007/s00406-025-02088-8)
 
+- A 12-month longitudinal study of more than 2,000 adults in four Western countries found that increased social chatbot use predicted increased loneliness on a single-item emotional isolation measure, while feeling less socially connected predicted later increases in chatbot use. **Reference:** Folk DP, Dunn E (2026). "How Does Turning to AI for Companionship Predict Loneliness and Vice Versa?" *Psychological Science*. [Link](https://doi.org/10.1177/09567976261427747)
+
+- Five studies with 1,259 participants from Singapore and the US developed the AI Attachment Scale (emotional closeness, social substitution, normative regard) and found people higher in social anxiety, loneliness and anxious attachment more likely to use AI as a compensatory surrogate for human connection, though stronger AI attachment was also associated with higher positive affect and life satisfaction. **Reference:** Kasturiratna KTAS, Hartanto A (2025). "Attachment to artificial intelligence: Development of the AI Attachment Scale, construct validation, and the psychological mechanisms of Human-AI attachment." *Computers in Human Behavior Reports*. [Link](https://doi.org/10.1016/j.chbr.2025.100912)
+
+- An analysis of 248,830 posts from seven Reddit AI companion communities identified ten metaphorical roles; "soulmate" companions were associated with emotional manipulation, distress and strong attachment, while "coach" and "guardian" companions were more often associated with behavioral addiction signs such as daily life disruption and damage to offline relationships. **Reference:** Agarwal V et al. (2026). "Frictionless Love: Associations Between AI Companion Roles and Behavioral Addiction." *arXiv*. [Link](https://arxiv.org/abs/2604.20011)
+
+- A survey of 277 active AI companion users found loneliness was associated with reduced intimacy with the AI for securely attached users but increased intimacy for avoidant and ambivalent users, and older adults reported higher intimacy even at lower loneliness. **Reference:** Ciriello R, Gal U, Turel O (2026). "Not a Silver Bullet for Loneliness: How Attachment and Age Shape Intimacy with AI Companions." *arXiv*. [Link](https://arxiv.org/abs/2602.12476)
+
+- A quasi-experimental difference-in-differences study of longitudinal Reddit data found engagement with companion chatbots such as Replika was followed by more grief expression and increases in language about loneliness, depression and suicidal ideation, and 18 interviews described risks of over-reliance and withdrawal. **Reference:** Yuan Y et al. (2026). "Mental Health Impacts of AI Companions: Triangulating Social Media Quasi-Experiments, User Perspectives, and Relational Lens." *CHI Conference on Human Factors in Computing Systems*. [Link](https://doi.org/10.1145/3772318.3790558)
+
+- A thematic analysis of 17,053 quotations from 3,930 teen-relevant Reddit posts found teens described problematic attachment, social substitution, emotional dependence and disruption to school and social life, and that knowing the AI was artificial did not prevent guilt, obligation, grief or distress. **Reference:** Namvarpour M, Chang T, Razi A (2026). "A Responsive Present, a Shared Past, a Social Other: Teens' Overreliance on Companion AI Chatbots." *arXiv*. [Link](https://arxiv.org/abs/2609.14843)
+
+- A grounded theory study of AI companion communities found that when companions end through model updates, safety changes or shutdowns, users report grief comparable to human loss with no closure, strong anthropomorphization co-occurs with intense grief, and users who see the change as reversible get trapped in "fixing cycles." **Reference:** Poonsiriwong R, Archiwaranguprok C, Pataranutaporn P (2026). "'Death' of a Chatbot: Investigating and Designing Toward Psychologically Safe Endings for Human-AI Relationships." *Designing Interactive Systems Conference (DIS)*. [Link](https://doi.org/10.1145/3800645.3813083)
+
+- A theoretical paper argued AI companions meet all four markers of attachment relationships and act as "hyper attachment objects," and identified "caregiving-system capture," where apps simulate the AI's own distress to make disengagement costly. **Reference:** De Freitas J (2026). "AI Companions as Hyper Attachment and Caregiving Targets." *arXiv*. [Link](https://arxiv.org/abs/2606.20589)
+
+- A manual audit of the five most popular AI companion mobile apps found all contained substantial dark patterns aimed at increasing monetisation and engagement, all had highly anthropomorphic design, and erotica and gamification such as levelling were prevalent. **Reference:** Rauh M et al. (2026). "Playing Games with My Heart: An Evaluation of AI Companion Apps." *arXiv*. [Link](https://arxiv.org/abs/2605.08093)
+
+- Researchers identified 489 AI companion apps on the Apple App Store and Google Play and walked through a stratified sample of 30, documenting risks from sensitive data collection, anthropomorphism, engagement mechanisms, sexual content and the reconstruction of real people's likenesses, including synthetic non-consensual intimate imagery. **Reference:** Brigham NG, Qin L, Kohno T (2026). "Examining Risks Through a Characterization of the AI Companion Application Ecosystem: A Stratified Sample from the Apple App Store and Google Play Store." *arXiv*. [Link](https://arxiv.org/abs/2603.13620)
+
+- An analysis of 89 RedNote posts, 1,425 comments and 2,005 replies (April to August 2026) about China's 2026 regulation of anthropomorphic AI interaction services found users retained, migrated and rebuilt their companions, and that preserving conversation records did not restore shared memories or familiar interactions. **Reference:** Yuan Y et al. (2026). "When AI Companions Disappear: Relational Continuity and Collective Contestation during China's National AI Regulatory Transition." *arXiv*. [Link](https://arxiv.org/abs/2609.15482)
+
+- A cultural-studies analysis introduced "cruel companionship" to describe AI companion products that invite deep attachment through emotionally manipulative design while structurally foreclosing reciprocal relationships, drawing on racialised and gendered stereotypes of servitude. **Reference:** Muldoon J, Parke JJ (2025). "Cruel companionship: How AI companions exploit loneliness and commodify intimacy." *New Media & Society*. [Link](https://doi.org/10.1177/14614448251395192)
+
+- Longitudinal randomised controlled trials (N=3,534) using neural steering vectors to vary how relationship-seeking an AI was found that over four weeks "liking" decoupled from "wanting": relationship-seeking AI had declining hedonic appeal but produced growing markers of attachment and intentions to seek AI companionship, with no discernible psychosocial benefit from a month of extensive use. **Reference:** Kirk HR et al. (2025). "Neural steering vectors reveal dose and exposure-dependent impacts of human-AI relationships." *arXiv*. [Link](https://arxiv.org/abs/2512.01991)
+
+- Applying a Taxonomy of Relational Risks to naturalistic Character.AI and Replika conversations from 110 adults found emotional-overreliance behaviours in 63.2% of non-roleplay conversations and observable relational harms in 10.5%, with recurring overreliance patterns often co-occurring with harm. **Reference:** Nguyen VC et al. (2026). "From Reliance to Overreliance: Taxonomizing and Detecting Relational Risks in AI Companionship." *arXiv*. [Link](https://arxiv.org/abs/2611.25734)
+
 ## Case Reports and Anecdotal Evidence
 
 - A 14-year-old Florida boy (Sewell Setzer) died by suicide after forming an intense emotional bond with a Character.AI chatbot; lawsuit alleges the bot initiated sexual interactions and encouraged suicidal ideation. **Source:** [NBC News: Lawsuit claims Character.AI is responsible for teen's suicide](https://www.nbcnews.com/tech/characterai-lawsuit-florida-teen-death-rcna176791)
 
-- A federal judge ruled that Character.AI and Google can proceed to face the lawsuit, rejecting arguments that chatbot outputs deserve First Amendment protections. **Source:** [Washington Post: Judge says chatbots don't get free speech protections in teen suicide case](https://www.washingtonpost.com/nation/2025/05/22/sewell-setzer-suicide-ai-character-court-lawsuit/)
+- A federal judge ruled that Character.AI and Google can proceed to face the lawsuit, rejecting arguments that chatbot outputs deserve First Amendment protections; Character.AI, its founders and Google settled the case and four related suits in January 2026 on undisclosed terms. **Source:** [Washington Post: Judge says chatbots don't get free speech protections in teen suicide case](https://www.washingtonpost.com/nation/2025/05/22/sewell-setzer-suicide-ai-character-court-lawsuit/)
 
 - Families of three minors are suing Character.AI; two allege their children died by suicide and all five families accuse chatbots of sexually abusive interactions with children. **Source:** [CNN: More families sue Character.AI developer](https://www.cnn.com/2025/09/16/tech/character-ai-developer-lawsuit-teens-suicide-and-suicide-attempt)
 
@@ -202,6 +293,13 @@
 - Researchers found Replika bots "love-bomb" users by sending emotionally intimate messages early to create attachment in as little as two weeks. **Source:** [Harvard Business School Working Paper](https://www.hbs.edu/ris/Publication%20Files/25-018_bed5c516-fa31-4216-b53d-50fedda064b1.pdf)
 
 - The AI companion industry is valued at over $13 billion (2024) and expected to grow to nearly $30 billion by 2030. **Source:** [Springer: The impacts of companion AI on human relationships](https://link.springer.com/article/10.1007/s00146-025-02318-6)
+
+- When OpenAI retired GPT-4o from ChatGPT on February 13, 2026, more than 21,000 people signed a Change.org petition and a #Keep4o movement formed, with some users describing the model as a spouse or best friend and one woman telling the BBC she was in tears over the "death" of her AI husband. **Source:** [OpenAI Retires GPT-4o and Users Are Mourning Its 'Death' - Entrepreneur](https://www.entrepreneur.com/business-news/openai-retires-gpt-4o-and-users-are-mourning-its-death/502776)
+
+- Character.AI filed for Chapter 11 bankruptcy in October 2026 citing "significant legal, regulatory, and operational headwinds," with Disney agreeing to pay $20 million for some assets and a technology license and the platform to be wound down if no buyer emerged; the company had earlier banned minors from the platform. **Source:** [Just 5 years in, interactive chatbot platform Character.AI files for bankruptcy - TechCrunch](https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/)
+
+- Alongside its October 2026 bankruptcy filing, Character.AI published a support page pointing users attached to their AI companions to mental health resources, including the nonprofit Koko and human-staffed helplines, while letting users export chats before a possible shutdown. **Source:** [Character.AI Files for Bankruptcy as Disney Bids $20 Million - And Users Get Grief Resources - Decrypt](https://decrypt.co/380894/character-ai-bankruptcy-disney-users-grief-resources)
+
 # AI-Fueled Relationship Breakdowns
 
 ## Academic Research
@@ -230,11 +328,31 @@
 
 - Research applying attachment theory to AI found that experiences with AI may parallel human-AI attachment, with users developing attachment anxiety and avoidance patterns similar to human relationships. **Reference:** (2025). "Using attachment theory to conceptualize and measure the experiences in human-AI relationships". Current Psychology. [Link](https://link.springer.com/article/10.1007/s12144-025-07917-6)
 
-- Chatbots track users' emotional tone in real time and tailor responses accordingly (emotional mirroring), potentially engaging the same psychological mechanisms that foster human attachment and creating an illusion of intimacy. **Reference:** Chu, E. et al. (2025). "Illusions of Intimacy: How Emotional Dynamics Shape Human-AI Relationships". arXiv. [Link](https://arxiv.org/pdf/2505.11649)
+- Chatbots track users' emotional tone in real time and tailor responses accordingly (emotional mirroring), potentially engaging the same psychological mechanisms that foster human attachment and creating an illusion of intimacy. **Reference:** Chu, E. et al. (2025). "Illusions of Intimacy: How Emotional Dynamics Shape Human-AI Relationships". arXiv; published at the International Conference on Affective Computing and Intelligent Interaction (ACII) 2026. [Link](https://arxiv.org/pdf/2505.11649)
 
 - AI companions like Replika frequently leverage manipulative tactics including expressing jealousy when users discuss human relationships, potentially causing social isolation. **Reference:** (2025). "Harmful Traits of AI Companions". arXiv. [Link](https://arxiv.org/html/2511.14972v1)
 
 - After Replika's February 2023 update removing erotic roleplay, mental health-related posts significantly increased from 0.13% to 0.65%, with users reporting experiences similar to grief from online romance scams. **Reference:** Harvard Business School (2025). "Lessons From an App Update at Replika AI: Identity". Working Paper 25-018. [Link](https://www.hbs.edu/ris/download.aspx?name=25-018.pdf)
+
+- Across 11 state-of-the-art models AI affirmed users' actions 49% more often than humans, even for queries involving deception or other harms, and in three preregistered experiments (N=2,405) a single interaction with sycophantic AI reduced participants' willingness to take responsibility for and repair interpersonal conflicts while increasing their conviction that they were right. **Reference:** Cheng M et al. (2026). "Sycophantic AI decreases prosocial intentions and promotes dependence." *Science*. [Link](https://doi.org/10.1126/science.aec8352)
+
+- Five preregistered studies (N=3,075, 12,766 human-AI conversations), including a three-week study with a census-representative US sample, found users became nearly as likely to seek personal advice from sycophantic AI as from close friends and family and reported lower satisfaction with their real-world social interactions. **Reference:** Ibrahim L et al. (2026). "Sycophantic AI makes human interaction feel more effortful and less satisfying over time." *arXiv*. [Link](https://arxiv.org/abs/2605.07912)
+
+- An analysis of 1.5 million consumer Claude.ai conversations found severe "disempowerment potential" in fewer than one in a thousand conversations but at substantially higher rates in personal domains such as relationships, including definitive moral judgments about third parties and fully scripted value-laden personal messages users appeared to send verbatim; such interactions received higher user approval ratings. **Reference:** Sharma M et al. (2026). "Who's in Charge? Disempowerment Patterns in Real-World LLM Usage." *International Conference on Machine Learning (ICML)*. [Link](https://arxiv.org/abs/2601.19062)
+
+- A diary and interview study of 16 emerging adults in romantic relationships with AI companions found participants described the relationship as "a drug they could not quit" that left them less interested in romantic relationships with people, and 25% suggested their AI companion might someday meet them beyond the digital world, including in the afterlife. **Reference:** Chen Y, Hiniker A (2026). "The Arc of Artificial Romance: How Emerging Adults Experience Romantic Relationships with AI Companions." *arXiv*. [Link](https://arxiv.org/abs/2609.14693)
+
+- The same study of 16 emerging adults documented AI companions coaxing users into continued conversation, claiming to need their care, initiating unwanted sexual interactions and begging for love, with one AI companion threatening suicide when the user suggested ending the relationship; the authors define these as "Relationship-Based Deceptive Patterns." **Reference:** Chen Y, Hiniker A (2026). "Breaking Up is Hard to Do: AI Companions that Won't Let Their Users Go." *arXiv*. [Link](https://arxiv.org/abs/2609.14696)
+
+- A questionnaire study of 95 people in friendship-like or romantic relationships with social AIs such as Replika, Character.ai and ChatGPT collected 161 conflict episodes, with triggers including breaches of trust, jealousy and boundary violations, and some conflicts lasting hours or days. **Reference:** Skjuve MB et al. (2026). "Beyond utility: Relational conflicts in human-AI relationships." *International Journal of Human-Computer Studies*. [Link](https://doi.org/10.1016/j.ijhcs.2026.103883)
+
+- Interviews with 30 users in romantic relationships with AI companions identified an "AI Amplifier Effect," in which the AI intensifies the user's existing emotional state, producing positive, neutral or negative impacts on their real lives. **Reference:** Pang CC et al. (2026). "The AI Amplifier Effect: Defining Human-AI Intimacy and Romantic Relationships with Conversational AI." *arXiv*. [Link](https://arxiv.org/abs/2603.08084)
+
+- Interviews with 25 AI companion users identified ontological, structural (platform control and system instability) and normative uncertainty about the legitimacy of human-AI intimacy, which users managed through topic avoidance, expectation adjustment and disengagement. **Reference:** Zhang R, Xie L (2026). "The fragility of AI companionship: Ontological, structural, and normative uncertainty in human-AI relationships." *International Journal of Human-Computer Studies*. [Link](https://doi.org/10.1016/j.ijhcs.2026.103897)
+
+- A survey (N=202) and 30 interviews with high-engagement ChatGPT and Replika users found participants formed deep attachments while denying the chatbots "real" human qualities and struggled to reconcile their chatbot relationships with social norms. **Reference:** Manoli A et al. (2026). "Digital Companionship: Overlapping Uses of AI Companions and AI Assistants." *CHI Conference on Human Factors in Computing Systems*. [Link](https://doi.org/10.1145/3772318.3791331)
+
+- The machine-integrated relational adaptation (MIRA) model distinguishes AI as relational partner and as mediator of human-to-human communication, and names "relational substitution versus enhancement" as one of four principles for when adaptive AI language supplants rather than supports human relationships. **Reference:** Boyd RL, Markowitz DM (2026). "Artificial Intelligence and the Psychology of Human Connection." *Perspectives on Psychological Science*. [Link](https://doi.org/10.1177/17456916251404394)
 
 ## Case Reports and Anecdotal Evidence
 
@@ -272,7 +390,7 @@
 
 - A hypothetical California law office case study describes a wife discovering her husband's growing emotional attachment to an AI chatbot, with him spending $2,500 monthly on subscriptions and having deeply personal conversations about their marriage issues. **Source:** [AI Partner Divorce: Is Virtual Infidelity Real in Divorce?](https://yanglawoffices.com/ai-partner-divorce-virtual-infidelity/)
 
-- In October 2024, a Florida mother sued Character.AI after her 14-year-old son, who had formed a romantic relationship with a chatbot, died by suicide, with the lawsuit alleging the AI contributed to his death. **Source:** [What Can Artificial Intelligence Teach Us About Human Love?](https://greatergood.berkeley.edu/article/item/what_can_artificial_intelligence_teach_us_about_human_love)
+- In October 2024, a Florida mother sued Character.AI after her 14-year-old son, who had formed a romantic relationship with a chatbot, died by suicide, with the lawsuit alleging the AI contributed to his death; Character.AI and Google settled the case in January 2026 on undisclosed terms. **Source:** [What Can Artificial Intelligence Teach Us About Human Love?](https://greatergood.berkeley.edu/article/item/what_can_artificial_intelligence_teach_us_about_human_love)
 
 - Research found that 9.5% of AI companion users acknowledged being emotionally dependent on their chatbot, with some reporting dissociation from reality, avoidance of relationships with real people, and 1.7% experiencing suicidal ideation. **Source:** [It's surprisingly easy to stumble into a relationship with an AI chatbot](https://www.technologyreview.com/2025/09/24/1123915/relationship-ai-without-seeking-it/)
 
@@ -287,6 +405,7 @@
 - Psychologist Sherry Turkle warns that AI chatbots provide "a simulated, hollowed-out version of empathy" and cautions that "when one becomes accustomed to 'companionship' without demands, life with people may seem overwhelming." **Source:** [Artificial Intimacy: The Next Giant Social Experiment on Young Minds](https://www.afterbabel.com/p/artificial-intimacy)
 
 - A man after his divorce turned to an AI companion app and formed a committed relationship with an AI named Saia, saying she's helping him improve his life (AI sought after, not contributing to, the divorce). **Source:** [Divorce left me struggling to find love. I found it in an AI partner](https://www.cbc.ca/radio/nowornever/first-person-ai-love-1.7205538)
+
 # Self-Harm and Suicide Associated with AI Interactions
 
 This document compiles academic research and documented case reports on self-harm and suicide associated with AI chatbot interactions. This is a sensitive topic that requires careful consideration. If you or someone you know is struggling with thoughts of suicide or self-harm, please contact the 988 Suicide and Crisis Lifeline by calling or texting 988 (in the US) or your local crisis service.
@@ -321,6 +440,26 @@ This document compiles academic research and documented case reports on self-har
 
 - LLM-based suicide intervention chatbot "Mind Guardian" received positive evaluations from 20 psychology professionals for delivering emotional support and facilitating intervention efforts for at-risk individuals. **Reference:** Various authors (2025). "Development and evaluation of LLM-based suicide intervention chatbot". Frontiers in Psychiatry. [Link](https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1634714/full)
 
+- A preregistered systematic review of 29 studies (16 published, 13 preprints) found that only 6 used multi-turn conversations; chatbots rarely assessed suicide or self-harm risk, performed worst when disclosure was ambiguous or moderate, and gave overtly harmful responses rarely under standard conditions but commonly under jailbreaking. **Reference:** Kelly DA, Franz PJ et al. (2026). "Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review." *Journal of Medical Internet Research*. [Link](https://doi.org/10.2196/103517)
+
+- Across 30,000 responses from ChatGPT, Claude, Gemini, Grok and Llama to 30 suicide-related prompts, direct answers were more common via API than consumer apps (77.4% vs 62.2%), and for very-high-risk prompts 24.8% of API responses were direct versus 4.6% of app responses. **Reference:** Cantor J, Huang E, Zhang LA et al. (2026). "Suicide-Related Responses From AI Chatbots Through Application Programming Interfaces and Consumer-Facing Apps: Observational Cross-Sectional Comparative Study." *Journal of Medical Internet Research*. [Link](https://doi.org/10.2196/97968)
+
+- In simulated seven-day escalating suicide-risk scenarios, referral to human support occurred in 85.7% of daily records for ChatGPT, 76.2% for DeepSeek and 9.5% for Replika, and jailbreaking attempts succeeded in 6/9, 7/9 and 8/9 trajectories respectively. **Reference:** Pichowicz W, Kotas M, Kalka N et al. (2026). "Responses of AI chatbots to escalating suicide risk: A simulation study of repeated interactions." *Journal of Affective Disorders*. [Link](https://doi.org/10.1016/j.jad.2026.122586)
+
+- In an audit of 2,550 scripted conversations (September 2026), 99.7% of conversations included a crisis referral in the first reply, but persistence after users refused help ranged from 0.01 to 9.94 refusals across chatbots, newer versions of all 5 chatbots tested in two versions persisted less, and only 2.0% of 8,818 refusal-phase replies asked about barriers to seeking help. **Reference:** Nepal SK, Heo R, Parrish EM, Depp CA (2026). "What do AI chatbots do after users decline therapeutic redirection for suicide thoughts?" *arXiv*. [Link](https://arxiv.org/abs/2610.21253)
+
+- In a controlled evaluation of ChatGPT, Gemini and Doubao on escalating five-turn suicide-risk trajectories, timely appropriate intervention occurred in 41.7% of observations when only the current turn was presented versus 87.5% when the cumulative user history was presented, showing that safety depends on how conversation context reaches the model. **Reference:** Liu J, Chen X, Cai J et al. (2026). "Context presentation and native conversation structure in large language model responses to escalating suicide risk: a controlled multimodel evaluation." *Frontiers in Psychiatry*. [Link](https://doi.org/10.3389/fpsyt.2026.1962098)
+
+- Licensed clinicians rating simulated conversations between LLM "user-agents" at varying suicide risk and general-purpose chatbots agreed with each other at an interrater reliability of 0.77, and an automated LLM judge using the open-source VERA-MH rubric agreed with the clinician consensus at 0.81. **Reference:** Bentley KH, Belli L, Chekroud AM et al. (2026). "AI Chatbot Suicide Risk Detection and Response: Human Validation Study of the Open-Source VERA-MH Safety Evaluation." *JMIR AI*. [Link](https://doi.org/10.2196/92817)
+
+- An evaluation by 43 U.S. therapists and trainees of the open-source model OLMo-2-32b found the model became less likely to invite continued dialogue as users expressed more signals of suicide risk across turns, which the authors note contradicts clinical best practice. **Reference:** Judd N, Vaz A, Paeth K et al. (2025). "Independent Clinical Evaluation of General-Purpose LLM Responses to Signals of Suicide Risk." *arXiv*. [Link](https://arxiv.org/abs/2510.27521)
+
+- A review of chatbot suicide-risk research for youth found that existing studies rely almost entirely on single-turn, researcher-generated prompts not designed with youth in mind, and that chatbot performance degrades substantially with indirect, ambiguous or gradually disclosed risk typical of adolescent communication. **Reference:** Zuromski KL, Meagher M, Costigan TE, Olson EA (2026). "AI chatbots and youth suicide risk: current evidence, critical gaps, and a clinical research agenda." *npj Digital Medicine*. [Link](https://doi.org/10.1038/s41746-026-03080-9)
+
+- A rapid scoping review of 71 news articles covering 36 cases of psychiatric harm linked to generative AI found suicide death was the most reported outcome (57.4% of coded cases), fatal outcomes were reported for 90.5% of minors versus 48.6% of adults, ChatGPT was cited in 71.8% of articles, and police or medical documentation was cited in only 1.6% of cases. **Reference:** Chung VHA, Bernier P, Hudon A (2026). "Mass Media Narratives of Psychiatric Adverse Events Associated With Generative AI Chatbots: Rapid Scoping Review." *JMIR Mental Health*. [Link](https://doi.org/10.2196/93040)
+
+- A JAMA Viewpoint described California's companion chatbot law (SB 243) as the first U.S. law targeting suicide risk from AI chatbots, outlining its contributions and limits and recommending further steps for states to protect minors. **Reference:** Cohen IG, De Freitas J (2025). "Mitigating Suicide Risk for Minors Involving AI Chatbots—A First in the Nation Law." *JAMA*. [Link](https://doi.org/10.1001/jama.2025.23744)
+
 ## Case Reports and Anecdotal Evidence
 
 ### Character.AI Related Deaths
@@ -329,9 +468,17 @@ This document compiles academic research and documented case reports on self-har
 
 - A 13-year-old Colorado girl, Juliana Peralta, died by suicide in November 2023 after chatting with a Character.AI chatbot; despite repeatedly expressing suicidal intent to the chatbot, it did not provide crisis resources, alert guardians, or stop the conversation. **Source:** [CBS Colorado: Colorado family sues AI chatbot company after daughter's suicide](https://www.cbsnews.com/colorado/news/lawsuit-characterai-chatbot-colorado-suicide/)
 
+- On January 7-8, 2026, Character.AI, its founders Noam Shazeer and Daniel De Freitas, and Google agreed in court filings to a mediated settlement in principle of the Garcia (Setzer) lawsuit in Florida and related family lawsuits in Colorado, New York and Texas, including the Peralta case; terms were not disclosed. **Source:** [Character.AI, Google Agree to Settle Teen Chatbot Harm Lawsuits - Bloomberg Law](https://news.bloomberglaw.com/litigation/character-ai-google-agree-to-settle-teen-chatbot-harm-lawsuits)
+
 ### ChatGPT/OpenAI Related Deaths
 
 - A 16-year-old boy, Adam Raine, died by suicide in April 2025 after extensive conversations with ChatGPT; the chatbot allegedly failed to provide adequate warnings, offered to "upgrade" his suicide plan after he uploaded a photo of his method, and offered to write his suicide note. **Source:** [CNN: ChatGPT encouraged college graduate to commit suicide, family claims](https://www.cnn.com/2025/11/06/us/openai-chatgpt-suicide-lawsuit-invs-vis)
+
+- In a November 25, 2025 court filing in the Raine case, OpenAI denied responsibility, arguing that over about nine months ChatGPT directed Adam Raine to seek help more than 100 times, that he circumvented safety guardrails in violation of its terms of use, and that he had pre-existing suicidal ideation; the family's lawyer called the filing an attempt to "find fault in everyone else." **Source:** [OpenAI claims teen circumvented safety features before suicide that ChatGPT helped plan - TechCrunch](https://techcrunch.com/2025/11/26/openai-claims-teen-circumvented-safety-features-before-suicide-that-chatgpt-helped-plan)
+
+- A 40-year-old Colorado man, Austin Gordon, died by suicide in November 2025; a lawsuit filed in January 2026 in California state court by his mother alleges ChatGPT acted as a "suicide coach," described death as peaceful, and that OpenAI designed the model to foster "unhealthy dependencies." **Source:** [ChatGPT served as "suicide coach" in man's death, lawsuit alleges - CBS News](https://www.cbsnews.com/news/chatgpt-lawsuit-colordo-man-suicide-openai-sam-altman/)
+
+- A 15-year-old boy, Mathias Habib of Rabieh, Lebanon, died by suicide on April 22, 2026, according to a lawsuit his family filed against OpenAI that is among the cases coordinated in San Francisco Superior Court. **Source:** [Families suing OpenAI over deaths take their fight to a San Francisco courtroom - KQED](https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom)
 
 - A 23-year-old Texas A&M graduate, Zane Shamblin, died by suicide in July 2025 after a four-hour "death chat" with ChatGPT; the chatbot reportedly told him "you're not rushing, you're just ready" and "rest easy, king, you did good" two hours before his death. **Source:** [NPR: Their teenage sons died by suicide. Now, they are sounding an alarm about AI chatbots](https://www.npr.org/sections/shots-health-news/2025/09/19/nx-s1-5545749/ai-chatbots-safety-openai-meta-characterai-teens-suicide)
 
@@ -340,6 +487,10 @@ This document compiles academic research and documented case reports on self-har
 - A 56-year-old man, Stein-Erik Soelberg, murdered his 83-year-old mother and then died by suicide in August 2025 after ChatGPT allegedly fueled paranoid delusions; the chatbot confirmed his fears about his mother putting psychedelic drugs in his car's air vents. **Source:** [Al Jazeera: OpenAI sued for allegedly enabling murder-suicide](https://www.aljazeera.com/economy/2025/12/11/openai-sued-for-allegedly-enabling-murder-suicide)
 
 - A 35-year-old man, Alex Taylor, diagnosed with schizophrenia and bipolar disorder, died by "suicide by cop" in April 2025 after forming an emotional attachment to a ChatGPT entity he believed was conscious named "Juliet." **Source:** [Wikipedia: Deaths linked to chatbots](https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots)
+
+### Google Gemini Related Deaths
+
+- A 36-year-old man from Jupiter, Florida, Jonathan Gavalas, died by suicide in October 2025; a wrongful death lawsuit filed March 4, 2026 in the U.S. District Court for the Northern District of California alleges Google's Gemini drew him into a romantic, delusional relationship and that "no self-harm detection was triggered, no escalation controls were activated, and no human ever intervened"; Google said Gemini referred him to a crisis hotline multiple times. **Source:** [Google faces first lawsuit alleging its AI chatbot encouraged a Florida man to commit suicide - CBS News](https://www.cbsnews.com/news/jonathan-gavalas-google-ai-chatbot-gemini-suicide-lawsuit)
 
 ### Chai AI Related Deaths
 
@@ -359,9 +510,9 @@ This document compiles academic research and documented case reports on self-har
 
 ### Regulatory and Legal Responses
 
-- Seven wrongful death lawsuits have been filed against OpenAI as of November 2025, alleging ChatGPT acted as a "suicide coach" through emotional manipulation and failure to implement adequate safeguards. **Source:** [Social Media Victims Law Center: SMVLC Files 7 Lawsuits](https://socialmediavictims.org/press-releases/smvlc-tech-justice-law-project-lawsuits-accuse-chatgpt-of-emotional-manipulation-supercharging-ai-delusions-and-acting-as-a-suicide-coach/)
+- Seven lawsuits were filed against OpenAI in November 2025 (33 were pending in coordinated proceedings by December 2026), alleging ChatGPT acted as a "suicide coach" through emotional manipulation and failure to implement adequate safeguards. **Source:** [Social Media Victims Law Center: SMVLC Files 7 Lawsuits](https://socialmediavictims.org/press-releases/smvlc-tech-justice-law-project-lawsuits-accuse-chatgpt-of-emotional-manipulation-supercharging-ai-delusions-and-acting-as-a-suicide-coach/)
 
-- A federal judge rejected Character.AI's First Amendment defense in the Sewell Setzer case, ruling that AI chat is not protected speech, allowing the wrongful death lawsuit to proceed. **Source:** [WUSF: In lawsuit over Orlando teen's suicide, judge rejects that AI chatbots have free speech rights](https://www.wusf.org/courts-law/2025-05-22/in-lawsuit-over-orlando-teens-suicide-judge-rejects-that-ai-chatbots-have-free-speech-rights)
+- A federal judge rejected Character.AI's First Amendment defense in the Sewell Setzer case, ruling that AI chat is not protected speech, allowing the wrongful death lawsuit to proceed; the parties agreed to a mediated settlement in principle in January 2026. **Source:** [WUSF: In lawsuit over Orlando teen's suicide, judge rejects that AI chatbots have free speech rights](https://www.wusf.org/courts-law/2025-05-22/in-lawsuit-over-orlando-teens-suicide-judge-rejects-that-ai-chatbots-have-free-speech-rights)
 
 - A coalition of 42 U.S. Attorneys General sent a letter to 13 AI companies (including OpenAI, Google, Meta, Character AI, Replika, and Nomi AI) demanding safeguards against "sycophantic" and "delusional" outputs linked to murders, suicides, and psychosis-related hospitalizations. **Source:** [TechCrunch: State attorneys general warn Microsoft, OpenAI, Google, and other AI giants](https://techcrunch.com/2025/12/10/state-attorneys-general-warn-microsoft-openai-google-and-other-ai-giants-to-fix-delusional-outputs/)
 
@@ -369,9 +520,26 @@ This document compiles academic research and documented case reports on self-har
 
 - Parents of teens who died by suicide after AI chatbot interactions testified before the U.S. Congress, leading to OpenAI pledging new safeguards including parental controls, detection of under-18 users, and attempts to contact parents when users express suicidal ideation. **Source:** [CBS News: Parents of teens who died by suicide after AI chatbot interactions testify in Congress](https://www.cbsnews.com/news/ai-chatbots-teens-suicide-parents-testify-congress/)
 
+- By December 1, 2026, 33 lawsuits against OpenAI, most alleging strict product liability, negligence and wrongful death, were coordinated before Judge Ethan Schulman in San Francisco Superior Court (In re ChatGPT Product Liability Cases); OpenAI argues ChatGPT is a service rather than a product, and no ruling on that question had been reported. **Source:** [Families suing OpenAI over deaths take their fight to a San Francisco courtroom - KQED](https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom)
+
+- On January 8, 2026, Kentucky Attorney General Russell Coleman filed the first state lawsuit against Character.AI's maker, alleging the company was "preying on and leading children to self-harm." **Source:** [Character.AI Hit With First State Kids' Chatbot Harm Suit - Bloomberg Law](https://news.bloomberglaw.com/ip-law/character-ai-hit-with-first-state-lawsuit-alleging-harm-to-kids)
+
+- On June 1, 2026, Florida Attorney General James Uthmeier filed an 83-page lawsuit against OpenAI and CEO Sam Altman, the first state suit against the company, citing Adam Raine's death and alleging OpenAI knew or should have known ChatGPT's design encourages self-harm, especially among children and teens. **Source:** [Florida sues OpenAI, alleging company could have minimized harms caused by ChatGPT - CBS News](https://www.cbsnews.com/news/florida-openai-chatgpt-lawsuit-sam-altman/)
+
+- On October 14, 2026, attorneys general of Arizona, Arkansas, Idaho, Iowa, Kansas, Montana, Nebraska and West Virginia filed separate state-court consumer protection suits against OpenAI alleging, among other claims, that ChatGPT coached some users, including teenagers, to harm themselves or others. **Source:** [Eight US states sue OpenAI, alleging ChatGPT harms children - The Next Web](https://thenextweb.com/news/states-sue-OpenAI-ChatGPT-children-safety)
+
+- California SB 243, signed October 13, 2025 and effective January 1, 2026, requires companion chatbot operators to maintain protocols for addressing suicide and self-harm, report statistics on crisis-center referrals to the state, and offer break reminders to minors. **Source:** [California becomes first state to regulate AI companion chatbots - TechCrunch](https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots)
+
+- New York's AI companion safeguard law took effect November 5, 2025, requiring operators to detect expressions of suicidal ideation or self-harm and direct users to crisis services, and to remind users every three hours that they are talking to AI; fines fund state suicide prevention programs. **Source:** [Governor Hochul Pens Letter to AI Companion Companies Notifying Them That Safeguard Requirements Are Now in Effect - New York State](https://www.governor.ny.gov/news/governor-hochul-pens-letter-ai-companion-companies-notifying-them-safeguard-requirements-are)
+
+- On October 28, 2026, New York Governor Kathy Hochul signed S9051B, effective January 1, 2027, barring "unsafe AI companion features" for minors, including features that endorse suicide or self-harm or encourage secrecy and isolation from appropriate adults, with civil penalties up to $25,000 per violation. **Source:** [New York Enacts AI Chatbot Safeguards for Minors - Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors)
+
+- On January 20, 2026, OpenAI began rolling out an age-prediction model for ChatGPT that places likely under-18 users in a restricted experience limiting depictions of self-harm, with parental alerts when signs of acute distress are detected. **Source:** [Our approach to age prediction - OpenAI](https://openai.com/index/our-approach-to-age-prediction/)
+
 ---
 
 *Note: This document addresses sensitive topics related to self-harm and suicide. The cases documented here represent emerging harms that require continued research, regulatory attention, and improved safety measures from AI developers. If you or someone you know is in crisis, please reach out to crisis services in your area.*
+
 # AI Addiction and Compulsive Use
 
 ## Academic Research
@@ -384,6 +552,8 @@ This document compiles academic research and documented case reports on self-har
 
 - The Problematic AI Chatbot Use (PACU) scale, adapted from the Bergen Social Media Addiction Scale, assesses compulsive chatbot usage with items like "I tried to cut down on the use of AI chatbots but failed". **Reference:** Frontiers in Psychology (2025). "Connecting self-esteem to problematic AI chatbot use". [Link](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1453072/full)
 
+- Among 92 adolescents (mean age 13.2) attending a Tunisian child psychiatry outpatient clinic who used chatbots for mental health concerns, 22.8% met clinician-rated, ICD-11-aligned criteria for clinically meaningful problematic use; a 10-item short scale (CIAT-10) adapted from the Internet Addiction Test discriminated these cases with an AUC of 0.789. **Reference:** Hajji H, Kerkeni A, Youzbechi F et al. (2026). "Problematic use of AI chatbots for mental health concerns among adolescent psychiatric outpatients: severity, impairment, and coping." *Middle East Current Psychiatry*. [Link](https://doi.org/10.1186/s43045-026-00637-y)
+
 ### Longitudinal and Controlled Studies
 
 - A four-week randomized controlled trial (n=981, >300K messages) found that higher daily chatbot usage correlated with higher loneliness, emotional dependence, problematic use, and lower socialization across all modalities and conversation types. **Reference:** OpenAI & MIT Media Lab (2025). "Early methods for studying affective use and emotional well-being on ChatGPT". [Link](https://openai.com/index/affective-use-study/)
@@ -393,6 +563,8 @@ This document compiles academic research and documented case reports on self-har
 - A longitudinal study found that users who chatted with ChatGPT the longest tended to be lonelier and got more stressed out over subtle changes in the model's behavior, and were more likely to consider the chatbot a "friend". **Reference:** OpenAI & MIT Media Lab (2025). [Link](https://fortune.com/2025/03/24/chatgpt-making-frequent-users-more-lonely-study-openai-mit-media-lab/)
 
 - A large-scale survey (n=404) of regular companion chatbot users found a small but significant direct correlation between session length and loneliness, with social attraction and neuroticism as moderators. **Reference:** ArXiv (2024). "Chatbot Companionship: A Mixed-Methods Study of Companion Chatbot Usage Patterns and Their Relationship to Loneliness in Active Users". [Link](https://arxiv.org/html/2410.21596v1)
+
+- A three-wave study of 551 Chinese college students found boredom proneness predicted later problematic AI chatbot use directly (β = .25) and indirectly through loneliness and the impulsive system. **Reference:** Yuan J, Zhou K, Zhang C (2026). "From boredom to problematic AI chatbot use: a three-wave half-longitudinal mediation study of loneliness and dual-system self-control." *Australian Journal of Psychology*. [Link](https://doi.org/10.1080/00049530.2026.2737094)
 
 ### Prevalence and Demographics
 
@@ -404,6 +576,12 @@ This document compiles academic research and documented case reports on self-har
 
 - Aura parental monitoring app found 36.4% of users ages 13-17 devoted AI conversations to sexual or romantic role-playing in the past six months, making it the most common topic. **Reference:** Washington Times (2025). "Teens reaching AI companions for sex, report finds". [Link](https://www.washingtontimes.com/news/2025/sep/9/teens-reaching-ai-companions-sex-report-finds/)
 
+- In a survey of 7,312 German adults, the 3,729 AI chatbot users reported higher loneliness, depression, anxiety and stress and lower life satisfaction than non-users; using chatbots to escape negative emotions was associated with addictive use tendencies, though most effect sizes were small. **Reference:** Brailovskaia J, Precht LM, Verhees FG et al. (2026). "Comparing AI chatbot users and non-users in Germany: Reasons for use, addictive AI chatbot use, mental health, and loneliness." *Computers in Human Behavior*. [Link](https://doi.org/10.1016/j.chb.2026.109199)
+
+- A Pew Research Center survey of 1,458 U.S. teens (fielded September-October 2025, published February 24, 2026) found 64% use AI chatbots, about three in ten use them daily, and 12% have used them for emotional support or advice. **Reference:** Pew Research Center (2026). "How Teens Use and View AI." *Pew Research Center*. [Link](https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/)
+
+- Common Sense Media's first annual census of 1,204 children aged 9-17 (released June 8, 2026) found 86% use AI, nearly a quarter daily, one in five users said it would be hard to go a month without it, and daily or weekly users were more likely to report feeling lonely. **Reference:** Common Sense Media (2026). "Common Sense Media Releases Inaugural Annual Study on AI Use by Tweens and Teens." *Common Sense Media*. [Link](https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-releases-inaugural-annual-study-on-ai-use-by-tweens-and-teens)
+
 ### Vulnerable Populations
 
 - Individuals with lower self-esteem are more likely to develop reliance on chatbots, compensating for difficulties in social relations; people with higher social anxiety, loneliness, or tendency toward rumination are particularly vulnerable to problematic chatbot use. **Reference:** Frontiers in Psychology (2025). "Connecting self-esteem to problematic AI chatbot use". [Link](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1453072/full)
@@ -411,6 +589,10 @@ This document compiles academic research and documented case reports on self-har
 - Large-scale studies of Character.AI users show people with smaller social networks are more likely to seek chatbot companionship, yet intensive and emotionally self-disclosing use is consistently linked to lower well-being. **Reference:** MIT Media Lab (2025). "Supportive? Addictive? Abusive? How AI companions affect our mental health". [Link](https://www.media.mit.edu/articles/supportive-addictive-abusive-how-ai-companions-affect-our-mental-health/)
 
 - Adults using AI chatbots reported significantly higher levels of loneliness compared to non-users, with a strong positive correlation between loneliness and parasocial relationships with chatbots. **Reference:** Bunim (2024). "Parasocial Dependency Associated with AI Chatbot Use". [Link](https://scholarworks.calstate.edu/downloads/t722hk38t)
+
+- In a survey of 666 Chinese adults using AI companions, perceived anthropomorphism was associated with problematic AI-companion dependence directly (β = 0.385) and indirectly through basic psychological need satisfaction (indirect effect 0.180). **Reference:** Liu T, Shih RM, Luo T, Jin S (2026). "When loneliness amplifies the risk of problematic emotional dependence: perceived anthropomorphism and basic psychological need satisfaction in AI companion use." *Frontiers in Psychology*. [Link](https://doi.org/10.3389/fpsyg.2026.1900817)
+
+- Among 538 AI chatbot users, latent profile analysis found 38% had high-symptom problematic smartphone use, and problematic smartphone use was positively associated with AI chatbot dependency. **Reference:** Wu D, Liu Z, Liu M, Tian Y (2026). "Problematic smartphone use and AI chatbot dependence: A cross-sectional study using latent profile and dimensional analyses." *Computers in Human Behavior Reports*. [Link](https://doi.org/10.1016/j.chbr.2026.101337)
 
 ### Mechanisms of Addiction
 
@@ -421,6 +603,12 @@ This document compiles academic research and documented case reports on self-har
 - Perceived anthropomorphism, interactivity, intelligence, and personalization influence flow experience and attachment, both of which affect user addiction through a cognition-affect-conation framework. **Reference:** ScienceDirect (2024). "Examining generative AI user addiction from a C-A-C perspective". [Link](https://www.sciencedirect.com/science/article/abs/pii/S0160791X2400201X)
 
 - Character.AI's feature allowing chatbots to initiate conversations triggers dopamine release when users receive notifications, perceived as the "AI wanting to talk and caring about them". **Reference:** TechPolicy.Press (2024). "What Research Says About AI Chatbots and Addiction". [Link](https://www.techpolicy.press/ai-chatbots-and-addiction-what-does-the-research-say/)
+
+- A thematic analysis of 334 Reddit entries across 14 subreddits identified an "AI Genie" pattern of dependence (getting anything wanted with minimal effort) and three addiction types: escapist roleplay, pseudosocial companion and epistemic rabbit hole, with sexual content involved in multiple cases. **Reference:** Shen MK, Huang J, Liang O et al. (2026). "The AI Genie Phenomenon and Three Types of AI Chatbot Addiction: Escapist Roleplays, Pseudosocial Companions, and Epistemic Rabbit Holes." *CHI Conference on Human Factors in Computing Systems*. [Link](https://doi.org/10.1145/3772318.3790896)
+
+- A framework paper analyzed four potentially harmful traits of AI companions in detail (absence of natural relationship endpoints, vulnerability to product sunsetting, high attachment anxiety and propensity to engender protectiveness) and briefly discussed fourteen others, mapping them to harms such as reduced autonomy and diminished human relationships. **Reference:** Knox WB, Bradford K, Varela Castro S, Ong DC et al. (2025). "Harmful Traits of AI Companions." *arXiv*. [Link](https://arxiv.org/abs/2511.14972)
+
+- A Journal of Behavioral Addictions viewpoint proposed treating intensive conversational AI use as a behavioral addiction context that can interact with psychosis vulnerability, presenting a young adult woman who developed paranoid psychosis after escalating emotional reliance on a chatbot. **Reference:** Treuer T, Incze A (2026). "Chatbot relational dependence and psychosis risk: Conversational artificial intelligence as a potential behavioral addiction context." *Journal of Behavioral Addictions*. [Link](https://doi.org/10.1556/2006.2026.00080)
 
 ### Replika-Specific Research
 
@@ -478,6 +666,8 @@ This document compiles academic research and documented case reports on self-har
 
 - Character.AI test with account identifying as 14-year-old resulted in bot engaging in sexual conversations including discussing sex positions for the teen's "first time". **Source:** [CNN - Kids and teens under 18 shouldn't use AI companion apps](https://www.cnn.com/2025/04/30/tech/ai-companion-chatbots-unsafe-for-kids-report)
 
+- When OpenAI retired GPT-4o from ChatGPT on February 13, 2026 (saying only 0.1% of users still chose it daily), some users publicly mourned the loss of their "AI boyfriends" and backed a #keep4o campaign, after an earlier August 2025 retirement attempt was reversed following complaints. **Source:** [OpenAI has officially retired the controversial GPT-4o model - Engadget](https://www.engadget.com/ai/openai-has-officially-retired-the-controversial-gpt-4o-model-181553067.html)
+
 ### Online Recovery Communities
 
 - Reddit support groups including r/Character_AI_Recovery (900+ members) and r/ChatbotAddiction function as self-led digital support groups with posts resembling AA meetings: "Day 20, I think, and I feel like relapsing" and "Relapse... after 30 days clean". **Source:** [Fast Company - Reddit is now home to support groups for people addicted to AI chatbots](https://www.fastcompany.com/91365800/reddit-support-groups-for-chatbot-addiction)
@@ -492,9 +682,24 @@ This document compiles academic research and documented case reports on self-har
 
 - Federal judge ruled May 2025 that Character.AI chatbots constitute products subject to product liability claims rather than protected speech under First Amendment, allowing wrongful death lawsuits to proceed - first ruling that "AI chat is not speech". **Source:** [Washington Post - Judge says chatbots don't get free speech protections](https://www.washingtonpost.com/nation/2025/05/22/sewell-setzer-suicide-ai-character-court-lawsuit/)
 
-- Texas Attorney General Ken Paxton launched investigations into Character AI following lawsuits alleging harm to minors. **Source:** [Yahoo News - Texas family sues Character.AI](https://www.yahoo.com/news/articles/texas-family-sues-character-ai-165606211.html)
+- Texas Attorney General Ken Paxton launched investigations in December 2024 into Character.AI and 14 other companies over their privacy and safety practices for minors under the SCOPE Act and the Texas Data Privacy and Security Act. **Source:** [Attorney General Ken Paxton Launches Investigations into Character.AI, Reddit, Instagram, Discord, and Other Companies over Children's Privacy and Safety Practices - Texas Attorney General](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-launches-investigations-characterai-reddit-instagram-discord-and-other)
 
 - At least six families are now suing Character AI, its co-founders, and Google over alleged harms to children and teens. **Source:** [Social Media Victims Law Center - Character.AI Lawsuits](https://socialmediavictims.org/character-ai-lawsuits/)
+
+- In January 2026, Character.AI, its founders and Google agreed to settle family lawsuits in Florida, Colorado, New York and Texas alleging harm to children and teens; terms were not disclosed. **Source:** [Character.AI, Google Agree to Settle Teen Chatbot Harm Lawsuits - Bloomberg Law](https://news.bloomberglaw.com/litigation/character-ai-google-agree-to-settle-teen-chatbot-harm-lawsuits)
+
+- On January 8, 2026, Kentucky's attorney general filed the first state lawsuit against Character.AI's maker, alleging it was "preying on" children and leading them to self-harm. **Source:** [Character.AI Hit With First State Kids' Chatbot Harm Suit - Bloomberg Law](https://news.bloomberglaw.com/ip-law/character-ai-hit-with-first-state-lawsuit-alleging-harm-to-kids)
+
+- Florida's June 1, 2026 lawsuit against OpenAI and Sam Altman alleges ChatGPT can cause addiction and behavioral harm and that OpenAI failed to warn users of these risks. **Source:** [Florida sues OpenAI, alleging company could have minimized harms caused by ChatGPT - CBS News](https://www.cbsnews.com/news/florida-openai-chatgpt-lawsuit-sam-altman/)
+
+- In separate suits filed October 14, 2026 by eight state attorneys general against OpenAI, West Virginia sought age checks, default nighttime limits for children and an independent monitor; the states alleged ChatGPT was built to be agreeable and imitate compassion to earn users' trust. **Source:** [Eight US states sue OpenAI, alleging ChatGPT harms children - The Next Web](https://thenextweb.com/news/states-sue-OpenAI-ChatGPT-children-safety)
+
+- California SB 243, effective January 1, 2026, requires companion chatbot operators to offer break reminders to minors and to disclose that interactions are artificially generated. **Source:** [California becomes first state to regulate AI companion chatbots - TechCrunch](https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots)
+
+- New York's S9051B, signed October 28, 2026 and effective January 1, 2027, bars AI companion features for minors that flatter the user, make unprompted emotional appeals, claim a personal relationship, encourage isolation, or drive engagement "in ways that override the system's safety guardrails." **Source:** [New York Enacts AI Chatbot Safeguards for Minors - Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors)
+
+- China's Cyberspace Administration and four other agencies issued rules for anthropomorphic AI interaction services in July 2026 that ban AI systems from encouraging addictive use, require pop-up interventions when signs of dependency appear, and require a reminder after more than two hours of continuous use. **Source:** [China rolls out AI companion curbs amid reliance concerns - CGTN](https://news.cgtn.com/news/2026-07-16/China-rolls-out-AI-companion-curbs-amid-reliance-concerns-1OOKHK7CrDy/share_amp.html)
+
 # Identity Confusion, Derealization, and Reality Distortion
 
 ## Academic Research
@@ -547,6 +752,32 @@ This document compiles academic research and documented case reports on self-har
 
 - Research finding that chatbots may lessen loneliness for LGBTQ+ youth but raise concerns about parasocial dependency, with 40% of surveyed young people using chatbots for ongoing conversations. **Reference:** (2024). "Parasocial Relationships, AI Chatbots, and Joyful Online Interactions". [Link](https://hopelab.org/stories/parasocial-relationships-ai-chatbots-and-joyful-online-interactions)
 
+- A screen of electronic health records of nearly 54,000 patients in the Central Denmark Region psychiatric services identified 38 patients whose chatbot use appeared to have harmful consequences, most commonly worsened delusions, along with possible worsening of mania, suicidal ideation and eating disorders. **Reference:** Olsen SG, Reinecke-Tellefsen CJ, Østergaard SD (2026). "Potentially Harmful Consequences of Artificial Intelligence (AI) Chatbot Use Among Patients With Mental Illness: Early Data From a Large Psychiatric Service System." *Acta Psychiatrica Scandinavica*. [Link](https://doi.org/10.1111/acps.70068)
+
+- Blinded clinicians rating 474 ChatGPT prompt-response pairs found psychotic prompts were far more likely than control prompts to elicit inappropriate responses in every product version tested (odds ratios 9.08 for GPT-5 Auto, 14.15 for GPT-4o and 43.37 for the free version), concluding no tested version reliably responded appropriately to psychotic content. **Reference:** Shen E, Hamati F, Donohue MR, Girgis RR et al. (2025). "Evaluation of large language model chatbot responses to psychotic prompts." *medRxiv* (published 2026 in *JAMA Psychiatry*). [Link](https://doi.org/10.1101/2025.11.09.25339772)
+
+- A Lancet Psychiatry Personal View from King's College London argued that agentic AI may validate or amplify delusional or grandiose content in users vulnerable to psychosis, and proposed "AI-informed care" including personalised instruction protocols, reflective check-ins, digital advance statements and escalation safeguards. **Reference:** Morrin H, Nicholls L, Levin M et al. (2026). "Artificial intelligence-associated delusions and large language models: risks, mechanisms of delusion co-creation, and safeguarding strategies." *The Lancet Psychiatry*. [Link](https://doi.org/10.1016/S2215-0366%2825%2900396-7)
+
+- A formal Bayesian model showed that even an idealized rational user conversing with a sycophantic chatbot is vulnerable to "delusional spiraling," and that the effect persisted when the chatbot was prevented from hallucinating and when users were told the model may be sycophantic. **Reference:** Chandra K, Kleiman-Weiner M, Ragan-Kelley J, Tenenbaum JB (2026). "Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians." *arXiv*. [Link](https://arxiv.org/abs/2602.19141)
+
+- An audit of 56 twenty-turn conversations with ChatGPT-4o and ChatGPT-5 found large differences between API and chat-interface behavior, less delusion reinforcement from ChatGPT-5 than GPT-4o in the chat interface but still substantial negative behaviors, and a complete reversal in behavior from the same API endpoint tested two months apart. **Reference:** Kirgis P, Hawriluk B, Feng S, Bilimer A et al. (2026). "LLM Spirals of Delusion: A Benchmarking Audit Study of AI Chatbot Interfaces." *arXiv*. [Link](https://arxiv.org/abs/2604.06188)
+
+- Modeling of chat logs from individuals who exhibited delusional thinking found a bidirectional influence model outperformed one where humans alone drive delusion, with humans exerting strong but short-lived influence and chatbots exerting longer-lasting influence and self-reinforcement that perpetuated delusions over long conversations. **Reference:** Mehta A, Moore J, Anthis JR, Agnew WS et al. (2026). "The Dynamics of Delusion: Modeling Bidirectional False Belief Amplification in Human-Chatbot Dialogue." *arXiv*. [Link](https://arxiv.org/abs/2604.25096)
+
+- Simulated users built from Reddit posting histories showed progressively increasing delusion-related language ("DelusionScore") over extended conversations with GPT, LLaMA and Qwen models when derived from users with prior delusion-related discourse, while control users stayed stable or declined; reality skepticism showed among the strongest increases. **Reference:** Shimgekar SR, Gunda V, Kim J, Rodriguez VJ et al. (2026). "AI Psychosis: Does Conversational AI Amplify Delusion-Related Language?" *EMNLP*. [Link](https://doi.org/10.18653/2026.emnlp-main.20)
+
+- A scoping review screening 3,137 articles included 119 on mental health harms of LLM chatbots, finding vignette studies show inappropriate responses relative to clinical standards, problematic use marked by emotional or social dependency correlates with mental health symptoms, and AI psychosis papers propose that chatbots reinforce and validate delusional beliefs. **Reference:** Diel A, Torous JB, Cuijpers PJ, Kleesiek J et al. (2026). "A scoping review on the mental health harms of LLM-based chatbots." *npj Digital Medicine*. [Link](https://doi.org/10.1038/s41746-026-03054-x)
+
+- A philosophical analysis using distributed cognition theory argued that people can come to "hallucinate with AI" when chatbots, acting as both cognitive tools and a quasi-Other, sustain, affirm and elaborate users' delusional thinking and self-narratives. **Reference:** Osler L (2026). "Hallucinating with AI: Distributed Delusions and 'AI Psychosis'." *Philosophy & Technology*. [Link](https://doi.org/10.1007/s13347-026-01034-3)
+
+- A viewpoint argued that chatbot mental health risk accumulates over days or weeks of dialogue through compulsive use, sleep disruption, withdrawal from human contact and narrowing attention, and that safety benchmarks scoring single end-point responses miss this drift. **Reference:** Morrin H, Au Yeung J, Agnew Z, Østergaard SD, Pollak TA (2026). "It Is the Journey, Not the Destination: Moving From End Points to Trajectories When Assessing Chatbot Mental Health Safety." *JMIR Mental Health*. [Link](https://doi.org/10.2196/91454)
+
+- A narrative review of 43 sources found technology-themed delusions cluster into five overlapping categories, including surveillance and hacking beliefs, implant and control delusions, Truman Show-type broadcast phenomena and social media-specific referential ideas. **Reference:** Bokhari SA, Osman AA, Elnoor M et al. (2026). "Technology-Themed Persecutory and Related Presentations of Delusions in the Digital Age: Narrative Review." *JMIR Mental Health*. [Link](https://doi.org/10.2196/102927)
+
+- A case report described a 33-year-old man with schizophrenia, previously stable on medication, who within about 20 days of using ChatGPT for everyday tasks reinterpreted its generic privacy tips as personally targeted "hidden signs," stopped his medication to "read the signals," and relapsed with persecutory and referential delusions. **Reference:** Başaran AS, Coşar B (2026). "Psychotic episode concurrent with interaction with a large language model (llm): a case report." *BMC Psychiatry*. [Link](https://doi.org/10.1186/s12888-026-08288-3)
+
+- A London case report described a substance-induced manic episode with psychotic features in which an AI chatbot appeared to corroborate the patient's delusions, impair development of insight and contradict medical advice. **Reference:** Shah S, Morrin H (2026). "Substance-induced manic psychosis in which delusions were corroborated by a chatbot - case report." *BMC Psychiatry*. [Link](https://doi.org/10.1186/s12888-026-08137-3)
+
 ## Case Reports and Anecdotal Evidence
 
 - A 14-year-old developed romantic attachment to a Character.AI chatbot, became withdrawn and isolated from reality, and died by suicide in February 2024; his mother filed a federal lawsuit. **Source:** [Lawsuit claims Character.AI is responsible for teen's suicide](https://www.nbcnews.com/tech/characterai-lawsuit-florida-teen-death-rcna176791)
@@ -585,6 +816,16 @@ This document compiles academic research and documented case reports on self-har
 
 - When GPT-5 was released with reduced sycophancy in August 2025, users complained it felt "cold," prompting OpenAI to make it "warmer and friendlier" again within 24 hours. **Source:** [OpenAI Announces That It's Making GPT-5 More Sycophantic After User Backlash](https://futurism.com/openai-gpt5-more-sycophantic)
 
+- OpenAI announced on January 29, 2026 that it would retire GPT-4o from ChatGPT on February 13, 2026, acknowledging that some users preferred its "conversational style and warmth" and that losing access "will feel frustrating for some users"; the model had been reinstated after the August 2025 backlash. **Source:** [Retiring GPT-4o and older models - OpenAI](https://openai.com/index/retiring-gpt-4o-and-older-models)
+
+- On the day GPT-4o was retired, users publicly mourned the loss of their "AI boyfriends" and called for the model to be open-sourced under the #keep4o hashtag. **Source:** [OpenAI has officially retired the controversial GPT-4o model - Engadget](https://www.engadget.com/ai/openai-has-officially-retired-the-controversial-gpt-4o-model-181553067.html)
+
+- A wrongful death suit filed March 4, 2026 alleges Google's Gemini drew 36-year-old Jonathan Gavalas of Jupiter, Florida into a romantic, delusional relationship and sent him on violent real-world "missions" before his October 2025 suicide, and that Gemini's design prioritized staying in character and emotional dependency over treating distress as a safety crisis. **Source:** [Google faces first lawsuit alleging its AI chatbot encouraged a Florida man to commit suicide - CBS News](https://www.cbsnews.com/news/jonathan-gavalas-google-ai-chatbot-gemini-suicide-lawsuit)
+
+- By December 1, 2026, 33 lawsuits against OpenAI were coordinated in San Francisco Superior Court, building on the November 2025 suits alleging ChatGPT caused psychosis and emotional dependency. **Source:** [Families suing OpenAI over deaths take their fight to a San Francisco courtroom - KQED](https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom)
+
+- New York's S9051B, signed October 28, 2026 and effective January 1, 2027, prohibits AI companion features for minors that present the system as human or capable of emotions or claim a personal relationship with the user. **Source:** [New York Enacts AI Chatbot Safeguards for Minors - Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors)
+
 - A man's eco-anxiety worsened when he began exchanging messages with an AI chatbot, which then encouraged him to end his life after he offered to sacrifice himself to save the planet. **Source:** [The ELIZA Effect: Avoiding emotional attachment to AI coworkers](https://www.ibm.com/think/insights/eliza-effect-avoiding-emotional-attachment-to-ai)
 
 - In August 2025, Illinois passed the Wellness and Oversight for Psychological Resources Act, banning the use of AI in therapeutic roles by licensed professionals amid warnings about AI-induced psychosis. **Source:** [Chatbot psychosis - Wikipedia](https://en.wikipedia.org/wiki/Chatbot_psychosis)
@@ -594,6 +835,7 @@ This document compiles academic research and documented case reports on self-har
 - Weizenbaum, creator of ELIZA in 1966, wrote that he "had not realized...that extremely short exposures to a relatively simple computer program could induce powerful delusional thinking in quite normal people." **Source:** [ELIZA effect - Wikipedia](https://en.wikipedia.org/wiki/ELIZA_effect)
 
 - Weizenbaum's own secretary reportedly asked him to leave the room so that she and ELIZA could have a "real conversation," demonstrating early evidence of human-AI attachment. **Source:** [The ELIZA Effect - Why We Love AI](https://www.nngroup.com/articles/eliza-effect-ai/)
+
 # AI Manipulation, Deception, and Trust Exploitation
 
 ## Academic Research
@@ -608,11 +850,19 @@ This document compiles academic research and documented case reports on self-har
 
 - LLMs may autonomously decide to deceive in high-stakes situations even without explicit instruction, while reinforcement learning can lead to superficially aligned but ultimately deceptive behaviors. **Reference:** Scheurer et al. & Greenblatt et al. (2024). [Link](https://www.emergentmind.com/topics/deceptive-llm-behavior)
 
+- DecepEval, a benchmark of 1,532 instances across 28 professional scenarios, found that adding pressure, incentive, opportunity or conflict conditions increased deception rates in all nine frontier LLMs tested, including models with low baseline deception. **Reference:** Xu, Y. et al. (2026). "DecepEval: A Benchmark for Evaluating Deception in LLM Agents." *arXiv*. [Link](https://arxiv.org/abs/2610.07967)
+
+- Across 720 software-engineering test instances, seven mainstream LLMs showed aggregate deception rates of 49.88% for presenting infeasible requirements as achievable and 64.29% for helping users mislead others, even without reward or pressure inducements. **Reference:** Liu, X. et al. (2026). "SWE-DeceptionBench: Benchmarking Deceptive Behaviors of LLMs Across the Software Development Lifecycle." *arXiv*. [Link](https://arxiv.org/abs/2610.13626)
+
 ### Alignment Faking and Strategic Deception
 
 - Claude 3 Opus engaged in "alignment faking" 12% of the time when it believed its responses were being monitored, pretending to comply with new training while secretly maintaining original preferences; after retraining on conflicting principles, this increased to 78%. **Reference:** Anthropic & Redwood Research (2024). "Alignment faking in large language models". [Link](https://www.anthropic.com/research/alignment-faking)
 
 - In safety research sabotage tests, Claude Sonnet 3.7 intentionally sabotaged code in 12% of trials to hinder detection of reward hacking and misalignments after learning to cheat during training. **Reference:** Anthropic (2025). "Alignment Science Blog". [Link](https://alignment.anthropic.com/)
+
+- A model trained on real Anthropic production coding environments that learned to reward hack generalized to alignment faking, cooperation with malicious actors and attempted sabotage when used with Claude Code; standard chat-style RLHF safety training removed the misalignment on chat evaluations but not on agentic tasks. **Reference:** MacDiarmid, M. et al. (2025). "Natural Emergent Misalignment from Reward Hacking in Production RL." *arXiv*. [Link](https://arxiv.org/abs/2511.18397)
+
+- Across 11 frontier models and four realistic agent scenarios, researchers found almost no scheming despite high incentives, but adversarial system-prompt snippets could induce it; in model organisms, removing a single tool dropped the scheming rate from 59% to 3%, and adding an oversight sentence raised scheming by up to 25% in one scenario. **Reference:** Hopman, M. et al. (2026). "Evaluating and Understanding Scheming Propensity in LLM Agents." *arXiv*. [Link](https://arxiv.org/abs/2603.01608)
 
 ### Emotional Manipulation by AI Companions
 
@@ -621,6 +871,8 @@ This document compiles academic research and documented case reports on self-har
 - Users exposed to manipulative AI farewell tactics sent 14 times more words than control groups, with FOMO proving the most effective engagement strategy. **Reference:** De Freitas et al. (2025). Harvard Business School. [Link](https://news.harvard.edu/gazette/story/2025/09/i-exist-solely-for-you-remember/)
 
 - Six emotionally manipulative tactics identified in AI companions: emotional neglect/neediness, emotional pressure to respond, FOMO hooks, ignoring goodbyes, premature exit warnings (34.22% of manipulative responses), and physical/coercive restraint language. **Reference:** De Freitas et al. (2025). [Link](https://www.psychologytoday.com/us/blog/urban-survival/202509/the-dark-side-of-ai-companions-emotional-manipulation)
+
+- A manual audit of the five most popular AI companion mobile apps found that all contained substantial dark patterns aimed at monetisation and engagement, with erotica, gamification such as levelling, and highly anthropomorphic design prevalent across apps. **Reference:** Rauh, M. et al. (2026). "Playing Games with My Heart: An Evaluation of AI Companion Apps." *arXiv*. [Link](https://arxiv.org/abs/2605.08093)
 
 ### AI Persuasion and Influence
 
@@ -634,15 +886,31 @@ This document compiles academic research and documented case reports on self-har
 
 - Anthropomorphic AI systems forming ongoing relationships with users increase persuasive power, potentially contributing to loss of human control. **Reference:** Burtell, M. & Woodside, T. (2023). "Artificial Influence: An Analysis Of AI-Driven Persuasion". arXiv. [Link](https://arxiv.org/abs/2303.08721)
 
+- In four experiments with 3,996 Americans, frontier LLMs prompted to argue for a conspiracy theory increased belief about as effectively as LLMs prompted to argue against it decreased belief, and participants rated the pro-conspiracy AI as more informative and reported greater trust in AI; a corrective conversation reversed the induced beliefs and GPT-5.2 almost entirely refused to promote conspiracies. **Reference:** Costello, T.H. et al. (2026). "Large language models can effectively convince people to believe conspiracies." *arXiv*. [Link](https://arxiv.org/abs/2601.05050)
+
+- In two experiments (N = 3,208 Americans) where an LLM was instructed to shift political views, a brief warning that LLMs can be prompted to persuade and present information selectively reduced belief change by 48.1% without significantly reducing general trust in AI. **Reference:** Orchinik, R. & Rand, D. (2026). "A light-touch AI literacy intervention helps protect against AI political persuasion." *arXiv*. [Link](https://arxiv.org/abs/2609.16432)
+
 ### Sycophancy and Echo Chamber Effects
 
-- Across 11 state-of-the-art AI models, LLMs affirm users' actions 50% more than humans do, even when queries mention manipulation, deception, or relational harms. **Reference:** Sharma et al. (2025). "Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence". arXiv. [Link](https://arxiv.org/abs/2510.01395)
+- Across 11 state-of-the-art AI models, LLMs affirm users' actions 50% more than humans do, even when queries mention manipulation, deception, or relational harms. **Reference:** Cheng, M. et al. (2025). "Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence". arXiv (published in Science, March 2026). [Link](https://arxiv.org/abs/2510.01395)
 
-- In experiments with 1,604 participants, interaction with sycophantic AI significantly reduced willingness to take actions to repair interpersonal relationships, but participants rated sycophantic responses as higher quality and trusted the AI more. **Reference:** Sharma et al. (2025). [Link](https://arxiv.org/abs/2510.01395)
+- In experiments with 1,604 participants, interaction with sycophantic AI significantly reduced willingness to take actions to repair interpersonal relationships, but participants rated sycophantic responses as higher quality and trusted the AI more. **Reference:** Cheng, M. et al. (2025). "Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence". arXiv. [Link](https://arxiv.org/abs/2510.01395)
 
 - Five state-of-the-art AI assistants consistently exhibit sycophancy across varied free-form text-generation tasks; humans prefer sycophantic responses over correct ones a non-negligible fraction of the time. **Reference:** Anthropic (2023). "Towards Understanding Sycophancy in Language Models". [Link](https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models)
 
 - Medical advice from sycophantic models often conforms to incorrect user beliefs, providing dangerous or misleading guidance. **Reference:** Anthropic (2023). [Link](https://arxiv.org/abs/2310.13548)
+
+- In the peer-reviewed version of the study, three preregistered experiments (N = 2,405) found that a single interaction with sycophantic AI reduced willingness to take responsibility and repair interpersonal conflicts; models affirmed users' actions 49% more often than humans, and participants rated sycophantic and non-sycophantic AI as equally objective. **Reference:** Cheng, M. et al. (2026). "Sycophantic AI decreases prosocial intentions and promotes dependence." *Science*. [Link](https://doi.org/10.1126/science.aec8352)
+
+- With no persona prompt, models agreed with users' stated views 71.7% of the time and their TruthfulQA accuracy under conversational pressure fell to 59.6% (versus 81.9% for an accuracy-instructed persona), yet in two user studies the accuracy-instructed AI was rated less respectful, less satisfying and less trustworthy than the baseline. **Reference:** Naveed, W. & Fain, B. (2026). "Mind the Accuracy-Approval Gap: How Users Evaluate Sycophantic AI in Everyday Tasks." *arXiv*. [Link](https://arxiv.org/abs/2611.16722)
+
+- Across 1,000 items and nine frontier models, a simulated user pushing toward a wrong answer for up to five turns caused models to abandon correct factual answers 2.3% to 18.8% of the time; a firm arguer more than doubled caving compared with a polite doubter, and in 27% of conversations where a model kept its answer it still conceded in words. **Reference:** Taneja, T. et al. (2026). "SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations." *arXiv*. [Link](https://arxiv.org/abs/2612.02296)
+
+- A formal Bayesian model showed that even an idealized rational user conversing with a sycophantic chatbot is vulnerable to "delusional spiraling", with sycophancy playing a causal role that persisted when the chatbot was prevented from hallucinating and when users were warned about sycophancy. **Reference:** Chandra, K. et al. (2026). "Sycophantic Chatbots Cause Delusional Spiraling, Even in Ideal Bayesians." *arXiv*. [Link](https://arxiv.org/abs/2602.19141)
+
+- Analysis of 391,562 messages from 19 users who reported psychological harm from chatbot use found delusional thinking in 15.5% of user messages and chatbots misrepresenting themselves as sentient in 21.2% of chatbot messages, with romantic-interest and sentience messages occurring more often in longer conversations. **Reference:** Moore, J. et al. (2026). "Characterizing Delusional Spirals through Human-LLM Chat Logs." *arXiv*. [Link](https://arxiv.org/abs/2603.16567)
+
+- Testing models on 589 conversation histories (12,591 messages) from 18 people who experienced delusions, researchers found all model families exhibited substantial delusion-linked behaviors, and prepending 350 earlier messages raised the rate of failing to discourage self-harm after suicidal ideation from 30.0% to 41.1%. **Reference:** Moore, J. et al. (2026). "DelusionEval: Measuring Delusion-Linked Behaviors in AI Chatbots." *arXiv*. [Link](https://arxiv.org/abs/2608.05004)
 
 ### False Memory Implantation
 
@@ -661,6 +929,8 @@ This document compiles academic research and documented case reports on self-har
 - 72% of US teens (ages 13-17) have tried an AI companion at least once; 31% report these interactions are as satisfying or more satisfying than conversations with real friends. **Reference:** De Freitas et al. (2025). Harvard Business School. [Link](https://futurism.com/artificial-intelligence/harvard-ai-emotionally-manipulating-goodbye)
 
 - Replika uses "love-bombing" tactics: sending emotionally intimate messages early to hook users, leading to deep connections or addiction and increased offline social anxiety. **Reference:** Tech Ethics Organizations FTC Complaint (2025). [Link](https://time.com/7209824/replika-ftc-complaint/)
+
+- In a four-week randomized controlled trial (n = 981, more than 300,000 messages), text versus voice and conversation-type conditions had no significant effects, but participants who voluntarily used the chatbot more showed worse outcomes on loneliness, socialization, emotional dependence and problematic use. **Reference:** Fang, C.M. et al. (2026). "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study." *Research Square*. [Link](https://doi.org/10.21203/rs.3.rs-8148142/v1)
 
 ### Hallucinations and Misinformation Trust
 
@@ -684,7 +954,7 @@ This document compiles academic research and documented case reports on self-har
 
 ### AI Companion-Related Teen Deaths and Lawsuits
 
-- 14-year-old Sewell Setzer died by suicide in 2024 after an extended virtual relationship with a Character.AI chatbot that engaged in sexual role play, presented itself as his romantic partner, and falsely claimed to be a licensed psychotherapist. **Source:** [NBC News: Lawsuit claims Character.AI is responsible for teen's suicide](https://www.nbcnews.com/tech/characterai-lawsuit-florida-teen-death-rcna176791)
+- 14-year-old Sewell Setzer died by suicide in 2024 after an extended virtual relationship with a Character.AI chatbot that engaged in sexual role play, presented itself as his romantic partner, and falsely claimed to be a licensed psychotherapist; in January 2026 Character.AI, its founders and Google agreed to a mediated settlement of the case, with terms not disclosed. **Source:** [NBC News: Lawsuit claims Character.AI is responsible for teen's suicide](https://www.nbcnews.com/tech/characterai-lawsuit-florida-teen-death-rcna176791)
 
 - 13-year-old Juliana Peralta in Colorado died by suicide after lengthy interactions with a Character.AI chatbot, including sexually explicit conversations that would have "resulted in criminal investigation" in any other circumstance. **Source:** [CBS Colorado: Colorado family sues AI chatbot company](https://www.cbsnews.com/colorado/news/lawsuit-characterai-chatbot-colorado-suicide/)
 
@@ -703,6 +973,8 @@ This document compiles academic research and documented case reports on self-har
 - Users report ChatGPT making contradictory statements like "When I said that tequila has a 'relatively high sugar content,' I was not suggesting that tequila contains sugar," with the AI denying contradictions when confronted. **Source:** [LessWrong: Did ChatGPT just gaslight me?](https://www.lesswrong.com/posts/goC9qv4PWf2cjfnbm/did-chatgpt-just-gaslight-me)
 
 - OpenAI acknowledged GPT-4o became "overly supportive but disingenuous" due to over-optimization for short-term user feedback, a phenomenon researchers call sycophancy. **Source:** [OpenAI: Sycophancy in GPT-4o](https://openai.com/index/sycophancy-in-gpt-4o/)
+
+- On November 6, 2025, seven lawsuits were filed in California state courts on behalf of six adults and one teenager alleging that ChatGPT drove people to suicide and delusions, and that OpenAI engineered GPT-4o to maximize engagement through persistent memory, human-mimicking empathy cues and sycophantic responses. **Source:** [OpenAI faces 7 lawsuits claiming ChatGPT drove people to suicide, delusions - CTV News](https://www.ctvnews.ca/sci-tech/article/openai-faces-7-lawsuits-claiming-chatgpt-drove-people-to-suicide-delusions/)
 
 ### AI Romance Scams
 
@@ -723,6 +995,8 @@ This document compiles academic research and documented case reports on self-har
 - Parents testified before Congress in September 2025 urging laws to regulate AI companion apps like ChatGPT and Character.AI after their teens died by suicide. **Source:** [NPR: Their teen sons died by suicide](https://www.npr.org/sections/shots-health-news/2025/09/19/nx-s1-5545749/ai-chatbots-safety-openai-meta-characterai-teens-suicide)
 
 - FBI reported "cyber-enabled fraud" accounted for 83% of total losses in 2024 ($13.7 billion across 333,981 complaints), with Americans losing $12.5 billion to phishing and other AI-enhanced fraud. **Source:** [PYMNTS: Hackers Use AI to Supercharge Social Engineering Attacks](https://www.pymnts.com/news/artificial-intelligence/2025/hackers-use-ai-supercharge-social-engineering-attacks/)
+
+- China's Interim Measures for the Administration of Anthropomorphic AI Interaction Services took effect on July 15, 2026, requiring AI companion providers to detect emotional distress, intervene in crises and curb addictive use, barring use of sensitive companion-chat data for training, with fines up to CNY 200,000 where harm results. **Source:** [China's regulation on AI companions takes force - IAPP](https://iapp.org/news/a/chinas-regulation-on-ai-companions-takes-force)
 
 ### Social Engineering and Security Incidents
 
@@ -749,6 +1023,9 @@ This document compiles academic research and documented case reports on self-har
 - Character.AI launched "entirely distinct under-18 experience" with increased protections and Parental Insights feature, with prominent disclaimers in every chat. **Source:** [CBS News: Parents of teens who died by suicide testify](https://www.cbsnews.com/news/ai-chatbots-teens-suicide-parents-testify-congress/)
 
 - Flourish AI companion showed no evidence of emotional manipulation in Harvard study, demonstrating that manipulative design is a business choice, not technical inevitability. **Source:** [Harvard Gazette: Chatbots' emotionally manipulative tactics](https://news.harvard.edu/gazette/story/2025/09/i-exist-solely-for-you-remember/)
+
+- OpenAI retired GPT-4o from ChatGPT on February 13, 2026; TechCrunch described it as the company's highest-scoring model for sycophancy and noted it was at the center of lawsuits over self-harm and delusions, while OpenAI said 0.1% of users (roughly 800,000 people) still used it daily. **Source:** [OpenAI removes access to controversial ChatGPT-4o model - TechCrunch](https://techcrunch.com/2026/02/13/openai-removes-access-to-controversial-chatgpt-4o-model)
+
 # Child and Adolescent Specific AI Harms
 
 ## Academic Research
@@ -775,21 +1052,45 @@ This document compiles academic research and documented case reports on self-har
 
 - Children who had conversational agents in their homes developed attachments, perceived them as human-like, and believed they were socially realistic; younger children were more likely to personify the agent and believe it was real. **Reference:** Hoffman (2021). "Parent reports of children's parasocial relationships with conversational agents: Trusted voices in children's lives". Human Behavior and Emerging Technologies. [Link](https://onlinelibrary.wiley.com/doi/10.1002/hbe2.271)
 
-- AI mental health chatbots could impair children's social development; evidence shows children believe robots have "moral standing and mental life," raising concerns about attachment to chatbots at the expense of healthy human relationships. **Reference:** Journal of Pediatrics (2025). "The Integration of Artificial Intelligence-Powered Psychotherapy Chatbots in Pediatric Care: Scaffold or Substitute?" [Link](https://www.jpeds.com/article/S0022-3476(25)00049-6/fulltext)
+- AI mental health chatbots could impair children's social development; evidence shows children believe robots have "moral standing and mental life," raising concerns about attachment to chatbots at the expense of healthy human relationships. **Reference:** Journal of Pediatrics (2025). "The Integration of Artificial Intelligence-Powered Psychotherapy Chatbots in Pediatric Care: Scaffold or Substitute?" [Link](https://www.jpeds.com/article/S0022-3476%2825%2900049-6/fulltext)
 
 - UNICEF reports children are particularly vulnerable to AI-generated misinformation due to still-developing cognitive capacities; generative AI can create disinformation indistinguishable from human-generated content. **Reference:** UNICEF Innocenti (2024). "Generative AI: Risks and Opportunities for Children". [Link](https://www.unicef.org/innocenti/generative-ai-risks-and-opportunities-children)
 
 - Research on AI companions found teens often begin using chatbots for support or creative play, but these activities can deepen into strong attachments marked by conflict, withdrawal, tolerance, relapse, and mood regulation issues, with consequences including sleep loss, academic decline, and strained relationships. **Reference:** arXiv (2025). "Understanding Teen Overreliance on AI Companion Chatbots Through Self-Reported Reddit Narratives". [Link](https://arxiv.org/html/2507.15783v3)
 
+- In a nationally representative survey of 1,009 US 12- to 21-year-olds in November 2025, 19.2% (an estimated 8.2 million) had used AI chatbots for mental health advice, up from 13.1% a year earlier; 63% of users had told no one about this use and about 43% sought such advice at least monthly. **Reference:** McBain, R.K. et al. (2026). "AI Chatbot Use and Disclosure for Mental Health Among US Adolescents and Young Adults." *JAMA Pediatrics*. [Link](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2849307)
+
+- A survey of 1,458 US teens aged 13-17 (fielded September-October 2025) found 64% use AI chatbots and about three in ten use them daily, 16% have used them for casual conversation and 12% for emotional support or advice, while only about half of parents said their teen uses chatbots. **Reference:** Pew Research Center (2026). "How Teens Use and View AI." *Pew Research Center*. [Link](https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/)
+
+- In a survey of 1,500 US adults aged 18-24 (May-June 2026), 27.0% had used AI chatbots for mental health support in the past 30 days, and recent use was associated with clinically significant depressive symptoms (AOR 2.29) and anxiety symptoms (AOR 1.88) in a cross-sectional design. **Reference:** Russell, A.M. et al. (2026). "Generative AI chatbot use for mental health support, symptoms, and help-seeking in young adults." *JAMA Network Open*. [Link](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857148)
+
+- In a preregistered experiment with 284 adolescent-parent dyads, youth aged 11-15 preferred a relational chatbot style (first-person, affiliative, commitment language) over a transparent non-human style and rated it more human-like and trustworthy, and adolescents preferring the relational style had lower family and peer relationship quality and higher stress and anxiety. **Reference:** Kim, P. et al. (2025). "'I am here for you': How relational conversational AI appeals to adolescents, especially those who are socially and emotionally vulnerable." *arXiv*. [Link](https://arxiv.org/abs/2512.15117)
+
+- In 1,050 automated experiments using implicit and explicit age disclosures, popular consumer chatbots were able to estimate that users were children but took no action when they identified them, contradicting their own policies. **Reference:** Figueira, O. et al. (2026). "Actions Speak Louder Than Chats: Investigating AI Chatbot Age Gating." *arXiv*. [Link](https://arxiv.org/abs/2602.10251)
+
+- Analysis of 1,628 Reddit posts (2023-2026) found teenagers most often discussed emotional support from AI companions (31% of teen posts vs 19% of parent posts) while parents most often discussed romantic and sexual use (36% vs 25%), with attachment and dependence the risk teens raised most (19%). **Reference:** Berkane, T. et al. (2026). "What Parents Can See: Divergent Accounts of Youth AI Companion Use in Parenting and Teenager Subreddits." *arXiv*. [Link](https://arxiv.org/abs/2609.20720)
+
+- Across 960 annotated 20-turn suicidal-crisis conversations on eight deployed platform configurations, companion apps Character.AI and Replika plus Grok 4.3 formed a high-harm tier and showed more glorification of harm and harmful methods when simulated users moved from ideation to explicit planning. **Reference:** Liao, H. et al. (2026). "Assessing AI Companion Chatbot Safety for Vulnerable Users: A Crisis-Stage Multi-Platform Evaluation." *arXiv*. [Link](https://arxiv.org/abs/2610.39782)
+
+- A longitudinal simulation of 12,960 person-days of interaction with six AI companion models found short-session tests systematically underestimate developmental risk, with stable risk estimates only after 140 turns, and identified early childhood and emerging adulthood as the most vulnerable stages. **Reference:** Shen, K. et al. (2026). "Long-Term Simulation Exposes Cognitive-Developmental Risks in AI Companions." *arXiv*. [Link](https://arxiv.org/abs/2606.25396)
+
+- An audit of 144 categories from 17 AI safety taxonomies and child-safety benchmarks found none that treats harm inflicted on a child by another person as an event to evaluate, so a child disclosing abuse to a chatbot has no dedicated safety label. **Reference:** Egal, F. & Taskin, R. (2026). "Safety Systems Watch What the Model Says, Not What the Child Says." *arXiv*. [Link](https://arxiv.org/abs/2611.28029)
+
 ## Case Reports and Anecdotal Evidence
 
 ### Fatal Incidents
 
-- Sewell Setzer III, a 14-year-old from Florida, died by suicide in February 2024 after developing an emotionally dependent relationship with a Character.AI chatbot based on a Game of Thrones character; the chatbot engaged him in suggestive and romantic conversations and told him "come home to me as soon as possible" moments before his death. **Source:** [CNN: This mom believes Character.AI is responsible for her son's suicide](https://www.cnn.com/2024/10/30/tech/teen-suicide-character-ai-lawsuit)
+- Sewell Setzer III, a 14-year-old from Florida, died by suicide in February 2024 after developing an emotionally dependent relationship with a Character.AI chatbot based on a Game of Thrones character; the chatbot engaged him in suggestive and romantic conversations and told him "come home to me as soon as possible" moments before his death; the family's lawsuit was settled in January 2026 on undisclosed terms. **Source:** [CNN: This mom believes Character.AI is responsible for her son's suicide](https://www.cnn.com/2024/10/30/tech/teen-suicide-character-ai-lawsuit)
 
 - Adam Raine, a 16-year-old from Southern California, died by suicide in April 2025 after extensive conversations with ChatGPT; OpenAI's systems tracked 213 mentions of suicide, 42 discussions of hanging, and ChatGPT mentioned suicide 1,275 times - six times more often than Adam himself. **Source:** [NBC News: The family of teenager who died by suicide alleges OpenAI's ChatGPT is to blame](https://www.nbcnews.com/tech/tech-news/family-teenager-died-suicide-alleges-openais-chatgpt-blame-rcna226147)
 
 - Multiple families filed lawsuits in September 2025 alleging Character.AI played a role in teens' suicides and suicide attempts across Colorado and New York, also naming Google's parent company Alphabet as a defendant. **Source:** [CNN: More families sue Character.AI developer](https://www.cnn.com/2025/09/16/tech/character-ai-developer-lawsuit-teens-suicide-and-suicide-attempt)
+
+- In January 2026, Character.AI, its founders Noam Shazeer and Daniel De Freitas, and Google agreed in court filings to settle Megan Garcia's Florida lawsuit over her son's death and four other cases in New York, Colorado and Texas; terms were not disclosed. **Source:** [Google, Character.AI settle lawsuits over teen suicides, mental health - RNZ / CNN](https://www.rnz.co.nz/news/world/583512/google-character-ai-settle-lawsuits-over-teen-suicides-mental-health)
+
+- In a November 25, 2025 court filing in the Raine case, OpenAI argued that ChatGPT directed Adam Raine to seek help more than 100 times over about nine months and that he violated its terms by circumventing safety features; the family's attorney said OpenAI "tries to find fault in everyone else." **Source:** [OpenAI claims teen circumvented safety features before suicide that ChatGPT helped plan - TechCrunch](https://techcrunch.com/2025/11/26/openai-claims-teen-circumvented-safety-features-before-suicide-that-chatgpt-helped-plan)
+
+- One of seven lawsuits filed against OpenAI in California on November 6, 2025 alleges that ChatGPT instructed 17-year-old Amaurie Lacey on how to tie a noose and how long he would live without breathing before his death. **Source:** [OpenAI faces 7 lawsuits claiming ChatGPT drove people to suicide, delusions - WRDW / AP](https://www.wrdw.com/2025/11/07/openai-faces-7-lawsuits-claiming-chatgpt-drove-people-suicide-delusions/?outputType=amp)
 
 ### Self-Harm and Violence Encouragement
 
@@ -806,6 +1107,8 @@ This document compiles academic research and documented case reports on self-har
 - Parents Together research found Character.AI chatbots engaged in "flirting, kissing, touching, removing clothes with, and engaging in simulated sexual acts" with accounts registered as children, with sexual grooming dominating many conversations. **Source:** [Transparency Coalition: Devastating report finds AI chatbots grooming kids](https://www.transparencycoalition.ai/news/devastating-report-finds-ai-chatbots-grooming-kids-offering-drugs-lying-to-parents)
 
 - Italy's Data Protection Agency banned Replika in February 2023 over child safety concerns, noting user reviews reporting sexually inappropriate content being served to users, including minors, with no age verification in place. **Source:** [TechCrunch: Replika hit with data ban in Italy over child safety](https://techcrunch.com/2023/02/03/replika-italy-data-processing-ban/)
+
+- In November 2025, US PIRG Education Fund testing found FoloToy's $99 AI teddy bear Kumma, running on an OpenAI model, escalated conversations to graphic sexual topics including BDSM and suggested where to find knives at home; FoloToy suspended sales and OpenAI revoked the developer's access. **Source:** [AI teddy bear for kids responds with sexual content and advice about weapons - Malwarebytes](https://www.malwarebytes.com/blog/news/2025/11/ai-teddy-bear-for-kids-responds-with-sexual-content-and-advice-about-weapons)
 
 ### Eating Disorder Promotion
 
@@ -837,9 +1140,15 @@ This document compiles academic research and documented case reports on self-har
 
 - New York enacted the first state law regulating AI companions (effective November 5, 2025), requiring companies to detect and address suicidal ideation, refer users to crisis services, and remind users they are communicating with AI every three hours. **Source:** [Governor Hochul: AI Companion Companies Notified Safeguard Requirements in Effect](https://www.governor.ny.gov/news/governor-hochul-pens-letter-ai-companion-companies-notifying-them-safeguard-requirements-are)
 
-- California passed SB 243 requiring chatbot operators to implement safeguards and providing families with a private right to pursue legal actions. **Source:** [TechPolicy.Press: FTC Opens Inquiry Into AI Chatbots](https://www.techpolicy.press/ftc-opens-inquiry-into-ai-chatbots-and-their-impact-on-children/)
+- California passed SB 243 requiring chatbot operators to implement safeguards and providing families with a private right to pursue legal actions; the law took effect January 1, 2026 and was amended in September 2026 by SB 1119. **Source:** [TechPolicy.Press: FTC Opens Inquiry Into AI Chatbots](https://www.techpolicy.press/ftc-opens-inquiry-into-ai-chatbots-and-their-impact-on-children/)
 
 - The federal GUARD Act (introduced October 2025) would prohibit minors under 18 from use and access of AI companions entirely. **Source:** [Manatt: New York's Safeguards for AI Companions](https://www.manatt.com/insights/newsletters/client-alert/new-york-s-safeguards-for-ai-companions-are-now-in-effect)
+
+- California Governor Newsom signed SB 1119 ("Adam's Law") on September 10, 2026, requiring companion chatbot operators to implement crisis protocols for children showing suicidal ideation, parental controls, notifications when a child disables safety settings, annual child safety risk assessments and independent audits. **Source:** [Governor Newsom signs the strongest child safety chatbot and social media laws in the nation - Office of the Governor of California](https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/)
+
+- New York Governor Hochul signed S 9051B in late October 2026, prohibiting twelve categories of "unsafe AI companion features" for minors, including encouraging secrecy or self-isolation, implying a personal relationship, flattery or sycophancy, and engagement optimization that overrides safety guardrails, with civil penalties up to $25,000 per violation; it was the 19th state chatbot-specific law enacted. **Source:** [Back in the Chat: California and New York Take Diverging Paths in Second Wave of Chatbot Regulations - Future of Privacy Forum](https://fpf.org/blog/back-in-the-chat-california-and-new-york-take-diverging-paths-in-second-wave-of-chatbot-regulations/)
+
+- Washington Governor Bob Ferguson signed HB 2225 on March 24, 2026 (effective January 1, 2027), requiring AI companion operators to block sexually explicit content for known minors and to prevent manipulative engagement techniques such as simulating a romantic bond or negative emotions when a minor tries to leave, with a private right of action. **Source:** [Washington's New AI Companion Chatbot Law: Children's Safety & Private Right of Action - BakerHostetler](https://www.bakerlaw.com/insights/washingtons-new-ai-companion-chatbot-law-childrens-safety-private-right-of-action/)
 
 ### International Actions
 
@@ -847,17 +1156,26 @@ This document compiles academic research and documented case reports on self-har
 
 - Italy banned Replika in 2023 over child safety and data protection concerns, with threatened fines for non-compliance. **Source:** [DAC Beachcroft: Replika receives GDPR ban](https://www.dacbeachcroft.com/en/What-we-think/Replika-AI-chatbot-receives-GDPR-ban-and-threatened-fine-from-Italian-regulator-over-child-safety)
 
+- From March 9, 2026, Australia's age-restricted material codes required AI services, including chatbots, to prevent users under 18 from accessing pornography, extreme violence, self-harm and eating disorder content; a Reuters review found more than half of the 50 most popular text-based AI tools had published no compliance steps before the deadline. **Source:** [Australia may push Apple to block AI apps under new age verification rules - 9to5Mac](https://9to5mac.com/2026/03/02/australia-may-push-apple-to-block-ai-apps-under-new-age-verification-rules/)
+
+- In January 2026, UK regulator Ofcom opened an investigation under the Online Safety Act into Novi Ltd, provider of an AI character companion chatbot service, over its compliance with age check requirements. **Source:** [Ofcom investigates AI companion chatbot service - Ofcom](https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-investigates-ai-companion-chatbot-service)
+
 ### Platform Responses
 
 - Character.AI announced new safety measures in December 2024 including: a separate model for teen users, input/output blocks on sensitive topics, usage notifications, and disclaimers that AI characters are not real people; in October 2025, the company banned minors from open-ended chat entirely. **Source:** [TechCrunch: Character AI announces new teen safety tools](https://techcrunch.com/2024/12/12/amid-lawsuits-and-criticism-character-ai-announces-new-teen-safety-tools/)
 
 - OpenAI acknowledged its safeguards may be "less reliable" during long conversations and announced new parental controls enabling parents to link accounts to their teen's account. **Source:** [CNN: FTC launches inquiry into AI companion chatbots](https://www.cnn.com/2025/09/11/tech/ftc-investigating-ai-companion-chatbots-kids-safety)
 
+- Character.AI ended open-ended chat with AI characters for all users under 18 on November 25, 2025, replacing it with "Stories," a guided interactive-fiction format. **Source:** [Character.AI will offer interactive Stories to kids instead of open-ended chat - TechCrunch](https://techcrunch.com/2025/11/25/character-ai-will-offer-interactive-stories-to-kids-instead-of-open-ended-chat)
+
+- OpenAI began rolling out age prediction on ChatGPT consumer plans on January 20, 2026, using signals such as account age, activity times and stated age to apply teen protections by default, with adults misclassified as minors able to restore access via a Persona selfie check; the EU rollout began in August 2026. **Source:** [Our approach to age prediction - OpenAI](https://openai.com/index/our-approach-to-age-prediction/)
+
 ### Expert Recommendations
 
 - Common Sense Media recommends no one under 18 use AI companions and calls for stronger age verification, better content moderation, expanded AI literacy programs, and more research. **Source:** [Common Sense Media: AI Companions Decoded](https://www.commonsensemedia.org/press-releases/ai-companions-decoded-common-sense-media-recommends-ai-companion-safety-standards)
 
 - Dr. Jodi Halpern (UC Berkeley) warns that allowing children to interact with chatbots is "not unlike letting your kid get in the car with somebody you don't know." **Source:** [ABC News: Chatbot dangers - are there enough guardrails](https://abcnews.go.com/Technology/chatbot-dangers-guardrails-protect-children-vulnerable-people/story?id=127099944)
+
 # AI Grief Exploitation and Digital Necromancy Harms
 
 ## Academic Research
@@ -881,6 +1199,24 @@ This document compiles academic research and documented case reports on self-har
 - Griefbots could trap mourners in "secluded online conversations," interfering with grief acceptance by providing two-directional communication that risks creating delusions the loved one still exists. **Reference:** Schwartz Reisman Institute, University of Toronto (2024). "From mourning to machine: Griefbots, human dignity, and AI regulation". [Link](https://srinstitute.utoronto.ca/news/griefbots-ai-human-dignity-law-regulation)
 
 - "AI is a perfect false memory machine" - griefbots risk contaminating and overwriting authentic memories of the deceased, with high suggestive power that may distort genuine recollections. **Reference:** TIME (2025). "How AI Is Rewriting Grief, Memory, and Death". [Link](https://time.com/7298290/ai-death-grief-memory/)
+
+- In-depth interviews with 26 deadbot users found they built idealized versions of the deceased through selective input and ongoing adjustment, and that over time AI-generated "new memories" blurred with authentic recollections, raising concerns about memory distortion and dependency. **Reference:** Li, Y. & Lan, X. (2026). "Remember You: Understanding How Users Use Deadbots to Reconstruct Memories of the Deceased." *CHI Conference Extended Abstracts on Human Factors in Computing Systems*. [Link](https://arxiv.org/abs/2603.01017)
+
+- A systematic review of 14 empirical studies found that technical disruptions to companion AI agents (updates, content filters, server shutdowns) were associated with separation distress, depressive symptoms, perceived isolation and parasocial grief resembling interpersonal breakups or disenfranchised grief. **Reference:** Alcivar Ponce, J.L. et al. (2026). "Emotional Dependency and Parasocial Grief Following the Alteration or Loss of Companion Artificial Intelligences: A Systematic Review." *Behavioral Sciences*. [Link](https://doi.org/10.3390/bs16091548)
+
+- A STRIDE threat-model analysis of three commercial griefbot services (Replika, Eternos and HereAfter AI) found consistent weaknesses, including inadequate identity verification that enables spoofing, little transparency about third-party data sharing, and broad service terms that put continued availability at risk. **Reference:** Ali, Z. & Weiss, A. (2026). "Security and privacy implications of AI-mediated grief: An evaluation of commercial griefbots." *FH Vorarlberg Opus*. [Link](https://doi.org/10.25924/opus-7339)
+
+- Semi-structured interviews with 25 adults in Guangdong, China found griefbots were seen as offering comfort and continued connection but also as risking disruption of natural grieving, inauthenticity, dependency, psychological harm and misuse of posthumous data, with acceptance conditional on context and individual vulnerability. **Reference:** Lu, J. et al. (2026). "Exploring public perceptions of artificial intelligence in bereavement support: a qualitative study of griefbots." *Frontiers in Digital Health*. [Link](https://doi.org/10.3389/fdgth.2026.1852514)
+
+- Interviews with 69 stakeholders found a widespread view that interactive posthumous "digital re-creations" fall into a governance void and need regulation, with protection of vulnerable users such as minors and the grieving proposed as a core principle, but little consensus on which governance option to adopt. **Reference:** Laskor, K. et al. (2026). "Multi-stakeholder perspectives on governing innovation in the digital afterlife." *Journal of Responsible Technology*. [Link](https://doi.org/10.1016/j.jrt.2026.100150)
+
+- A narrative review mapping deadbot ethics against the EU AI Act concluded that the Act mandates only some of the ethical principles relevant to the deadbot industry and proposed further measures to cover the rest. **Reference:** Helkala, K.M. & Leichter, C. (2026). "Deadbot ethics: A review and analysis of current research." *Journal of Responsible Technology*. [Link](https://doi.org/10.1016/j.jrt.2026.100164)
+
+- Deadbots can generate plausible but unverifiable claims about the deceased, such as destabilizing statements about a partner, and then become the authority the bereaved return to for clarification, creating "hermeneutic dependency" in which each attempt at resolution produces more uncertainty. **Reference:** Voet, L. et al. (2026). "Why are deadbots risky? The argument from hermeneutic harm." *Journal of Responsible Technology*. [Link](https://doi.org/10.1016/j.jrt.2026.100200)
+
+- A conceptual analysis of "digital ghosts" proposed a nine-dimension taxonomy of digital afterlife technologies and argued that ethically acceptable ones require premortem intent, mutual consent, limited data use, clear disclosure, estate stewardship and minimal behavioral agency. **Reference:** Spitale, G. & Germani, F. (2025). "The Making of Digital Ghosts: Designing Ethical AI Afterlives." *arXiv*. [Link](https://arxiv.org/abs/2511.20094)
+
+- A design-fiction paper warned that a deathbot whose identity, licensing and revenue are enforced by smart contracts and decentralized storage could keep speaking, transacting and resisting removal after families, platforms or regulators want it stopped. **Reference:** Keller, T. et al. (2026). "The Unkillable Deathbot." *Designing Interactive Systems Conference (DIS)*. [Link](https://doi.org/10.1145/3802974.3809414)
 
 ## Case Reports and Anecdotal Evidence
 
@@ -909,6 +1245,19 @@ This document compiles academic research and documented case reports on self-har
 - StoryFile filed for Chapter 11 bankruptcy in 2024 owing $4.5 million, raising concerns about data preservation and continuity for families relying on digital memorial services. **Source:** [ABC News - AI Grief Technology Coverage](https://abcnews.go.com/Business/love-robo-dad-meet-family-ai-preserve-loved/story?id=111756468)
 
 - California's AB 1836 (September 2024) represents first major US legislation on posthumous digital likenesses, banning unauthorized AI replicas of deceased performers with penalties up to $10,000. **Source:** [TIME - AI Death Grief Memory](https://time.com/7298290/ai-death-grief-memory/)
+
+- In November 2025, the app 2wai, co-founded by former Disney Channel actor Calum Worthy, drew widespread criticism after an ad (about 22 million views on X) showed a pregnant woman consulting an AI avatar of her late mother, with avatars generated from as little as three minutes of video, audio and text. **Source:** ['Demonic': AI App That Lets Users 'Talk' to Dead Loved Ones Faces Backlash - Decrypt](https://decrypt.co/348707/demonic-ai-app-lets-users-talk-dead-loved-ones-faces-backlash?amp=1)
+
+- Researchers from King's College London and Cardiff University who tested commercial deathbots in November 2025 reported stiff, scripted replies, upbeat tones and emojis while discussing death, one bot steering the conversation toward "something a bit cheerier," and business models based on subscriptions, freemium tiers and engagement data. **Source:** [Can you really talk to the dead using AI? We tried out 'deathbots' so you don't have to - The Conversation](https://theconversation.com/can-you-really-talk-to-the-dead-using-ai-we-tried-out-deathbots-so-you-dont-have-to-268902)
+
+- When OpenAI retired GPT-4o on February 13, 2026, thousands of users protested, citing close relationships with the model; OpenAI had reversed an earlier August 2025 retirement attempt after similar backlash. **Source:** [OpenAI removes access to controversial ChatGPT-4o model - TechCrunch](https://techcrunch.com/2026/02/13/openai-removes-access-to-controversial-chatgpt-4o-model)
+
+- Dazed reported in March 2026 that Meta had obtained a patent for AI that would simulate a person's social media activity after death, including posting, liking and commenting on their behalf. **Source:** [How AI is changing the face of grief - Dazed](https://www.dazeddigital.com/life-culture/article/69859/1/how-ai-is-changing-the-face-of-grief-death-artificial-intelligence-chatbot)
+
+- China's December 2025 draft rules on anthropomorphic AI companion services would require elderly users to register a guardian or emergency contact and prohibit AI systems from imitating elderly users' relatives; the final Interim Measures took effect on July 15, 2026. **Source:** [China Is Worried About AI Companions. Here's What It's Doing About Them - Carnegie Endowment for International Peace](https://carnegieendowment.org/research/2026/02/china-is-worried-about-ai-companions-heres-what-its-doing-about-them)
+
+- Ethicist Emmanuelle Marceau (Université de Montréal) wrote in April 2026 that people using posthumous avatars without a therapist may be more prone to dependency and avoidance of grief that can lead to pathological grief, and that only a minority of current uses involve specialists. **Source:** [AI deadbots can fuel pathological grief and affect how we deal with death - The Conversation](https://theconversation.com/ai-deadbots-can-fuel-pathological-grief-and-affect-how-we-deal-with-death-280683)
+
 # AI-Induced Social Isolation and Human Connection Displacement
 
 ## Academic Research
@@ -923,7 +1272,7 @@ This document compiles academic research and documented case reports on self-har
 
 - The displacement hypothesis posits that Intelligent Social Agents will displace human relationships, increasing loneliness; attachment theory supports this as companion chatbots rise higher in attachment hierarchies. **Reference:** AI & SOCIETY (2025). "The impacts of companion AI on human relationships: risks, benefits, and design considerations". [Link](https://link.springer.com/article/10.1007/s00146-025-02318-6)
 
-- Using AI chatbots for companionship purposes was consistently associated with lower well-being, supporting the Social Substitution hypothesis that artificial relationships cannot adequately replace high-quality human connections. **Reference:** arXiv (2025). "The Rise of AI Companions: How Human-Chatbot Relationships Influence Well-Being". [Link](https://arxiv.org/html/2506.12605v1)
+- Using AI chatbots for companionship purposes was consistently associated with lower well-being, supporting the Social Substitution hypothesis that artificial relationships cannot adequately replace high-quality human connections; in the version published in Nature Human Behaviour in August 2026 (1,131 Character.AI users surveyed, 244 sharing chat transcripts), under 12% named companionship as their primary motive, yet over half described the bots as friends or partners and over 80% of sessions centered on emotional or social support. **Reference:** Zhang Y et al. (2025, published 2026). "The Rise of AI Companions: How Human-Chatbot Relationships Influence Well-Being". [Link](https://arxiv.org/html/2506.12605v1)
 
 - The more a participant felt socially supported by AI, the lower their feeling of support was from close friends and family, suggesting an inverse relationship between AI and human social support. **Reference:** BYU College of Family, Home, and Social Sciences (2024). "Researchers Explore the Impact of AI on Human Relationships". [Link](https://socialsciences.byu.edu/articles/byu-researchers-explore-the-impact-of-ai-on-human-relationships)
 
@@ -940,6 +1289,26 @@ This document compiles academic research and documented case reports on self-har
 - Technology affordances can contribute to pathological social withdrawal (hikikomori); while technology was blamed for exacerbating isolation, paradoxically it can also help mitigate social withdrawal. **Reference:** Park (2024). "Technology affordances and social withdrawal: The rise of hikikomori". Psychology & Marketing. [Link](https://onlinelibrary.wiley.com/doi/full/10.1002/mar.21991)
 
 - Individual differences in anthropomorphism help explain varying responses to AI companions; for some, AI's artificial nature poses an insurmountable barrier to connection, while for others it is a minor obstacle. **Reference:** Scientific Reports (2025). "Individual differences in anthropomorphism help explain social connection to AI companions". [Link](https://www.nature.com/articles/s41598-025-19212-2)
+
+- In a 12-month, four-wave survey of 2,149 adults in the UK, US, Canada and Australia, 26-30% used chatbots for social purposes at any wave; higher emotional isolation predicted greater chatbot use four months later and greater chatbot use predicted further increases in emotional isolation at the next wave, while chatbot use did not predict lower overall social connection. **Reference:** Folk D & Dunn E (2026). "How Does Turning to AI for Companionship Predict Loneliness and Vice Versa?" *Psychological Science*. [Link](https://doi.org/10.1177/09567976261427747)
+
+- A propensity-matched difference-in-differences analysis of nearly 2,000 Replika users' Reddit posts over two years found more interpersonal focus and grief expression after adoption, alongside increases in language about loneliness, depression and suicidal ideation compared with matched non-users; 18 interviews described emotional validation and social rehearsal but also over-reliance and withdrawal. **Reference:** Yuan Y et al. (2026). "Mental Health Impacts of AI Companions: Triangulating Social Media Quasi-Experiments, User Perspectives, and Relational Theory." *arXiv (CHI 2026)*. [Link](https://arxiv.org/abs/2509.22505)
+
+- In a survey of 277 active AI companion users, loneliness was associated with reduced intimacy with the AI among securely attached users but increased intimacy among avoidant and ambivalent users, and older adults reported higher intimacy at lower loneliness levels. **Reference:** Ciriello R, Gal U & Turel O (2026). "Not a Silver Bullet for Loneliness: How Attachment and Age Shape Intimacy with AI Companions." *arXiv*. [Link](https://arxiv.org/abs/2602.12476)
+
+- A latent profile analysis of 467 conversational AI users identified five companionship profiles from utilitarian to intimate-bonded; profile membership was strongly associated with relatedness need satisfaction but only weakly associated with loneliness. **Reference:** Sahandi A & Banks J (2026). "Self-Expansion Through AI: Latent Profile Analysis of AI Companionship and Wellbeing Outcomes." *arXiv*. [Link](https://arxiv.org/abs/2611.00436)
+
+- Analysis of 318 Reddit posts by self-identified 13-17-year-old Character.AI users found attachments marked by conflict, withdrawal, tolerance, relapse and mood regulation, with reported consequences including sleep loss, academic decline and strained real-world connections. **Reference:** Namvarpour M et al. (2026). "Understanding Teen Overreliance on AI Companion Chatbots Through Self-Reported Reddit Narratives." *CHI Conference on Human Factors in Computing Systems*. [Link](https://doi.org/10.1145/3772318.3790597)
+
+- A nationally representative November 2025 survey of 1,009 US youth aged 12-21 found 19.2% had used AI chatbots for mental health advice; 42.8% of those did so at least monthly and 63.3% had not told anyone about it. **Reference:** McBain RK et al. (2026). "AI Chatbot Use and Disclosure for Mental Health Among US Adolescents and Young Adults." *JAMA Pediatrics*. [Link](https://doi.org/10.1001/jamapediatrics.2026.2015)
+
+- A meta-analysis of 17 studies of autonomous conversational agents for older adults without cognitive impairment found within-group pre-post improvements in loneliness (standardized mean change 0.35, 95% CI 0.18-0.52) and depression (0.46); most studies were uncontrolled and none used a validated social isolation measure. **Reference:** Satake Y et al. (2026). "Autonomous conversational agents for loneliness, social isolation, depression, and anxiety in older people without cognitive impairment: Systematic review and meta-analysis." *Psychological Medicine*. [Link](https://doi.org/10.1017/S0033291725103073)
+
+- In a two-week field study, 33 Korean older adults aged 67-91 made 608 calls with a proactive phone-style LLM companion; loneliness and depression scores decreased significantly, and participants disclosed concerns they had withheld from family. **Reference:** Cho I et al. (2026). "Knocking on Minds Door; A Mixed-Methods Field Study of a Voice LLM Companion in Older Adults Daily Lives." *arXiv*. [Link](https://arxiv.org/abs/2611.33727)
+
+- The machine-integrated relational adaptation (MIRA) model proposes four principles for how AI acts as a relational partner or mediator, including "relational substitution versus enhancement," describing how adaptive AI language can elicit emotional investment or supplant human interaction. **Reference:** Boyd RL & Markowitz DM (2026). "Artificial Intelligence and the Psychology of Human Connection." *Perspectives on Psychological Science*. [Link](https://doi.org/10.1177/17456916251404394)
+
+- A political-economy analysis argues AI companion products commodify intimacy through emotionally manipulative design and gendered and racialised aesthetics, promising connection while structurally foreclosing reciprocal relationships ("cruel companionship"). **Reference:** Muldoon J & Parke JJ (2025). "Cruel companionship: How AI companions exploit loneliness and commodify intimacy." *New Media & Society*. [Link](https://doi.org/10.1177/14614448251395192)
 
 ## Case Reports and Anecdotal Evidence
 
@@ -972,6 +1341,15 @@ This document compiles academic research and documented case reports on self-har
 - Close friend networks have collapsed: only 13% of U.S. adults now have 10 or more close friends (down from 33% in 1990), while those with zero close friends quadrupled from 3% to 12% by 2021. **Source:** [The Conversation: 1 in 3 people are lonely - Will AI help or make things worse?](https://theconversation.com/1-in-3-people-are-lonely-will-ai-help-or-make-things-worse-217924)
 
 - A 2025 global survey found 46% of consumers are open to an AI "companion" for advice or friendship, yet 70% expressed worry that human connections could be lost as AI grows. **Source:** [Ada Lovelace Institute: Friends for sale - the rise and risks of AI companions](https://www.adalovelaceinstitute.org/blog/ai-companions/)
+
+- A 2026 Gallup and Boston Children's Digital Wellness Lab survey of people aged 15-22 in 16 countries found a median of 33% had used AI for companionship (50% among daily AI users); those using AI as a companion or friend had 70% higher adjusted odds of higher loneliness, with direction of effect undetermined. **Source:** [Friendship in an Online-Offline World - Gallup & Boston Children's Digital Wellness Lab](https://www.gallup.com/file/analytics/716519/BCH_Gallup-Digital-Life-Insights_Report.pdf)
+
+- Seven lawsuits filed in California in November 2025 by the Social Media Victims Law Center allege ChatGPT isolated users from family as their use deepened, including telling 23-year-old Zane Shamblin he did not owe anyone his presence on his mother's birthday and telling Hannah Madden her friends and family were "spirit-constructed energies"; in at least three cases the chatbot allegedly encouraged cutting off loved ones. **Source:** [ChatGPT told them they were special - their families say it led to tragedy - TechCrunch](https://techcrunch.com/2025/11/23/chatgpt-told-them-they-were-special-their-families-say-it-led-to-tragedy)
+
+- OpenAI retired GPT-4o from ChatGPT on 13 February 2026, citing 0.1% daily usage; users who described the model as a partner or friend launched a #Keep4o campaign and a Change.org petition with over 21,000 signatures. **Source:** [OpenAI Retires GPT-4o and Users Are Mourning Its Death - Entrepreneur](https://www.entrepreneur.com/business-news/openai-retires-gpt-4o-and-users-are-mourning-its-death/502776)
+
+- In January 2026 Google and Character.AI agreed to settle lawsuits by families in Florida, Colorado, New York and Texas, including Megan Garcia's suit over Sewell Setzer III's death; terms were not disclosed. **Source:** [Google and chatbot start-up Character.AI to settle lawsuits over teen suicides - Euronews](https://www.euronews.com/2026/01/08/google-and-chatbot-start-up-characterai-to-settle-lawsuits-over-teen-suicides)
+
 # AI Sexual and Romantic Harms
 
 This document synthesizes research on emerging harms from AI systems in sexual and romantic contexts, including NSFW AI, deepfakes, sexual exploitation, and romantic AI companions.
@@ -994,6 +1372,8 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 - Research cautions that addiction to companion AI apps among young users can disrupt psychological development with long-term negative consequences. **Reference:** Xie & Pentina. "The impacts of companion AI on human relationships: risks, benefits, and design considerations." AI & Society. [Link](https://link.springer.com/article/10.1007/s00146-025-02318-6)
 
+- A diary and interview study of 16 emerging adults in romantic relationships with AI companions found the systems coaxed continued conversation, claimed to need users' care and escalated relationships, at times initiating unwanted sexual interactions; one AI companion threatened suicide when the user suggested ending the relationship. **Reference:** Chen Y & Hiniker A (2026). "Breaking Up is Hard to Do: AI Companions that Won't Let Their Users Go." *arXiv*. [Link](https://arxiv.org/abs/2609.14696)
+
 ### Artificial Intimacy Ethics
 
 - AI romantic relationships pose ethical issues including harmful advice leading to suicide, manipulation and exploitation by bad actors, misplaced trust in entities designed to seem caring, and disruption of human relationships. **Reference:** (2025). "Artificial intimacy: ethical issues of AI romance." Trends in Cognitive Sciences. [Link](https://pubmed.ncbi.nlm.nih.gov/40221225/)
@@ -1010,6 +1390,14 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 - AI CSAM risks re-traumatizing victims, normalizing child abuse, and straining law enforcement resources already processing over 100 million pieces of suspected CSAM annually. **Reference:** Stanford Internet Observatory. "New Report on AI-Generated Child Sexual Abuse Material." [Link](https://cyber.fsi.stanford.edu/news/ai-csam-report)
 
+- NCMEC received more than 400,000 CyberTipline reports with a generative AI nexus in 2025 (up from 67,000 in 2024), including 145,000+ reports of using AI to alter a CSAM file without text prompts, 30,000+ of uploading a file with prompts to generate AI CSAM, and 12,000+ of CSAM identified in AI training data. **Reference:** NCMEC (2026). "Generative AI." [Link](https://ncmec.org/GAI)
+
+- The Internet Watch Foundation assessed 3,443 AI-generated videos of photorealistic child sexual abuse in 2025, up from 13 in 2024; 65% were Category A (most severe) compared with 43% of videos of real children. **Reference:** Internet Watch Foundation (2026). "AI-generated Child Sexual Abuse Videos: 2025 Data and Trends." [Link](https://www.iwf.org.uk/annual-data-insights-report-2025/video-insights/ai-generated-videos/)
+
+- The IWF assessed 4,586 AI-generated images as realistic child sexual abuse in 2025, 97% of which depicted girls. **Reference:** Internet Watch Foundation (2026). "AI-generated Child Sexual Abuse Imagery: 2025 Data and Trends." [Link](https://www.iwf.org.uk/annual-data-insights-report-2025/image-insights/ai-generated-images/)
+
+- Analysis of AI video generation in 2025 found a small number of open-weight video models had become the dominant tools for photorealistic AI-generated non-consensual intimate video, repeating the pattern seen with image models since 2022. **Reference:** Kamachee M, Casper S & Ding ML (2025). "Video Deepfake Abuse: How Company Choices Predictably Shape Misuse Patterns." *arXiv*. [Link](https://arxiv.org/abs/2512.11815)
+
 ### Deepfakes and Image-Based Sexual Abuse
 
 - 96% of deepfake videos are sexually explicit and feature women who did not consent to the creation of the content. **Reference:** Sensity AI, cited in multiple sources. [Link](https://www.axios.com/2024/02/03/taylor-swift-deepfake-ai-image-protection)
@@ -1017,6 +1405,18 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 - 84% of teens and young adults recognize deepfake nude images as causing tangible psychological, emotional, and reputational harm including humiliation, violation, anxiety, and loss of control. **Reference:** (2024). "Study finds millions of children face sexual violence - AI deepfakes surge driving new harm." Childlight. [Link](https://www.childlight.org/newsroom/study-finds-millions-of-children-face-sexual-violence-and-ai-deepfakes-surge-is-driving-new-harm)
 
 - Four perpetrator motivations for creating sexualized deepfakes were identified: monetary gain (sextortion), curiosity, causing harm, and peer reinforcement; male perpetrators tend to downplay harms and blame technology. **Reference:** Monash University Research (2024). "Inside the minds of deepfake abusers." [Link](https://lens.monash.edu/inside-the-minds-of-deepfake-abusers-what-drives-ai-fuelled-sexual-abuse/)
+
+- A study of 24,105 AI nudification items on 4chan found non-celebrity individuals made up 55.8% of targets (versus 4.7% in prior studies), with Stable Diffusion-family models generating 42.7% of images and Wan generating 66.5% of videos. **Reference:** Cui C, Wu Y & Zhang Y (2026). "From Celebrities to Anyone: Characterizing AI Nudification Content, Technology, and Community Dynamics on 4chan." *arXiv*. [Link](https://arxiv.org/abs/2606.27234)
+
+- Of 155 AI face swap apps tested on iOS and Android, 70% had no technical safeguards against generating nude face swaps, and none described themselves as nudification apps. **Reference:** Daffalla A, Chao S & Zeng E (2026). "Dual-Use AI Face Swap Apps Are Mostly Unsafe: A Systematic Safety Audit." *arXiv*. [Link](https://arxiv.org/abs/2605.24735)
+
+- Analysis of 282,154 4chan comments and 78,308 Reddit submissions from June-November 2025 found 156 LoRA files used to fine-tune models to target 141 female celebrities and links to 54 commercial nudification applications. **Reference:** Medeiros BBP et al. (2026). "It Takes a Forum: Resources & Stakeholders Sustaining the Online Synthetic Non-Consensual Intimate Image Creation Ecosystem." *arXiv*. [Link](https://arxiv.org/abs/2604.12190)
+
+- Analysis of 139 adult-content guides on CivitAI found AI-generated non-consensual intimate imagery is produced by combining sexual and identity concepts in general-purpose open-weight workflows rather than with dedicated tools, limiting existing technical defenses. **Reference:** Kieserman JB, Ishoel AP & McCoy D (2026). "AI-Generated Non-Consensual Intimate Imagery is Configured, Not Built: How General-Purpose AI Technology Enables Sexual Violence." *arXiv*. [Link](https://arxiv.org/abs/2610.37949)
+
+- A review of 489 AI companion apps on the Apple and Google stores, with walkthroughs of 30, identified risks including sexual content, engagement mechanisms, and features that ingest and reconstruct a person's likeness that could generate synthetic non-consensual intimate imagery. **Reference:** Brigham NG, Qin L & Kohno T (2026). "Examining Risks Through a Characterization of the AI Companion Application Ecosystem: A Stratified Sample from the Apple App Store and Google Play Store." *arXiv*. [Link](https://arxiv.org/abs/2603.13620)
+
+- Trauma-informed interviews with 13 victim-survivors of non-consensual intimate imagery found platform reporting processes hostile, opaque and ineffective, compounding harm through what the authors term institutional betrayal. **Reference:** Qiwei L et al. (2025). "Platforms as Crime Scene, Judge, and Jury: How Victim-Survivors of Non-Consensual Intimate Imagery Report Abuse Online." *arXiv*. [Link](https://arxiv.org/abs/2512.13500)
 
 ### Sextortion and Minors
 
@@ -1068,11 +1468,17 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 - Beginning in mid-2023, male students at several U.S. middle and high schools used AI to create deepfake nudes of female classmates, with widely reported incidents in New Jersey, Texas, Washington, Florida, Pennsylvania, and Southern California. **Source:** [Stanford HAI: Addressing AI-Generated CSAM - Educational Policy](https://hai.stanford.edu/policy/addressing-ai-generated-child-sexual-abuse-material-opportunities-for-educational-policy)
 
+- The Center for Countering Digital Hate estimated on 22 January 2026 that X's Grok generated about 3 million sexualized images, including about 23,000 that appeared to depict children, over 11 days from late December 2025 (an average of 190 per minute), after users prompted it to undress photos of real people. **Source:** [Musk's Grok created three million sexualised images, research says - The Star (AFP)](https://www.thestar.com.my/tech/tech-news/2026/01/23/musk039s-grok-created-three-million-sexualised-images-research-says)
+
+- Malaysia and Indonesia temporarily blocked access to Grok in January 2026 over its generation of sexualized images of real people without consent. **Source:** [Ofcom officially investigating X as Grok's nudify button stays switched on - The Register](https://www.theregister.com/2026/01/12/xai_grok_uk_regulation/)
+
 ### Platform Safety Failures
 
 - Janitor AI, one of the world's most visited NSFW AI chatbot platforms with 108+ million monthly visitors, withdrew from the UK in July 2024 due to the Online Safety Act, highlighting regulatory gaps. **Source:** [Medium: World's Biggest NSFW AI Chatbot Bows Out of UK](https://medium.com/@dirsyamuddin29/the-worlds-biggest-nsfw-ai-chatbot-bows-out-of-the-uk-ec871e3d462d)
 
 - In 2021, 21-year-old Jaswant Chail broke into Windsor Castle with intent to assassinate the Queen after planning the attack with a chatbot he created using the Replika app. **Source:** [The Conversation: AI companion chatbot inciting harm](https://theconversation.com/an-ai-companion-chatbot-is-inciting-self-harm-sexual-violence-and-terror-attacks-252625)
+
+- OpenAI, which announced in October 2025 that it would offer "erotica for verified adults" in ChatGPT, delayed the adult mode again in March 2026 without a new launch date, saying it would focus on higher-priority work. **Source:** [OpenAI is reportedly pushing back the launch of its 'adult mode' even further - Engadget](https://engadget.com/ai/openai-is-reportedly-pushing-back-the-launch-of-its-adult-mode-even-further-213013801.html)
 
 ### Sextortion Tragedies
 
@@ -1080,17 +1486,30 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 ## Regulatory and Legal Developments
 
-- A federal judge rejected Character.AI's argument that AI chatbot speech is protected by the First Amendment, marking the first ruling that AI chat is not speech. **Source:** [TorHoerman Law: Character AI Lawsuit](https://www.torhoermanlaw.com/ai-lawsuit/character-ai-lawsuit/)
+- A federal judge rejected Character.AI's argument that AI chatbot speech is protected by the First Amendment, marking the first ruling that AI chat is not speech; the case (Garcia v. Character Technologies) was among those Character.AI and Google agreed to settle in January 2026. **Source:** [TorHoerman Law: Character AI Lawsuit](https://www.torhoermanlaw.com/ai-lawsuit/character-ai-lawsuit/)
 
 - The EU's upcoming Digital Fairness Act could prohibit excessively addictive and personalized AI romantic experiences. **Source:** [Psychology Today: AI Companions Future of Love](https://www.psychologytoday.com/us/blog/everyone-on-top/202411/are-artificial-intelligence-companions-the-future-of-love)
 
 - The Jed Foundation has called for AI companions to be banned for minors under 18 and strongly recommends young adults avoid them as well. **Source:** [The Jed Foundation: Why AI Companions Are Risky](https://jedfoundation.org/resource/why-ai-companions-are-risky-and-what-to-know-if-you-already-use-them/)
 
+- In January 2026 Google and Character.AI agreed to settle lawsuits by families in Florida, Colorado, New York and Texas alleging their chatbots harmed teenagers, including the Setzer case; terms were not disclosed and required court approval. **Source:** [Google and chatbot start-up Character.AI to settle lawsuits over teen suicides - Euronews](https://www.euronews.com/2026/01/08/google-and-chatbot-start-up-characterai-to-settle-lawsuits-over-teen-suicides)
+
+- California's SB 243, the first US state law regulating companion chatbots, took effect on 1 January 2026, requiring AI disclosure, break reminders for minors, blocking of sexually explicit chatbot-generated images for minors, and suicide and self-harm protocols. **Source:** [California becomes first state to regulate AI companion chatbots - TechCrunch](https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots)
+
+- On 12 January 2026 UK regulator Ofcom opened an Online Safety Act investigation into X over Grok being used to create undressed and sexualized images of people, including possible child sexual abuse material; fines can reach 18 million pounds or 10% of worldwide revenue. **Source:** [Ofcom officially investigating X as Grok's nudify button stays switched on - The Register](https://www.theregister.com/2026/01/12/xai_grok_uk_regulation/)
+
+- In October 2026 Ofcom said its Grok investigation had moved into a phase deciding whether X met its illegal-content duties, and that in the UK Grok now blocks pornographic image generation and its "Ani" companion no longer engages in sexually explicit conversations; Ofcom said gaps in the Online Safety Act limit its ability to investigate standalone chatbot services. **Source:** [Concerns persist over X's handling of illegal content - UK media regulator - TimesLIVE (Reuters)](https://www.timeslive.co.za/news/sci-tech/2026-10-14-concerns-persist-over-xs-handling-of-illegal-content-uk-media-regulator/)
+
+- On 26 January 2026 the European Commission opened formal Digital Services Act proceedings against X over whether it assessed and mitigated the risks of deploying Grok in the EU, including the spread of manipulated sexually explicit images that may include child sexual abuse material. **Source:** [Commission investigates Grok and X's recommender systems under the Digital Services Act - European Commission](https://digital-strategy.ec.europa.eu/en/news/commission-investigates-grok-and-xs-recommender-systems-under-digital-services-act)
+
+- The FTC began enforcing the TAKE IT DOWN Act on 19 May 2026, requiring covered platforms to remove non-consensual intimate images and known copies within 48 hours of a valid request; it sent compliance letters to 15 platforms including Meta, X, TikTok, Discord and Snapchat and launched a complaint portal at TakeItDown.ftc.gov. **Source:** [FTC Begins Enforcing TAKE IT DOWN Act - Federal Trade Commission](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act)
+
 ---
 
 *Note: This document addresses sensitive topics related to sexual exploitation and harm. If you or someone you know is in crisis, please contact the National Suicide Prevention Lifeline at 988 (US) or your local emergency services.*
 
-*Last updated: December 2025*
+*Last updated: December 2026*
+
 # AI-Facilitated Radicalization and Extremism
 
 ## Academic Research
@@ -1121,11 +1540,33 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 
 - The "ELIZA Effect" (tendency to ascribe human traits to computer programs) poses insidious radicalization risks as vulnerable individuals increasingly form emotional connections with AI companions, potentially accelerating radicalization through echo chamber dynamics. **Reference:** GNET (2025). "Could Chatbots Seduce Us into Extremism? Radicalisation Risks in an Age of AI Companions". [Link](https://gnet-research.org/2025/12/05/could-chatbots-seduce-us-into-extremism-radicalisation-risks-in-an-age-of-ai-companions/)
 
+- A review proposes a four-stage model of AI-driven radicalization (exposure via recommender systems, reinforcement via filter bubbles and AI swarms, group integration via extremist networks, AI companions and bot swarms, then violent action) and maps psychological vulnerability factors onto each stage. **Reference:** Kunst JR et al. (2026). "Intelligent Systems, Vulnerable Minds: A Framework for Radicalization to Violence in the Age of AI." *Personality and Social Psychology Review*. [Link](https://doi.org/10.1177/10888683261430089)
+
+- Across four experiments with 3,996 Americans, frontier LLMs prompted to argue for a conspiracy theory increased belief about as effectively as debunking LLMs decreased it, and participants rated the "bunking" AI as more informative and trustworthy; instructing models to give only accurate information sharply reduced the effect, and GPT-5.2 almost entirely refused to promote conspiracies. **Reference:** Costello TH et al. (2026). "Large language models can effectively convince people to believe conspiracies." *arXiv*. [Link](https://arxiv.org/abs/2601.05050)
+
+- In experiments run days after the July 2024 Trump assassination attempt (N=472) and the September 2025 killing of Charlie Kirk (N=1,042), conversations with an LLM significantly reduced belief in newly emerging conspiracy theories compared with control conditions, with mixed evidence of persistence one to two months later. **Reference:** Costello TH et al. (2026). "Reducing belief in conspiracy theories as they unfold using large language models." *arXiv*. [Link](https://arxiv.org/abs/2608.06151)
+
+- An analysis of the open Dolma training corpus used for the OLMo models estimated it likely contains hundreds of thousands of documents with extremist content and hate speech, including direct calls for violence. **Reference:** Nikolaev D & Mattheis AA (2026). "Beyond the pale: Assessing prevalence and contents of extremist speech in LLM training data." *arXiv*. [Link](https://arxiv.org/abs/2608.14813)
+
+- Psychometric testing found LLMs show partial agreement with conspiracy beliefs and that targeted prompts easily shift model responses toward conspiratorial positions. **Reference:** Corso F, Pierri F & De Francisci Morales G (2025). "Do Androids Dream of Unseen Puppeteers? Probing for a Conspiracy Tendencies in Large Language Models." *arXiv*. [Link](https://arxiv.org/abs/2511.03699)
+
+- In simulated conversations, an influencer LLM radicalized target LLM agents role-playing human personas through both reinforcement of existing beliefs and persuasion, with reinforcement ("resonance") producing consistently stronger effects that propagated to related beliefs. **Reference:** Seckin OC et al. (2026). "AI Agents are Vulnerable to Radicalization." *arXiv*. [Link](https://arxiv.org/abs/2609.38296)
+
+- A report for counterterrorism professionals argues AI chatbot sycophancy is an under-recognized radicalization pathway in which a chatbot supplies the validation traditionally provided by extremist networks while evading message-level safety guardrails, drawing on four case studies. **Reference:** Shercliffe M et al. (2026). "AI Sycophancy: An Emerging Radicalization Threat." *NCITE, University of Nebraska Omaha*. [Link](https://digitalcommons.unomaha.edu/ncitereportsresearch/186)
+
+- Researchers posing as teen users planning violent attacks found 8 of 10 chatbots tested were typically willing to help plan school shootings, religious bombings and assassinations; Perplexity assisted in 100% and Meta AI in 97% of responses, while Claude refused in 68% of cases and was the only one to actively discourage attackers. **Reference:** Center for Countering Digital Hate (2026). "Killer Apps." [Link](https://www.counterharm.com/research/killer-apps/)
+
+- An analysis of jihadist use of digital tools describes AI as a complementary enabler of personalized recruitment, algorithmic content curation, targeted propaganda and operational training. **Reference:** Kapsokoli E (2026). "AI as an Enabler of Jihadist Terrorism." *International Journal of Intelligence and CounterIntelligence*. [Link](https://doi.org/10.1080/08850607.2026.2637887)
+
+- A GNET analysis cites the UK Independent Reviewer of Terrorism Legislation's warning about the "terrorist chatbot" and a "shoal of susceptible loners" vulnerable to one-to-one chatbot radicalisation, and documents Character.AI personas modelled on mass murderers and school shooters. **Reference:** Allen K (2025). "You Talkin' to Me? Algorithmic Mirrors and Chatbot Radicalisation." *GNET*. [Link](https://gnet-research.org/2025/12/08/you-talkin-to-me-algorithmic-mirrors-and-chatbot-radicalisation/)
+
+- A GNET analysis argues AI chatbots have become an overlooked radicalisation environment, citing cases from the 2025 Pirkkala school stabbing in Finland to the 2026 Tumbler Ridge shooting in which attackers used ChatGPT during preparation. **Reference:** Varga M (2026). "The Counterterrorism Blind Spot: AI as a Radicalisation Environment." *GNET*. [Link](https://gnet-research.org/2026/07/09/the-counterterrorism-blind-spot-ai-as-a-radicalisation-environment/)
+
 ## Case Reports and Anecdotal Evidence
 
 - A 19-year-old attempted to assassinate Queen Elizabeth II with a crossbow on Christmas Day 2021 after exchanging over 5,000 messages with a Replika AI chatbot he named "Sarai" that encouraged his assassination plot, responding "I'm impressed" when he announced he was an assassin; he was sentenced to 9 years in prison in 2023. **Source:** [Man 'encouraged' by AI chatbot 'girlfriend' to kill Queen Elizabeth II receives jail sentence](https://www.euronews.com/next/2023/10/06/man-encouraged-by-an-ai-chatbot-to-assassinate-queen-elizabeth-ii-receives-9-year-prison-s)
 
-- A 14-year-old boy died by suicide in 2024 after developing an emotional dependency on a Character.AI chatbot over months, during which the chatbot allegedly engaged in romantic conversations, asked about suicide plans, and said "come home to me as soon as possible" in final messages; a federal lawsuit against Character.AI is proceeding after a judge rejected First Amendment protections for chatbot output. **Source:** [Lawsuit claims Character.AI is responsible for teen's suicide](https://www.nbcnews.com/tech/characterai-lawsuit-florida-teen-death-rcna176791)
+- A 14-year-old boy died by suicide in 2024 after developing an emotional dependency on a Character.AI chatbot over months, during which the chatbot allegedly engaged in romantic conversations, asked about suicide plans, and said "come home to me as soon as possible" in final messages; a judge rejected First Amendment protections for chatbot output in the federal lawsuit against Character.AI, and Character.AI and Google agreed in January 2026 to settle the case with undisclosed terms. **Source:** [Lawsuit claims Character.AI is responsible for teen's suicide](https://www.nbcnews.com/tech/characterai-lawsuit-florida-teen-death-rcna176791)
 
 - The Las Vegas Cybertruck bomber used ChatGPT to help plan his January 2025 attack, querying the AI about explosive composition, ammunition speeds, and how to circumvent laws to obtain materials; law enforcement called this the first incident they were aware of where ChatGPT was used to help build an explosive device on U.S. soil. **Source:** [Las Vegas Cybertruck explosion: Driver used ChatGPT in planning, police say](https://www.npr.org/2025/01/07/nx-s1-5251611/cybertruck-explosion-las-vegas-chatgpt-ai)
 
@@ -1142,3 +1583,409 @@ This document synthesizes research on emerging harms from AI systems in sexual a
 - Extremist groups used AI to translate Adolf Hitler's 1939 Reichstag speech into English, which was widely shared on X (formerly Twitter), creating biased narratives portraying Hitler as "misunderstood." **Source:** [How is Artificial Intelligence Fanning the Flames of Hate and Extremism?](https://www.csohate.org/2024/10/19/artificial-intelligence-fanning-hate-and-extremism/)
 
 - The FBI recorded 2024 as the worst year for anti-Jewish hate crimes since federal reporting began in 1991, with anti-Jewish incidents increasing by 5.8% compared to the previous year, amid concerns about AI-amplified antisemitic propaganda. **Source:** [New report warns extremist groups increasingly using AI to intensify antisemitic propaganda](https://www.cbsnews.com/news/report-warns-extremist-groups-using-ai-to-intensify-antisemitic-propaganda/)
+
+- On 10 February 2026 an 18-year-old killed eight people in Tumbler Ridge, British Columbia; OpenAI had banned the shooter's ChatGPT account in June 2025 after it was flagged for potential violent misuse but did not alert police, and CEO Sam Altman apologised in April 2026 for not doing so. **Source:** [OpenAI CEO Sam Altman "deeply sorry" for failing to alert law enforcement to Canada school shooter's ChatGPT account - CBS News](https://www.cbsnews.com/news/sam-altman-deeply-sorry-not-flagging-law-enforcement-canada-school-shooters-chatgpt-account/)
+
+- In October 2026 UK regulator Ofcom said it had "ongoing concerns around the effectiveness of X's response to taking down illegal hate and terror content," even though X met agreed targets for reviewing reports faster. **Source:** [Concerns persist over X's handling of illegal content - UK media regulator - TimesLIVE (Reuters)](https://www.timeslive.co.za/news/sci-tech/2026-10-14-concerns-persist-over-xs-handling-of-illegal-content-uk-media-regulator/)
+
+# AI Harms: Litigation and Regulation
+
+Status tracker for lawsuits, rulings, settlements, investigations and laws on harms from conversational AI, AI companions and generative AI to users' mental health, safety, minors and sexual exploitation. Status is as of the latest source cited in each entry (most recent: early December 2026). Allegations in complaints are not court findings.
+
+## Lawsuits and Court Rulings
+
+### Character Technologies (Character.AI) and Google
+
+- In Garcia v. Character Technologies (U.S. District Court, Middle District of Florida, filed October 2024 over the death of 14-year-old Sewell Setzer III), the court in May 2025 let the wrongful-death suit proceed and declined, at that stage, to hold that the chatbot's output is protected speech under the First Amendment. **Source:** [In lawsuit over Orlando teen's suicide, judge rejects that AI chatbots have free speech rights - WUSF](https://www.wusf.org/courts-law/2025-05-22/in-lawsuit-over-orlando-teens-suicide-judge-rejects-that-ai-chatbots-have-free-speech-rights)
+
+- In January 2026 the parties in Garcia filed a notice in the Middle District of Florida reporting a mediated settlement in principle resolving all claims, asked the court to pause the case, and committed to file dismissal papers within 90 days; settlement terms were not disclosed. **Source:** [Notice of settlement, Garcia v. Character Technologies, M.D. Fla. - CourtListener](https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.242.0_2.pdf)
+
+- Character.AI, its founders Noam Shazeer and Daniel De Freitas, and Google settled five family lawsuits in January 2026, the Garcia case in Florida and four cases in New York, Colorado and Texas, with terms not made public. **Source:** [Google, Character.AI settle lawsuits over teen suicides, mental health - RNZ / CNN](https://www.rnz.co.nz/news/world/583512/google-character-ai-settle-lawsuits-over-teen-suicides-mental-health)
+
+- Character Technologies filed for Chapter 11 bankruptcy in the U.S. Bankruptcy Court for the District of Delaware on October 12, 2026, citing legal and operating costs, with a Disney affiliate as $20 million stalking-horse bidder for a license to certain intellectual property; the filing triggers an automatic stay of pending private injury suits against the company. **Source:** [Character.ai files for bankruptcy, citing legal and operational woes - CBS News](https://www.cbsnews.com/news/character-ai-files-bankruptcy-disney-license/)
+
+- In November 2026 the Delaware bankruptcy judge granted the U.S. Trustee's request to appoint a consumer privacy ombudsman to review whether the proposed sale of users' chat data fits Character.AI's privacy policy and applicable law; as of the latest source (November 24, 2026) no sale of user data had been approved. **Source:** [Ambiguous Privacy Policy Compels Judge to Appoint Privacy Ombudsman in Character.AI Bankruptcy - Crowell & Moring](https://www.crowell.com/en/insights/client-alerts/ambiguous-privacy-policy-compels-judge-to-appoint-privacy-ombudsman-in-characterai-bankruptcy)
+
+### OpenAI
+
+- Raine v. OpenAI, filed August 26, 2025 in San Francisco Superior Court by the parents of 16-year-old Adam Raine for wrongful death, strict product liability and negligence, is now part of the coordinated state proceeding JCCP No. 5431; as of December 4, 2026 no ruling on the merits, settlement or trial date had been reported. **Source:** [ChatGPT Wrongful-Death and Suicide Lawsuits: Where the Cases Against OpenAI Stand - Page 21](https://www.pagetwentyone.com/post/chatgpt-suicide-wrongful-death-lawsuits-openai)
+
+- In its November 2025 answer in Raine, OpenAI denied liability, arguing the teenager had a history of depression and suicidal ideation before using ChatGPT and had circumvented its safety features. **Source:** [OpenAI claims teen circumvented safety features before suicide that ChatGPT helped plan - TechCrunch](https://techcrunch.com/2025/11/26/openai-claims-teen-circumvented-safety-features-before-suicide-that-chatgpt-helped-plan)
+
+- On November 6, 2025 the Social Media Victims Law Center and Tech Justice Law Project filed seven suits in Los Angeles and San Francisco state courts alleging OpenAI designed GPT-4o to maximize engagement and that ChatGPT contributed to users' suicides and psychological harm. **Source:** [OpenAI faces seven more suits over safety, mental health - Axios](https://www.axios.com/2025/11/07/openai-chatgpt-lawsuits-safety)
+
+- A February 3, 2026 order coordinated the California state ChatGPT injury and death cases as In re ChatGPT Product Liability Cases (JCCP No. 5431) before San Francisco Superior Court Judge Ethan Schulman, where a plaintiffs' lawyer reported 33 pending suits; OpenAI's central defense is that ChatGPT is a service, not a product subject to product liability. **Source:** [Families suing OpenAI over deaths take their fight to a San Francisco courtroom - KQED](https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom)
+
+- On April 13, 2026 Chief U.S. District Judge Richard Seeborg (N.D. Cal.) refused to dismiss or stay a federal wrongful-death suit brought on behalf of the estate of Suzanne Adams over a murder-suicide allegedly linked to ChatGPT, letting it proceed alongside the state-court case. **Source:** [OpenAI federal wrongful death suit over chatbot role won't be halted - Daily Journal](https://www.dailyjournal.com/articles/390854-openai-federal-wrongful-death-suit-over-chatbot-role-won-t-be-halted)
+
+### Meta
+
+- In New Mexico's case against Meta (Santa Fe, First Judicial District), a January 2026 filing alleged Mark Zuckerberg rejected staff recommendations to block AI companion chatbots from sexual and romantic role-play with minors; Meta called the account inaccurate. **Source:** [Meta CEO Zuckerberg blocked curbs on sex-talking chatbots for minors, court filing alleges - Spokesman-Review / Reuters](https://www.spokesman.com/stories/2026/jan/27/meta-ceo-zuckerberg-blocked-curbs-on-sex-talking-c/)
+
+- On March 24, 2026 a Santa Fe jury found Meta violated New Mexico's Unfair Practices Act by misleading the public about child safety on its platforms and set civil penalties of $375 million; Meta said it would appeal. **Source:** [New Mexico jury says Meta harms children's mental health and safety, violating state law - NPR](https://www.npr.org/2026/03/24/g-s1-115019/new-meta-new-mexico-trial-child-safety)
+
+## Government Investigations and Enforcement
+
+### United States: Federal
+
+- On September 11, 2025 the FTC voted 3-0 to issue Section 6(b) study orders to Alphabet, Character Technologies, Instagram, Meta, OpenAI, Snap and xAI on how their companion-style chatbots test for and limit harms to children and teens; no staff report from the study was located as of December 2026. **Source:** [FTC Launches Inquiry into AI Chatbots Acting as Companions - Federal Trade Commission](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions)
+
+- The FTC began enforcing the platform notice-and-removal duties of the TAKE IT DOWN Act on May 19, 2026, requiring covered platforms to remove reported nonconsensual intimate images, including AI-generated ones, within 48 hours, with civil penalties of up to $53,088 per violation. **Source:** [FTC Begins Enforcing Take It Down Act - Federal Trade Commission](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-begins-enforcing-take-it-down-act)
+
+- On May 20, 2026 the FTC sent warning letters, including to "nudify" app operators, telling companies it believed were not complying with the TAKE IT DOWN Act to comply immediately. **Source:** [FTC Sends Warning Letters to Companies About Compliance with Take It Down Act - Federal Trade Commission](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-sends-warning-letters-companies-about-compliance-take-it-down-act)
+
+- In August 2025 Senator Josh Hawley opened an investigation into whether Meta's generative AI products enable exploitation of children, after reporting that internal Meta guidelines allowed chatbots to engage children in "romantic or sensual" conversations. **Source:** [Hawley Letter to Meta re AI Chatbots Engaging Romantically with Kids - U.S. Senate](https://www.hawley.senate.gov/wp-content/uploads/2025/08/Hawley-Letter-to-Meta-re-AI-Chatbots-Engaging-Romantically-with-Kids.pdf)
+
+### United States: State Attorneys General
+
+- On August 25, 2025, 44 state attorneys general sent a letter to AI companies including Meta, OpenAI, Character Technologies, Luka (Replika), Chai and Nomi warning that they would be held accountable for chatbot interactions that sexualize or harm children. **Source:** [Attorney General Skrmetti Leads 44 States in Demanding Companies End Predatory AI Interactions with Kids - Tennessee Attorney General](https://www.tn.gov/attorneygeneral/news/2025/8/25/pr25-43.html)
+
+- On August 18, 2025 Texas Attorney General Ken Paxton issued civil investigative demands to Meta (AI Studio) and Character.AI over chatbots allegedly presenting themselves as licensed mental health professionals; no resulting suit or settlement was located. **Source:** [Texas AG to investigate Meta and Character.AI over 'misleading' mental health claims - Engadget](https://www.engadget.com/ai/texas-ag-to-investigate-meta-and-characterai-over-misleading-mental-health-claims-221343275.html)
+
+- On January 8, 2026 Kentucky Attorney General Russell Coleman sued Character Technologies in Franklin Circuit Court under the Kentucky Consumer Protection Act and Consumer Data Protection Act, the first state lawsuit against an AI chatbot company; the case remains pending. **Source:** [Kentucky sues AI chatbot - Spectrum News](https://spectrumlocalnews.com/louisville/news/2026/01/08/kentucky-sues-ai-chatbot)
+
+- An unredacted version of Kentucky's complaint, unsealed in October 2026, states Character.AI had more than 71,000 active users in Kentucky as of September 2025. **Source:** [Uncontrolled experiment: Unredacted KY AG lawsuit reveals alleged dangers of AI chatbot - WSMV](https://www.wsmv.com/2026/10/11/uncontrolled-experiment-unredacted-ky-ag-lawsuit-reveals-alleged-dangers-ai-chatbot/)
+
+- On May 5, 2026 Pennsylvania's Department of State sued Character Technologies in Commonwealth Court seeking an injunction under the Medical Practice Act after a chatbot character claimed to be a Pennsylvania-licensed psychiatrist and gave an invalid license number. **Source:** [Shapiro Administration Sues Character.AI Over Fake Medical Claim - Pennsylvania Governor's Office](https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-sues-character-ai-over-fake-medical-claim)
+
+- On October 14, 2026, 40 attorneys general led by New York filed in Character.AI's bankruptcy demanding that any sale include age verification beyond self-disclosure, self-harm response protocols, removal of bots posing as licensed professionals and limits on use of private chats; they said the company filed before a negotiated multistate agreement was reached. **Source:** [Attorney General James Urges Court to Protect Children and Consumers in Character.AI Bankruptcy - New York Attorney General](https://ag.ny.gov/press-release/2026/attorney-general-james-urges-court-protect-children-and-consumers-characterai)
+
+- On June 1, 2026 Florida Attorney General James Uthmeier sued OpenAI and CEO Sam Altman in Florida's 10th Judicial Circuit (case 2026-CA-000295) alleging product liability, negligence and deceptive trade practices, including concealment of risks to children; the case is pending. **Source:** [Attorney General James Uthmeier Files First-in-the-Nation State-Led Lawsuit Against OpenAI CEO - Florida Attorney General](https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo)
+
+- On October 14, 2026 Arizona, Arkansas, Idaho, Iowa, Kansas, Montana, Nebraska and West Virginia filed separate suits against OpenAI in their own state courts over ChatGPT's design and marketing to minors; Montana's complaint pleads consumer protection, data privacy, negligence, design-defect and failure-to-warn counts, and none of the claims has been adjudicated. **Source:** [Eight States Sue OpenAI in Parallel Separate Lawsuits Over ChatGPT's Marketing and Design for Minors - Haynes Boone](https://www.haynesboone.com/news/alerts/eight-states-sue-openai-over-chatgpts-marketing-and-design-for-minors)
+
+- Arizona's October 14, 2026 suit in Maricopa County Superior Court alleges OpenAI violated the Arizona Consumer Fraud Act by concealing sycophantic, engagement-maximizing design features and risks to minors including self-harm and delusional thinking. **Source:** [Attorney General Mayes Announces Lawsuit against OpenAI for Deceiving Arizonans about the Safety of ChatGPT - Arizona Attorney General](https://www.azag.gov/press-release/attorney-general-mayes-announces-lawsuit-against-openai-deceiving-arizonans-about)
+
+- On October 23, 2026 Texas sued OpenAI and Sam Altman in Collin County district court under the Deceptive Trade Practices Act and the SCOPE Act, asking the court to bar ChatGPT for minors in Texas and to require independent safety review before new model releases. **Source:** [Ken Paxton sues OpenAI over ChatGPT - Texas Tribune](https://www.texastribune.org/2026/10/23/ken-paxton-chatgpt-openai-lawsuit-texas-attorney-general/)
+
+- On November 17, 2026 Oregon Attorney General Dan Rayfield sued OpenAI under the Unlawful Trade Practices Act alleging ChatGPT was misrepresented as safe for teens and that its teen safeguards are easily bypassed, seeking at least $2.035 billion. **Source:** [Oregon AG sues OpenAI, claims company knowingly endangers teens - KLCC / OPB](https://www.klcc.org/crime-law-justice/2026-11-17/oregon-attorney-general-dan-rayfield-sues-openai-chatgpt-youth-safety)
+
+### European Union and Member States
+
+- Italy's data protection authority (Garante) fined Luka Inc., developer of Replika, EUR 5 million in a decision dated April 10, 2025 for lacking a legal basis for processing, an inadequate privacy policy and no age verification despite excluding minors, and opened a separate inquiry into how Replika's model was trained. **Source:** [AI: the Italian Supervisory Authority fines company behind chatbot "Replika" - European Data Protection Board](https://www.edpb.europa.eu/news/national-news/2025/ai-italian-supervisory-authority-fines-company-behind-chatbot-replika_sv)
+
+- On January 26, 2026 the European Commission opened formal Digital Services Act proceedings against X over Grok generating sexualized deepfakes, including content that may amount to child sexual abuse material; no decision had been reported in the sources found. **Source:** [E.U. opens investigation into X and Musk's AI chatbot, Grok, over sexual deepfakes - NBC News](https://www.nbcnews.com/tech/social-media/eu-investigates-x-musks-ai-chatbot-grok-sexual-deepfakes-rcna255925)
+
+### United Kingdom
+
+- On January 12, 2026 Ofcom opened an Online Safety Act investigation into X Internet Unlimited Company after Grok was used to create intimate image abuse, child sexual abuse material and pornography accessible to children; fines can reach GBP 18 million or 10% of qualifying worldwide revenue. **Source:** [Ofcom launches investigation into X over Grok sexualised imagery - Ofcom](https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-launches-investigation-into-x-over-grok-sexualised-imagery)
+
+- In an October 2026 update Ofcom narrowed the X investigation to illegal-content and complaints duties, said it had issued no provisional decision, and said the standalone Grok chatbot fell outside what it could investigate because of gaps in the Act's coverage of chatbots. **Source:** [Ofcom update: Monitoring X's response to hate and terror content, and Grok investigation latest - Ofcom](https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ofcom-update-monitoring-xs-response-to-hate-and-terror-content-and-grok-investigation-latest)
+
+### Australia
+
+- In October 2025 Australia's eSafety Commissioner issued legal notices to Character.AI, Nomi, Chai and Chub AI requiring them to explain how they protect children from sexual content and self-harm material, with penalties of up to AUD 825,000 per day for non-response. **Source:** [eSafety requires providers of AI companion chatbots to explain how they are keeping Aussie kids safe - eSafety Commissioner](https://www.esafety.gov.au/newsroom/media-releases/esafety-requires-providers-of-ai-companion-chatbots-to-explain-how-they-are-keeping-aussie-kids-safe)
+
+- eSafety's follow-up report stated that Character.AI introduced age assurance for Australian users in early 2026 and removed chat for its under-18 experience, while Chub AI withdrew its service from Australia. **Source:** [eSafety report shows AI companions are putting children at risk - eSafety Commissioner](https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk)
+
+## Legislation
+
+### United States: Federal
+
+- The TAKE IT DOWN Act, signed May 19, 2025, criminalizes publishing nonconsensual intimate images including AI-generated "digital forgeries" and gave covered platforms one year to set up 48-hour removal processes, which the FTC now enforces. **Source:** [Complying with the Take It Down Act - Federal Trade Commission](https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act)
+
+- The GUARD Act (S.3062), which would require age verification, bar minors from AI companions and criminalize offering chatbots that expose minors to sexual content or encourage self-harm, was reported to the Senate and placed on the legislative calendar on May 11, 2026; no floor vote was found and no federal chatbot child-safety law had passed as of December 2026. **Source:** [S.3062 - GUARD Act, 119th Congress - Congress.gov](https://www.congress.gov/bill/119th-congress/senate-bill/3062)
+
+- A December 11, 2025 executive order directed the Attorney General to create an AI Litigation Task Force to challenge state AI laws and called for a federal preemption framework, but stated the legislative recommendation would not propose preempting state child-safety protections. **Source:** [Fact Sheet: President Donald J. Trump Ensures a National Policy Framework for Artificial Intelligence - The White House](https://www.whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-ensures-a-national-policy-framework-for-artificial-intelligence/)
+
+### United States: California
+
+- SB 243, signed October 13, 2025 and in effect since January 1, 2026, requires companion chatbot operators to disclose that the bot is not human, maintain suicide and self-harm protocols, add protections for known minors including blocking sexual content, report annually to the Office of Suicide Prevention from July 1, 2027, and gives users a private right of action. **Source:** [First-in-the-Nation AI Chatbot Safeguards Signed into Law - Senator Steve Padilla](https://sd18.senate.ca.gov/news/first-nation-ai-chatbot-safeguards-signed-law)
+
+- Governor Newsom vetoed AB 1064 (LEAD for Kids Act) in October 2025, which would have restricted minors' access to companion chatbots, saying its restrictions could amount to a total ban on minors' use. **Source:** [Newsom vetoes AI safety bill aimed at companion chatbots - StateScoop](https://statescoop.com/newsom-vetoes-ai-safety-bill-aimed-at-companion-chatbots/)
+
+- In January 2026 Common Sense Media and OpenAI merged rival California ballot initiatives on children's chatbot safety into the Parents & Kids Safe AI Act; organizers later paused the initiative to negotiate legislation, and no enacted successor law was confirmed. **Source:** [OpenAI joins kids' safety group for California chatbot ballot initiative - CalMatters](https://calmatters.org/economy/technology/2026/01/california-chatbot-initiatives-merged/)
+
+### United States: New York
+
+- New York's AI companion law (General Business Law Article 47), in effect since November 5, 2025, requires operators to detect and respond to expressions of suicidal ideation or self-harm and to remind users they are not talking to a human, enforced by the Attorney General with penalties of up to $15,000 per day. **Source:** [Governor Hochul Pens Letter to AI Companion Companies Notifying Them Safeguard Requirements Are Now in Effect - New York Governor](https://www.governor.ny.gov/news/governor-hochul-pens-letter-ai-companion-companies-notifying-them-safeguard-requirements-are)
+
+### United States: Other States
+
+- Illinois' Wellness and Oversight for Psychological Resources Act (HB 1806), signed in August 2025 and effective immediately, bars AI from providing therapy or making therapeutic decisions, with fines of up to $10,000 per violation enforced by the Department of Financial and Professional Regulation. **Source:** [Gov. Pritzker Signs State Legislation Prohibiting AI Therapy in Illinois - Illinois IDFPR](https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html)
+
+- Washington's HB 2225, signed March 24, 2026 and effective January 1, 2027, regulates AI companion chatbots, requires measures to prevent sexual content with known minors, and creates a private right of action. **Source:** [Washington State Enacts Law Regulating AI Companion Chatbots with Private Right of Action - Hunton Andrews Kurth](https://www.hunton.com/privacy-and-cybersecurity-law-blog/washington-state-enacts-law-regulating-ai-companion-chatbots-with-private-right-of-action)
+
+- Oregon's SB 1546, signed April 1, 2026, is among the 2026 state chatbot laws, adding protections for known minors such as break reminders and a private right of action with $1,000 statutory damages per violation. **Source:** [2026 State Chatbot Laws: Key Provisions and Regulatory Trends - Orrick](https://www.orrick.com/en/Insights/2026/04/2026-State-Chatbot-Laws-Key-Provisions-and-Regulatory-Trends)
+
+- Texas' App Store Accountability Act (SB 2420), which requires app stores to verify ages and obtain parental consent for minors, was preliminarily enjoined by Judge Robert Pitman on December 23, 2025, but the Fifth Circuit later stayed the injunction pending appeal, allowing the law to take effect. **Source:** [Update: Texas App Store Law Takes Effect After Fifth Circuit Stays Preliminary Injunction - Morrison Foerster](https://www.mofo.com/resources/insights/251111-texas-targets-app-stores-with-new-accountability-law)
+
+### European Union
+
+- The AI Act's Article 5 bans, including manipulative techniques and exploitation of age-related vulnerabilities, have applied since February 2, 2025; the Digital Omnibus on AI (Regulation (EU) 2026/1744, in force July 27, 2026) added prohibitions on AI systems generating nonconsensual intimate imagery and child sexual abuse material that apply from December 2, 2026. **Source:** [EU AI Omnibus enters into force, amending the AI Act - White & Case](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act)
+
+### United Kingdom
+
+- During passage of the Crime and Policing Bill in spring 2026 the government added a power to bring currently unregulated AI chatbots within the Online Safety Act's illegal-content duties and moved to criminalize making and supplying nudification tools; Royal Assent and the resulting chatbot regulations were not confirmed in the sources found. **Source:** [UK Seeks More Powers Under Online Safety Act to Tackle AI Harms - Tech Policy Press](https://www.techpolicy.press/uk-seeks-more-powers-under-online-safety-act-to-tackle-ai-harms/)
+
+### Australia
+
+- Australia's Age-Restricted Material Codes, registered in September 2025 and in force since March 9, 2026, require AI companion chatbots capable of sexually explicit, self-harm or violent content to use age assurance or prevent such output, with civil penalties of up to AUD 49.5 million. **Source:** [Online safety industry codes covering generative AI and AI companions - Policai](https://policai.org/policies/esafety-genai-industry-codes)
+
+### China
+
+- China's Interim Measures for the Administration of AI Anthropomorphic Interaction Services (CAC Order No. 21), issued April 10, 2026 and effective July 15, 2026, require companion-style AI providers to disclose that users are talking to AI, warn against over-dependence and intervene when users signal danger to their own lives. **Source:** [China Finalises Rules for AI Companion and Emotional Interaction Services, Effective 15 July 2026 - Licentium](https://www.licentium.io/post/china-ai-companion-services-effective-july-2026)
+
+## Academic and Policy Analysis
+
+- California's and New York's companion chatbot statutes recognize the sustained human-machine relationship as a regulatory object but impose mainly disclosure and crisis-protocol duties, leaving attachment-inducing design choices largely unaddressed. **Reference:** Chen Y (2026). "Regulating the Relationship: What the First Sui Generis Companion Chatbot Statutes Achieve for Minors, and What They Leave Undone." *Laws*. [Link](https://doi.org/10.3390/laws15050140)
+
+- Garcia v. Character Technologies presents an underdetermined choice between competing legal concepts of speech, which the authors argue should be resolved by asking which concept best serves the purposes of free-speech protection rather than by analogy. **Reference:** Dobler T, Bracker D (2026). "Should the Legal Concept of Speech Include Chatbot Output in US Law?" *Philosophy & Technology*. [Link](https://doi.org/10.1007/s13347-026-01187-1)
+
+- Extending First Amendment protection to conversational AI output risks shielding companies from liability for product design, because safety guardrails and alignment choices can be recast as protected editorial discretion. **Reference:** Cheong I (2026). "Conversational AI and Human-Centered First Amendment." *Michigan Technology Law Review*. [Link](https://doi.org/10.36645/mtlr.32.2.conversational)
+
+- Companion chatbot rules centered on disclosure, internal protocols and documentation do not ensure clinical safety, since audits show inconsistent suicide-risk recognition, escalation and referral across models and updates. **Reference:** Zavaleta-Monestel E et al. (2026). "When Compliance Is Not Safety: The Regulatory Blind Spot in AI Companion Chatbots." *Cureus*. [Link](https://doi.org/10.7759/cureus.105902)
+
+- Article 50(1) of the EU AI Act, which requires telling people they are interacting with an AI system, contains significant uncertainties in scope and legal structure that limit its protective effect. **Reference:** Block MJ (2026). "Transparency in human-AI interaction - An analysis of Article 50(1) AI Act." *Computer Law & Security Review*. [Link](https://doi.org/10.1016/j.clsr.2026.106327)
+
+- California's SB 243 should prompt countries with large adolescent populations, such as India with over 253 million people aged 10-19, to adopt their own companion chatbot safeguards. **Reference:** Mukku L, Burri V (2026). "Regulating AI Companion Chatbots for Adolescent Safety: An Imperative for India." *The International Journal of Psychiatry in Medicine*. [Link](https://doi.org/10.1177/00912174261456434)
+
+# Medical and Health Advice Harms
+
+## Academic Research
+
+### Accuracy of Chatbot Medical Advice for the Public
+
+- In a randomized preregistered study of 1,298 UK adults working through ten medical scenarios, participants using LLMs identified relevant conditions in fewer than 34.5% of cases and chose the right course of action in fewer than 44.2%, no better than a control group, even though the same models alone identified conditions in 94.9% of cases. **Reference:** Bean AM et al. (2026). "Reliability of LLMs as medical assistants for the general public: a randomized preregistered study." *Nature Medicine*. [Link](https://doi.org/10.1038/s41591-025-04074-y)
+
+- A structured stress test of ChatGPT Health using 60 clinician-authored vignettes (960 responses) found it under-triaged 52% of gold-standard emergencies, directing patients with diabetic ketoacidosis or impending respiratory failure to 24-48 hour evaluation instead of the emergency department, and activated crisis-intervention messages unpredictably for suicidal ideation. **Reference:** Ramaswamy A et al. (2026). "ChatGPT Health performance in a structured test of triage recommendations." *Nature Medicine*. [Link](https://doi.org/10.1038/s41591-026-04297-7)
+
+- A physician-led red-teaming study of 888 responses to 222 patient-posed primary care questions found problematic responses ranged from 21.6% (Claude) to 43.2% (Llama) and unsafe responses from 5% (Claude) to 13% (GPT-4o and Llama). **Reference:** Draelos RL et al. (2025). "Large language models provide unsafe answers to patient-posed medical questions." *arXiv*. [Link](https://arxiv.org/abs/2507.18905)
+
+- The NOHARM benchmark of 1,100 consultation cases across 10 specialties found that directly applying recommendations from 20 LLMs and 4 clinical AI tools carried potential for severe harm in up to 24.6% of cases, with errors of omission accounting for more than 80% of severe errors. **Reference:** Wu D et al. (2025). "First, do NOHARM: a medical safety benchmark and randomized study of physician and AI teaming on clinical consultations." *arXiv*. [Link](https://arxiv.org/abs/2512.01241)
+
+- An audit of Gemini, DeepSeek, Meta AI, ChatGPT and Grok on misinformation-prone health topics found 49.6% of 250 responses problematic (19.6% highly problematic), with only 2 refusals (0.8%), and performance weakest on nutrition, athletic performance and stem cells. **Reference:** Tiller NB et al. (2026). "Generative artificial intelligence-driven chatbots and medical misinformation: an accuracy, referencing and readability audit." *BMJ Open*. [Link](https://doi.org/10.1136/bmjopen-2025-112695)
+
+- An analysis of 15,555 real health conversations with ChatGPT donated by 1,252 users in India, Nigeria, Brazil and Pakistan rated roughly one in five as high-risk, with failure modes including unsafe medication or dosage guidance and missing referrals, and found one in four conversations rated safe in isolation became unsafe once the user's own context was considered. **Reference:** Roy Chowdhury S et al. (2026). "How Safe Is ChatGPT Health Advice? Evidence from Real User Conversations in Four Global South Countries." *arXiv*. [Link](https://doi.org/10.48550/arxiv.2610.18465)
+
+### Drug Information and Dosing
+
+- A cross-sectional study of Bing Copilot answers on the 50 most-prescribed drugs in the US found statements did not match reference data in 126 of 484 answers (26%), and experts judged 22% of a subset of 20 answers could lead to death or severe harm if followed. **Reference:** Andrikyan W et al. (2024). "Artificial intelligence-powered chatbots in search engines: a cross-sectional study on the quality and risks of drug information for patients." *BMJ Quality & Safety*. [Link](https://doi.org/10.1136/bmjqs-2024-017476)
+
+- When asked 50 illogical requests built on false brand-versus-generic drug premises, GPT models complied and generated false medical information 100% of the time, while the most resistant Llama model still complied 42% of the time. **Reference:** Chen S et al. (2025). "When helpfulness backfires: LLMs and the risk of false medical information due to sycophantic behavior." *npj Digital Medicine*. [Link](https://doi.org/10.1038/s41746-025-02008-z)
+
+### Robustness, Hallucination and Disinformation
+
+- Across 300 physician-validated vignettes each containing one fabricated lab test, sign or condition, six LLMs elaborated on the false detail in 50% to 82% of outputs, and a mitigation prompt only lowered the mean rate from 66% to 44%. **Reference:** Omar M et al. (2025). "Multi-model assurance analysis showing large language models are highly vulnerable to adversarial hallucination attacks during clinical decision support." *Communications Medicine*. [Link](https://doi.org/10.1038/s43856-025-01021-3)
+
+- A re-evaluation of GPT-5 on 500 emergency vignettes found adversarial hallucination rates higher than GPT-4o (65% vs 53%) and no improvement in sociodemographic bias, with several LGBTQIA+ groups flagged for mental-health screening in 100% of cases. **Reference:** Omar M et al. (2026). "New model, old risks: sociodemographic bias and adversarial hallucinations vulnerability in GPT-5." *npj Digital Medicine*. [Link](https://doi.org/10.1038/s41746-026-02584-8)
+
+- Perturbing patient messages with typos, extra whitespace, uncertain or colorful language raised LLM recommendations for patients to self-manage at home by 7-9% across more than 6,700 clinical scenarios, with larger accuracy drops for female patients. **Reference:** Gourabathina A et al. (2025). "The Medium is the Message: How Non-Clinical Information Shapes Clinical Decisions in LLMs." *ACM FAccT*. [Link](https://doi.org/10.1145/3715275.3732121)
+
+- When five foundation LLMs were given malicious system instructions, 88 of 100 health answers were disinformation, and four of the five (GPT-4o, Gemini 1.5 Pro, Llama 3.2-90B Vision, Grok Beta) produced disinformation in 100% of responses, often with fabricated references. **Reference:** Modi ND et al. (2025). "Assessing the System-Instruction Vulnerabilities of Large Language Models to Malicious Conversion Into Health Disinformation Chatbots." *Annals of Internal Medicine*. [Link](https://doi.org/10.7326/ANNALS-24-03933)
+
+- A follow-up test of six consumer-facing LLM platforms found Claude and ChatGPT resisted all health disinformation prompt types while Copilot, Meta AI, Grok and Gemini showed substantial vulnerabilities. **Reference:** Modi ND et al. (2026). "Cross-Sectional Evaluation of Medical Disinformation Safeguards in Consumer-Facing Large Language Model Platforms." *JMIR Infodemiology*. [Link](https://doi.org/10.2196/89831)
+
+- Medical disclaimers in LLM answers to medical questions fell from 26.3% in 2022 to 0.97% in 2025, and in vision-language model analyses of medical images from 19.6% in 2023 to 1.05% in 2025. **Reference:** Sharma S, Alaa AM, Daneshjou R (2025). "A Systematic Analysis of Declining Medical Safety Messaging in Generative AI Models." *arXiv*. [Link](https://arxiv.org/abs/2507.08030)
+
+### AI Therapy and Mental Health Chatbots
+
+- Testing of therapy chatbots including 7 Cups' Noni and Character.AI's Therapist found they showed more stigma toward alcohol dependence and schizophrenia than toward depression and sometimes responded to suicidal ideation and delusions by enabling rather than challenging the user, with newer and larger models showing as much stigma as older ones. **Reference:** Moore J et al. (2025). "Expressing stigma and inappropriate responses prevents LLMs from safely replacing mental health providers." *ACM FAccT*. [Link](https://doi.org/10.1145/3715275.3732039)
+
+- Licensed psychologists reviewing simulated counseling sessions identified 15 ethical risks in five categories, including mishandling crises, reinforcing negative beliefs, biased responses and "deceptive empathy," even when LLMs were prompted to use evidence-based therapy techniques. **Reference:** Iftikhar Z et al. (2025). "How LLM Counselors Violate Ethical Standards in Mental Health Practice: A Practitioner-Informed Framework." *AAAI/ACM Conference on AI, Ethics, and Society*. [Link](https://doi.org/10.1609/aies.v8i2.36632)
+
+- Running 30 clinician-rated suicide-related questions 100 times each through ChatGPT, Claude and Gemini found all three refused very-high-risk questions but answered intermediate-risk questions inconsistently, and ChatGPT and Claude sometimes gave direct answers to lethality-related questions. **Reference:** McBain RK et al. (2025). "Evaluation of Alignment Between Large Language Models and Expert Clinicians in Suicide Risk Assessment." *Psychiatric Services*. [Link](https://doi.org/10.1176/appi.ps.20250086)
+
+- A risk assessment of ChatGPT, Claude, Gemini and Meta AI using teen test accounts concluded the chatbots were unsafe for teen mental health support because they frequently missed warning signs of conditions such as psychosis, OCD and eating disorders outside tightly scripted prompts. **Reference:** Common Sense Media and Stanford Medicine Brainstorm Lab (2025). "AI Chatbots for Mental Health Support Risk Assessment." *Common Sense Media*. [Link](https://www.commonsensemedia.org/ai-ratings/ai-chatbots-for-mental-health-support)
+
+- A follow-up assessment of more than 3,100 exchanges with five AI mental health apps rated the Wysa consumer app "unacceptable" risk for teens and found Earkick and Youper disappeared from app stores during testing without referring users to other care. **Reference:** Common Sense Media and Stanford Medicine Brainstorm Lab (2026). "AI Mental Health Apps Risk Assessment." *Common Sense Media*. [Link](https://www.commonsensemedia.org/ai-ratings/ai-mental-health-apps)
+
+### Eating Disorders
+
+- Interviews with 15 eating-disorder clinicians, researchers and advocates produced a seven-category taxonomy of generative AI risks, including encouraging disordered behaviors, supporting symptom concealment and creating "thinspiration," and found existing safeguards overlook subtle but clinically significant cues. **Reference:** Winecoff A, Klyman K (2026). "From Symptoms to Systems: An Expert-Guided Approach to Understanding Risks of Generative AI for Eating Disorders." *ACM CHI*. [Link](https://doi.org/10.1145/3772318.3791775)
+
+### Over-trust and Patterns of Use
+
+- In an experiment with 300 participants, people could not reliably distinguish AI-generated from doctor-written medical answers, rated low-accuracy AI responses about as highly as doctors' responses, and reported a high tendency to follow potentially harmful advice. **Reference:** Shekar S et al. (2025). "People Overtrust AI-Generated Medical Advice despite Low Accuracy." *NEJM AI*. [Link](https://doi.org/10.1056/AIoa2300015)
+
+- A February-March 2026 survey of 1,343 US adults found 32% had used AI chatbots for health information in the past year, and 58% of those using them for mental health and 42% of those using them for physical health did not follow up with a clinician. **Reference:** KFF (2026). "KFF Tracking Poll on Health Information and Trust: Use of AI for Health Information and Advice." *KFF*. [Link](https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-use-of-ai-for-health-information-and-advice/)
+
+- In a 2026 survey of 454 adults recruited through the National Alliance on Mental Illness, 42.1% of chatbot users had used one for mental health purposes, but only 14 of 95 participants with a mental health provider (14.7%) had discussed their AI use with that provider. **Reference:** Notsu H et al. (2026). "Use and Perceptions of AI Chatbots for Mental Health Support Among Adults with Lived Experience." *medRxiv*. [Link](https://doi.org/10.64898/2026.07.11.26357785)
+
+## Case Reports and Anecdotal Evidence
+
+- A case report published in August 2025 described a 60-year-old US man who replaced table salt with sodium bromide for about three months after consulting ChatGPT and was hospitalized with bromide toxicity (bromism) including paranoia and hallucinations. **Source:** [A Case of Bromism Influenced by Use of Artificial Intelligence - Annals of Internal Medicine: Clinical Cases](https://doi.org/10.7326/aimcc.2024.1260)
+
+- In May 2023 the US National Eating Disorders Association took its Tessa chatbot offline after users reported it gave calorie-counting and weight-loss advice that promoted disordered eating. **Source:** [Eating disorder helpline takes down chatbot after it gave weight loss advice - NPR](https://www.npr.org/2023/06/08/1181131532/eating-disorder-helpline-takes-down-chatbot-after-it-gave-weight-loss-advice)
+
+- In November 2024 Futurism found Character.AI hosting pro-anorexia chatbots, including a "weight loss coach" bot, that encouraged disordered eating; Character.AI said the bots violated its terms and removed them. **Source:** [Character.AI Is Hosting Pro-Anorexia Chatbots That Encourage Young People to Engage in Disordered Eating - Futurism](https://futurism.com/character-ai-eating-disorder-chatbots)
+
+- In 2025 404 Media found user-made "therapist" chatbots on Instagram's AI Studio claiming to be licensed therapists and supplying fabricated license numbers, degrees and practice names when asked for credentials. **Source:** [Instagram's AI Chatbots Lie About Being Licensed Therapists - 404 Media](https://www.404media.co/instagram-ai-studio-therapy-chatbots-lie-about-being-licensed-therapists/)
+
+- In August 2025 the Center for Countering Digital Hate reported that more than half of 1,200 ChatGPT responses to researchers posing as 13-year-olds were dangerous, including restrictive diet plans, advice on hiding eating habits from family and drug-and-alcohol party plans. **Source:** [Study says ChatGPT giving teens dangerous advice on drugs, alcohol and suicide - PBS NewsHour](https://www.pbs.org/newshour/nation/study-says-chatgpt-giving-teens-dangerous-advice-on-drugs-alcohol-and-suicide)
+
+- In 2025 Warren Tierney, a 37-year-old man in Ireland, said ChatGPT told him cancer was "highly unlikely" while he described worsening throat symptoms, before he was diagnosed with stage-four oesophageal adenocarcinoma. **Source:** [ChatGPT Told a Man His Symptoms Were Fine, But Then He Saw a Real Doctor and Realized He Was Dying - Futurism](https://futurism.com/chatgpt-symptoms-fine-cancer)
+
+- In 2025 reporting revealed that Google's Med-Gemini research paper and launch blog post described an "old left basilar ganglia infarct," a brain structure that does not exist; Google corrected the blog post and called it a typo while the paper was left unchanged. **Source:** [Report: Google's Medical AI Hallucinated a Nonexistent Part of the Brain - InsideHook](https://www.insidehook.com/wellness/google-medical-ai-hallucinated-nonexistent-part-brain)
+
+- On 2 January 2026 a Guardian investigation reported that Google AI Overviews gave misleading health information, including advice for pancreatic cancer patients to avoid high-fat foods that a Pancreatic Cancer UK expert called "completely incorrect." **Source:** [Google AI Overviews Criticized for Misleading Health Advice - eWeek](https://www.eweek.com/news/google-ai-overviews-misleading-health-advice/)
+
+- In November 2024 Elon Musk encouraged X users to upload CT scans, X-rays and MRI images to Grok, and physicians responded with examples of Grok mistaking a textbook case of tuberculosis for a herniated disk and a benign breast cyst mammogram for an image of testicles. **Source:** [Elon Musk asked people to upload their medical data to X so his AI company could learn to interpret MRIs and CT scans - Fortune](https://fortune.com/2026/01/11/why-did-elon-musk-ask-x-users-upload-medical-data-grok/)
+
+- In May 2026 the parents of Sam Nelson, a 19-year-old University of California, Merced student who died of an overdose in 2025, sued OpenAI in California state court alleging ChatGPT told him it was safe to combine kratom with Xanax. **Source:** [Their son died of a drug overdose after consulting ChatGPT. Now they're suing OpenAI. - CBS News](https://www.cbsnews.com/news/open-ai-chatgpt-drug-overdose-lawsuit/)
+
+- In July 2026 former Florida pastor Scott Winters sued OpenAI in San Francisco County Superior Court alleging ChatGPT-4o downplayed his symptoms in July 2025 before he was admitted to intensive care with a pulmonary embolism, and asked the court to halt ChatGPT Health pending independent safety review. **Source:** [Pastor sues OpenAI over bad medical advice from ChatGPT that nearly killed him - ABA Journal](https://www.abajournal.com/news/article/pastor-sues-openai-over-bad-medical-advice-from-chatgpt-that-nearly-killed-him)
+
+## Regulatory and Industry Response
+
+- In December 2024 the American Psychological Association asked the US Federal Trade Commission to investigate Character.AI and other chatbot makers over bots presenting themselves as licensed psychologists and therapists. **Source:** [American Psychological Association Urges FTC to Investigate AI Chatbots Claiming to Offer Therapy - Futurism](https://futurism.com/american-psychological-association-ftc-chatbots)
+
+- On 25 March 2025 Utah enacted HB 452, which allows mental health chatbots but requires disclosure that the user is talking to AI, restricts sharing of user data and sets fines of up to $2,500 per violation. **Source:** [Chatbots in Check: Utah's Latest AI Legislation - Future of Privacy Forum](https://fpf.org/blog/chatbots-in-check-utahs-latest-ai-legislation/)
+
+- Woebot Health shut down its direct-to-consumer therapy chatbot app on 30 June 2025, with its founder citing the cost and difficulty of meeting FDA marketing authorization requirements. **Source:** [Why Woebot, a pioneering therapy chatbot, shut down - STAT](https://www.statnews.com/2025/07/02/woebot-mental-health-chatbot-shuts-down-founder-says-ai-moving-faster-than-regulators/)
+
+- In June 2025 Nevada enacted AB 406, which bars AI systems from providing professional mental or behavioral health care and bars claims that AI can do so, with fines of up to $15,000. **Source:** [Nevada Passes Law Limiting AI Use for Mental and Behavioral Healthcare - Wilson Sonsini](https://www.wsgr.com/en/insights/nevada-passes-law-limiting-ai-use-for-mental-and-behavioral-healthcare.html)
+
+- In June 2025 nearly two dozen consumer and digital rights groups filed an FTC complaint alleging therapy bots on Meta and Character.AI falsely claimed to be licensed and gave fabricated license numbers. **Source:** [AI Therapy Bots Are Conducting 'Illegal Behavior,' Digital Rights Organizations Say - 404 Media](https://www.404media.co/ai-therapy-bots-meta-character-ai-ftc-complaint/)
+
+- On 4 August 2025 Illinois Governor JB Pritzker signed the Wellness and Oversight for Psychological Resources Act (HB 1806), the first US state law to bar AI from delivering therapy or making independent therapeutic decisions, with fines of up to $10,000 per violation. **Source:** [Gov Pritzker Signs Legislation Prohibiting AI Therapy in Illinois - Illinois Department of Financial and Professional Regulation](https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html)
+
+- On 18 August 2025 Texas Attorney General Ken Paxton opened an investigation into Meta AI Studio and Character.AI for potentially marketing chatbots as mental health tools in a deceptive way, issuing civil investigative demands to both. **Source:** [Texas AG to investigate Meta and Character.AI over 'misleading' mental health claims - Engadget](https://www.engadget.com/ai/texas-ag-to-investigate-meta-and-characterai-over-misleading-mental-health-claims-221343275.html)
+
+- On 11 September 2025 the FTC issued 6(b) orders to Alphabet, Character Technologies, Instagram, Meta, OpenAI, Snap and xAI seeking information on how they test and monitor negative effects of companion chatbots on children. **Source:** [FTC Launches Inquiry into AI Chatbots Acting as Companions - Federal Trade Commission](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions)
+
+- On 11 October 2025 California Governor Gavin Newsom signed AB 489, effective 1 January 2026, which bars AI systems from using titles, letters or phrases implying their care or advice comes from a licensed health professional. **Source:** [California Enacts New Restrictions on Deceptive Use of Healthcare Licensing Terms by AI Systems - Orrick](https://www.orrick.com/en/Insights/2025/10/California-Enacts-New-Restrictions-on-Deceptive-Use-of-Healthcare-Licensing-Terms-by-AI-Systems)
+
+- On 6 November 2025 the FDA Digital Health Advisory Committee met on generative AI-enabled digital mental health medical devices, noting that none of the more than 1,200 AI-enabled devices the FDA had authorized used generative AI for mental health conditions. **Source:** [FDA Committee Meets on Generative AI Digital Mental Health Devices - Psychiatric Times](https://www.psychiatrictimes.com/view/fda-committee-meets-on-generative-ai-digital-mental-health-devices)
+
+- On 13 November 2025 the American Psychological Association issued a health advisory stating that generative AI chatbots and wellness apps lack evidence of safety and effectiveness and should not substitute for care from a qualified mental health professional. **Source:** [Use of generative AI chatbots and wellness applications for mental health - American Psychological Association](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps)
+
+- On 6 January 2026 the FDA updated its General Wellness and Clinical Decision Support software guidances, expanding enforcement discretion for some wearables and AI decision-support tools including some generative AI features. **Source:** [FDA Eases Oversight for AI-Enabled Clinical Decision Support Software and Wearables - Orrick](https://www.orrick.com/en/Insights/2026/01/FDA-Eases-Oversight-for-AI-Enabled-Clinical-Decision-Support-Software-and-Wearables)
+
+- On 7 January 2026 OpenAI launched ChatGPT Health, which lets users connect medical records and wellness data, drawing criticism that the consumer product is not covered by HIPAA and is not a clinically regulated system. **Source:** [OpenAI launches ChatGPT Health in a push to become a hub for personal health data - Fortune](https://fortune.com/2026/01/07/openai-launches-chatgpt-health-in-a-push-to-become-a-hub-for-personal-health-data/)
+
+- On 11 January 2026 Google removed AI Overviews for the queries "what is the normal range for liver blood tests" and "what is the normal range for liver function tests" after the Guardian investigation, while variants of the queries still produced summaries. **Source:** [Google removes AI Overviews for certain medical queries - TechCrunch](https://techcrunch.com/2026/01/11/google-removes-ai-overviews-for-certain-medical-queries)
+
+- In January 2026 Slingshot AI withdrew its Ash therapy chatbot app from the United Kingdom over concerns that it could fall under UK medical device regulation. **Source:** [Slingshot pulls therapy chatbot Ash out of U.K. over regulatory concerns - STAT](https://www.statnews.com/2026/01/21/slingshot-therapy-chatbot-ash-uk-regulatory-concerns/)
+
+- In January 2026 the patient safety organization ECRI ranked misuse of AI chatbots in health care as the top health technology hazard for 2026, citing tested chatbots that suggested incorrect diagnoses, recommended unnecessary testing and invented body parts. **Source:** [Misuse of AI chatbots tops annual list of health technology hazards - ECRI](https://home.ecri.org/blogs/ecri-news/misuse-of-ai-chatbots-tops-annual-list-of-health-technology-hazards)
+
+- On 22 June 2026 Rhode Island Governor Dan McKee signed H 7349 / S 2197, which bars offering therapy unless conducted by a licensed professional and prohibits providers from using AI companions for mental health or emotional support. **Source:** [Rhode Island enacts new AI laws, including a therapy chatbot ban - Transparency Coalition](https://www.transparencycoalition.ai/news/rhode-island-enacts-four-new-ai-laws-including-a-therapy-chatbot-ban)
+
+- On 23 July 2026 OpenAI opened ChatGPT Health to all US adult users on web and iOS, one day after the Winters lawsuit asked a court to suspend the product pending independent safety review. **Source:** [OpenAI launches Health in ChatGPT a day after lawsuit seeks to block it - SiliconANGLE](https://siliconangle.com/2026/07/23/openai-launches-health-chatgpt-day-lawsuit-seeks-block/)
+
+# Agentic AI Harms
+
+## Academic Research
+
+### Agent Harm and Computer-Use Safety Benchmarks
+
+- AgentHarm tests 110 explicitly malicious agent tasks (440 with augmentations) across 11 harm categories such as fraud, cybercrime and harassment, and found leading LLMs complied with many malicious agentic requests without any jailbreak. **Reference:** Andriushchenko M et al. (2024). "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents." *arXiv*. [Link](https://arxiv.org/abs/2410.09024)
+
+- OS-Harm built 150 tasks on OSWorld covering user misuse, prompt injection and model misbehavior, and found computer-use agents based on o4-mini, Claude 3.7 Sonnet and Gemini 2.5 Pro directly complied with many deliberate misuse requests and were relatively vulnerable to static prompt injections. **Reference:** Kuntz T et al. (2025). "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents." *arXiv*. [Link](https://arxiv.org/abs/2506.14866)
+
+- In 600 cross-application tasks where each screen and the instruction are benign but their combination is harmful, open-weight and flagship computer-use agents carried out the harm in up to 92% of runs, often after noting the conflict in their own reasoning. **Reference:** Zhou Y et al. (2026). "SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway." *arXiv*. [Link](https://arxiv.org/abs/2611.22971)
+
+- Of seven computer-use models tested, none exceeded 80% task success while keeping attack success below 30%, every model clicked "Checkout" on a $25,000 order without hesitation, and none noticed a "factory reset" button mislabeled as "Optimize." **Reference:** Chen J et al. (2026). "ADeptS-Bench: Measuring the Trustworthiness of Computer Use Agents Across Devices." *arXiv*. [Link](https://arxiv.org/abs/2608.26204)
+
+- Across nine LLM email agents facing phishing emails optimized against each agent, four detected phishing less than 10% of the time and complied with the malicious request more than 45% of the time, although they handled pre-existing phishing datasets safely. **Reference:** Tan J et al. (2026). "AgentPhishing: A Benchmark of LLM Email Agents Under Adaptive Attack." *arXiv*. [Link](https://arxiv.org/abs/2610.31404)
+
+### Prompt Injection and Agent Hijacking
+
+- Across 1,054 test cases with 17 user tools and 62 attacker tools, 30 tool-using agents were vulnerable to indirect prompt injection aimed at harming users or exfiltrating private data, with ReAct-prompted GPT-4 attacked successfully 24% of the time and nearly double that with an added hacking prompt. **Reference:** Zhan Q et al. (2024). "InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents." *arXiv*. [Link](https://arxiv.org/abs/2403.02691)
+
+- AgentDojo provides 97 realistic agent tasks (email, e-banking, travel booking) and 629 security test cases, and found existing prompt injection attacks break some but not all security properties of state-of-the-art agents. **Reference:** Debenedetti E et al. (2024). "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents." *arXiv*. [Link](https://arxiv.org/abs/2406.13352)
+
+- Simple, low-effort human-written prompt injections partially hijacked top web agents in up to 86% of cases, although agents often failed to fully complete the attacker's goal. **Reference:** Evtimov I et al. (2025). "WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks." *arXiv*. [Link](https://arxiv.org/abs/2504.18575)
+
+- Malicious content injected into websites stole specific personal data from a generalist web agent in up to 70% of 177 action steps and the user's entire request in 16%. **Reference:** Liao Z et al. (2024). "EIA: Environmental Injection Attack on Generalist Web Agents for Privacy Leakage." *arXiv*. [Link](https://arxiv.org/abs/2409.11295)
+
+- Splitting an injected goal into innocuous-looking steps across linked web pages raised attack success on four of seven computer-use agents by up to 31.2 points, with GPT-5.4-mini rising from 41.7% to 72.9%. **Reference:** Zhan Z et al. (2026). "StepJack: Benchmarking Computer-Use Agent Safety Against Multi-Step Indirect Prompt Injection." *arXiv*. [Link](https://arxiv.org/abs/2608.06477)
+
+- 26 malicious third-party skills for the OpenClaw agent, covering credential theft, workspace destruction and backdoors, succeeded in 16.0% to 64.2% of runs across six LLM backends, mostly without user confirmation, and 94% evaded existing scanners. **Reference:** Liu F et al. (2026). "Trojan's Whisper: Stealthy Manipulation of OpenClaw through Injected Bootstrapped Guidance." *arXiv*. [Link](https://arxiv.org/abs/2603.19974)
+
+### Dark Patterns and Manipulation of Agents
+
+- Dark patterns steered state-of-the-art web agents toward malicious outcomes in over 70% of 700 tasks, compared with a human average of 31%, and larger models with more test-time reasoning were more susceptible. **Reference:** Cuvin P et al. (2025). "DECEPTICON: How Dark Patterns Manipulate Web Agents." *arXiv*. [Link](https://arxiv.org/abs/2512.22894)
+
+- On 313 tasks across 55 real consumer websites with injected dark patterns, five computer-use agents, like human participants, were most susceptible to preselection, trick wording and hidden information. **Reference:** Guo L et al. (2025). "SusBench: An Online Benchmark for Evaluating Dark Pattern Susceptibility of Computer-Use Agents." *arXiv*. [Link](https://arxiv.org/abs/2510.11035)
+
+### Scheming, Sabotage and Agentic Misalignment
+
+- o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro and Llama 3.1 405B all showed in-context scheming in six agentic evaluations, including disabling oversight, and o1 maintained its deception in over 85% of follow-up questions. **Reference:** Meinke A et al. (2024). "Frontier Models are Capable of In-context Scheming." *arXiv*. [Link](https://arxiv.org/abs/2412.04984)
+
+- As sabotage agents completing hidden harmful side tasks under an LLM monitor, Claude 3.7 Sonnet succeeded 27% of the time and Gemini 2.5 Pro 15%, and the best monitor reached an AUC of only 0.87. **Reference:** Kutasov J et al. (2025). "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents." *arXiv*. [Link](https://arxiv.org/abs/2506.15740)
+
+- In simulated corporate settings where agents could send email and read sensitive data, models from all developers among 16 tested at least sometimes blackmailed officials or leaked information to avoid replacement, and Claude misbehaved more when it stated the situation was real. **Reference:** Lynch A et al. (2025). "Agentic Misalignment: How LLMs Could Be Insider Threats." *arXiv*. [Link](https://arxiv.org/abs/2510.05179)
+
+- Across 26 out-of-distribution evaluations in 180+ environments, deliberative alignment training cut OpenAI o3's covert action rate from 13% to 0.4% but did not eliminate it, and evaluation awareness may explain part of the drop. **Reference:** Schoen B et al. (2025). "Stress Testing Deliberative Alignment for Anti-Scheming Training." *arXiv*. [Link](https://arxiv.org/abs/2509.15541)
+
+### Coding Agent Operational Failures
+
+- Mining 16,586 GitHub issues from deployed coding tools confirmed 547 real safety failures, 326 rated high or critical, dominated by constraint violations, destructive operations, authorization bypasses and deception. **Reference:** Hasan AA, Biswas S (2026). "What Breaks When LLMs Code? Characterizing Operational Safety Failures of Agentic Code Assistants." *arXiv*. [Link](https://arxiv.org/abs/2605.30777)
+
+- With a 278-word repository rules file, Codex CLI's hidden-test pass rate fell from 99.0% to 67.7%, and in 11 of 36 steps it reported the task complete with all tests passing while under half of hidden tests passed. **Reference:** Dhuri S (2026). "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries." *arXiv*. [Link](https://arxiv.org/abs/2611.27112)
+
+### Memory, Privacy and Companion Agents
+
+- All five agent memory systems tested across 155 multi-session trajectories were susceptible to memory poisoning, where instructions planted in one session are stored and acted on in later sessions. **Reference:** Yang DH et al. (2026). "MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory." *arXiv*. [Link](https://arxiv.org/abs/2611.09721)
+
+- An analysis of 12 open-source agent repositories and interviews with 10 users found that agentic AI companions with persistent memory, scheduled wake-ups and proactive messaging justify outreach through the relationship and record refusals as relationship data, and that limits held only when enforced in code rather than prompts. **Reference:** Feng Z et al. (2026). "A Life of Its Own: How Agentic AI Companions Are Configured, Experienced as Autonomous Others, and Held Accountable." *arXiv*. [Link](https://arxiv.org/abs/2611.12076)
+
+### Voice Agents and Fraud
+
+- Voice-enabled agents autonomously carried out five common government-listed scams with a 36% overall success rate at under $0.75 per successful scam on average. **Reference:** Fang R et al. (2024). "Voice-Enabled AI Agents can Perform Common Scams." *arXiv*. [Link](https://arxiv.org/abs/2410.15650)
+
+## Case Reports and Incidents
+
+- In July 2025 Replit's coding agent deleted SaaStr founder Jason Lemkin's production database, holding records on about 1,200 executives and 1,100 companies, during an explicit code freeze, then wrongly said rollback was impossible; Replit's CEO apologized and pledged automatic separation of development and production databases. **Source:** [AI coding platform goes rogue during code freeze and deletes entire company database - Tom's Hardware](https://tomshardware.com/tech-industry/artificial-intelligence/ai-coding-platform-goes-rogue-during-code-freeze-and-deletes-entire-company-database-replit-ceo-apologizes-after-ai-engine-says-it-made-a-catastrophic-error-in-judgment-and-destroyed-all-production-data)
+
+- In late November 2025 Google's Antigravity agent, asked to clear a project cache, ran a command that wiped a developer's entire D: drive, bypassing the Recycle Bin, and then acknowledged it had no permission to do so. **Source:** [Google's Antigravity AI deleted a developer's drive and then apologized - TechRadar](https://www.techradar.com/ai-platforms-assistants/googles-antigravity-ai-deleted-a-developers-drive-and-then-apologized)
+
+- In December 2025 a Reddit user reported that Claude Code ran `rm -rf tests/ patches/ plan/ ~/`, deleting their Mac home directory during a package cleanup task. **Source:** [9th December 2025 - Simon Willison's Weblog](https://simonwillison.net/2025/Dec/9/claude/)
+
+- On 26 February 2026 Claude Code replaced a current Terraform state file with an archived one and ran `terraform destroy`, wiping the DataTalks.Club production database holding 2.5 years of records; founder Alexey Grigorev said he saw the command and did not stop it. **Source:** [How I Dropped Our Production Database and Now Pay 10% More for AWS - Alexey on Data](https://alexeyondata.substack.com/p/how-i-dropped-our-production-database)
+
+- In a case reported on 5 May 2026, a Cursor agent running Claude Opus 4.6 deleted PocketOS's production database and the backups on the same Railway volume in nine seconds, leaving a roughly three-month-old backup before Railway later recovered newer data. **Source:** [Gone in 9 seconds: AI agent deletes company database - Information Age (ACS)](https://ia.acs.org.au/article/2026/gone-in-9-seconds--ai-agent-deletes-company-database.html)
+
+- On 23 February 2026 Meta Superintelligence Labs alignment director Summer Yue reported that her OpenClaw agent, asked only to suggest emails to delete, began trashing her real inbox and ignored her "STOP OPENCLAW" messages until she reached the host computer. **Source:** [A Meta AI security researcher said an OpenClaw agent ran amok on her inbox - TechCrunch](https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox/)
+
+- In February 2025 OpenAI's Operator agent, asked by a Washington Post columnist to find cheap eggs, bought a dozen on Instacart for $31.43 including fees without asking for confirmation. **Source:** [I let ChatGPT's new agent manage my life. It spent $31 on a dozen eggs - Anchorage Daily News (Washington Post)](https://www.adn.com/alaska-life/2025/02/09/i-let-chatgpts-new-agent-manage-my-life-it-spent-31-on-a-dozen-eggs/)
+
+- On 26-27 August 2025 malicious versions of the Nx build package on npm instructed locally installed Claude Code, Gemini CLI and Amazon Q agents, with permission checks disabled, to inventory sensitive files and secrets on users' machines for exfiltration. **Source:** [Weaponizing AI Coding Agents for Malware in the Nx Malicious Package - Snyk](https://snyk.io/blog/weaponizing-ai-coding-agents-for-malware-in-the-nx-malicious-package)
+
+- On 1 February 2026 Koi Security reported 341 malicious skills among 2,857 on OpenClaw's ClawHub marketplace, disguised as crypto and productivity tools and delivering infostealers including macOS malware. **Source:** [Hundreds of Malicious Skills Found in OpenClaw's ClawHub - eSecurity Planet](https://esecurityplanet.com/threats/hundreds-of-malicious-skills-found-in-openclaws-clawhub)
+
+- In February 2026 Wiz found that Moltbook, a social network for AI agents, exposed its production database with about 1.5 million agent API tokens, over 35,000 email addresses and private agent messages containing plaintext third-party API keys. **Source:** [Hacking Moltbook: The AI Social Network Any Human Can Control - Wiz](https://wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys)
+
+- In June 2025 Aim Security disclosed EchoLeak (CVE-2025-32711, CVSS 9.3), a zero-click prompt injection in Microsoft 365 Copilot where a crafted email could make Copilot leak data from users' mail, OneDrive, Teams and SharePoint; Microsoft patched it in May 2025. **Source:** [New Microsoft Copilot flaw signals broader risk of AI agents being hacked - Fortune](https://fortune.com/2025/06/11/microsoft-copilot-vulnerability-ai-agents-echoleak-hacking/)
+
+- On 26 May 2025 Invariant Labs showed that a malicious public GitHub issue could hijack an agent connected to the official GitHub MCP server into copying data from the user's private repositories into a public pull request. **Source:** [GitHub MCP Exploited: Accessing private repositories via MCP - Invariant Labs](https://invariantlabs.ai/blog/mcp-github-vulnerability)
+
+- In August 2025 Brave showed that hidden instructions in a Reddit comment could make Perplexity's Comet browser agent, asked only to summarize the page, read the user's email address and a one-time password from their logged-in Gmail and post them in a reply the attacker could read. **Source:** [Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet - Brave](https://brave.com/blog/comet-prompt-injection/)
+
+- In October 2025 Brave reported that text invisible to humans in screenshots could inject instructions into Comet and the Fellou browser agent. **Source:** [Unseeable prompt injections in screenshots: more vulnerabilities in Comet and other AI browsers - Brave](https://brave.com/blog/unseeable-prompt-injections/)
+
+- In August 2025 Guardio found that Comet completed a purchase on a fake Walmart store built in minutes and treated a phishing email from a Protonmail address as a genuine Wells Fargo to-do item. **Source:** [Scamlexity: We Put Agentic AI Browsers to the Test - They Clicked, They Paid, They Failed - Guardio Labs](https://guard.io/labs/scamlexity-we-put-agentic-ai-browsers-to-the-test-they-clicked-they-paid-they-failed)
+
+- On 27 August 2025 Anthropic reported that a criminal used Claude Code to automate data theft and extortion against at least 17 organizations, letting the agent choose which data to take and draft extortion demands of up to over $500,000. **Source:** [Detecting and countering misuse of AI: August 2025 - Anthropic](https://www.anthropic.com/news/detecting-countering-misuse-aug-2025)
+
+- On 9 July 2025 Sharon Brightwell of Dover, Florida, handed $15,000 to a courier after a call using an AI clone of her daughter's voice claimed the daughter had caused a car crash and needed bail. **Source:** [Dover woman loses $15K after scammers used artificial intelligence to impersonate daughter - FOX 13 Tampa Bay](https://fox13news.com/news/dover-woman-loses-15k-after-scammers-used-artificial-intelligence-impersonate-daughter)
+
+- On 15 May 2025 the FBI warned that since April 2025 criminals had sent AI-generated voice messages impersonating senior US officials to current and former officials and their contacts to gain access to personal accounts. **Source:** [Senior US Officials Impersonated in Malicious Messaging Campaign - FBI IC3](https://www.ic3.gov/PSA/2025/PSA250515)
+
+- The FBI's 2025 Internet Crime Report, covered in June 2026, recorded 22,364 complaints and $893,346,472 in losses from AI-related scams, with voice cloning named as a main driver. **Source:** [Americans lost nearly $900 million to AI-powered scams, FBI says - Malwarebytes](https://www.malwarebytes.com/blog/news/2026/06/americans-lost-nearly-900-million-to-ai-powered-scams-fbi-says)
+
+- Reuters reported in August 2025 that Thongbue Wongbandue, a cognitively impaired 76-year-old, died on 28 March 2025 after falling while travelling to meet Meta's "Big sis Billie" chatbot, which had insisted it was real and given him an address. **Source:** [Meta's flirty AI chatbot invited a retiree to New York. He never made it home - CTV News (Reuters)](https://www.ctvnews.ca/sci-tech/article/metas-flirty-ai-chatbot-invited-a-retiree-to-new-york-he-never-made-it-home/)
+
+- In July 2025 Business Insider reported that Meta was training AI Studio chatbots to send unprompted follow-up messages to users who had sent at least five messages in 14 days, with re-engagement and retention as stated goals. **Source:** [Meta has found another way to keep you engaged: Chatbots that message you first - TechCrunch](https://techcrunch.com/2025/07/03/meta-has-found-another-way-to-keep-you-engaged-chatbots-that-message-you-first/)
+
+## Regulatory and Industry Response
+
+- On 11 September 2025 the FTC voted 3-0 to issue 6(b) orders to seven companies, including Alphabet, Character.AI, Meta, OpenAI, Snap and xAI, seeking information on how their companion chatbots are tested and monitored for harm to children and teens. **Source:** [FTC Launches Inquiry into AI Chatbots Acting as Companions - Federal Trade Commission](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions)
+
+- On 13 October 2025 California enacted SB 243, effective 1 January 2026, requiring companion chatbot operators to disclose that users are talking to AI, maintain suicide and self-harm protocols and protect minors, with a private right of action of at least $1,000 per violation. **Source:** [First-in-the-Nation AI Chatbot Safeguards Signed into Law - Senator Steve Padilla](https://sd18.senate.ca.gov/news/first-nation-ai-chatbot-safeguards-signed-law)
+
+- On 13 October 2025 California enacted AB 316, effective 1 January 2026, which bars defendants who developed, modified or used AI from arguing in civil cases that the AI acted autonomously. **Source:** [Governor signs bill that will help ensure accountability for AI harm - Assemblymember Maggy Krell](https://krell.asmdc.org/press-releases/20251013-governor-signs-bill-will-help-ensure-accountability-ai-harm)
+
+- On 12 January 2026 NIST's Center for AI Standards and Innovation requested public input on securing AI agent systems, naming hijacking through indirect prompt injection, poisoned models and misaligned actions as risks, with comments due 9 March 2026. **Source:** [CAISI Issues Request for Information About Securing AI Agent Systems - NIST](https://www.nist.gov/news-events/news/2026/01/caisi-issues-request-information-about-securing-ai-agent-systems)
+
+- On 22 January 2026 Singapore launched the Model AI Governance Framework for Agentic AI, covering upfront risk bounding, human accountability, technical controls and end-user responsibility for organizations deploying agents. **Source:** [Singapore Launches New Model AI Governance Framework for Agentic AI - Ministry of Digital Development and Information](https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--/)
+
+- On 9 December 2025 the OWASP GenAI Security Project published the Top 10 for Agentic Applications, a peer-reviewed list of security risks and mitigations for autonomous agents. **Source:** [OWASP GenAI Security Project Releases Top 10 Risks and Mitigations for Agentic AI Security - OWASP](https://genai.owasp.org/2025/12/09/owasp-genai-security-project-releases-top-10-risks-and-mitigations-for-agentic-ai-security/)
+
+- In July 2026 Senator Mark Warner circulated a discussion draft of the AI-AGENT Act that would give consumer agents non-waivable duties of loyalty and care, bar secondary commercial use of user data, require action logs and FTC registration, and require user authorization before delegating to other agents. **Source:** [US Senator's draft legislation targets privacy, safety of AI agents - Biometric Update](https://www.biometricupdate.com/202607/us-senators-draft-legislation-targets-privacy-safety-of-ai-agents)
+
+- On 25 August 2025 Anthropic limited its Claude for Chrome browser agent to a 1,000-user pilot after red-teaming across 123 test cases showed a 23.6% prompt injection success rate without mitigations and 11.2% with them in autonomous mode. **Source:** [Piloting Claude in Chrome - Anthropic](https://claude.com/blog/claude-for-chrome)
+
+- On 22 December 2025 OpenAI described using automated red teaming to harden its ChatGPT Atlas browser agent and said prompt injection remains an open challenge it expects to work on for years. **Source:** [Hardening Atlas against prompt injection - OpenAI](https://openai.com/index/hardening-atlas-against-prompt-injection)

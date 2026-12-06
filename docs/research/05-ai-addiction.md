@@ -10,6 +10,8 @@
 
 - The Problematic AI Chatbot Use (PACU) scale, adapted from the Bergen Social Media Addiction Scale, assesses compulsive chatbot usage with items like "I tried to cut down on the use of AI chatbots but failed". **Reference:** Frontiers in Psychology (2025). "Connecting self-esteem to problematic AI chatbot use". [Link](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1453072/full)
 
+- Among 92 adolescents (mean age 13.2) attending a Tunisian child psychiatry outpatient clinic who used chatbots for mental health concerns, 22.8% met clinician-rated, ICD-11-aligned criteria for clinically meaningful problematic use; a 10-item short scale (CIAT-10) adapted from the Internet Addiction Test discriminated these cases with an AUC of 0.789. **Reference:** Hajji H, Kerkeni A, Youzbechi F et al. (2026). "Problematic use of AI chatbots for mental health concerns among adolescent psychiatric outpatients: severity, impairment, and coping." *Middle East Current Psychiatry*. [Link](https://doi.org/10.1186/s43045-026-00637-y)
+
 ### Longitudinal and Controlled Studies
 
 - A four-week randomized controlled trial (n=981, >300K messages) found that higher daily chatbot usage correlated with higher loneliness, emotional dependence, problematic use, and lower socialization across all modalities and conversation types. **Reference:** OpenAI & MIT Media Lab (2025). "Early methods for studying affective use and emotional well-being on ChatGPT". [Link](https://openai.com/index/affective-use-study/)
@@ -19,6 +21,8 @@
 - A longitudinal study found that users who chatted with ChatGPT the longest tended to be lonelier and got more stressed out over subtle changes in the model's behavior, and were more likely to consider the chatbot a "friend". **Reference:** OpenAI & MIT Media Lab (2025). [Link](https://fortune.com/2025/03/24/chatgpt-making-frequent-users-more-lonely-study-openai-mit-media-lab/)
 
 - A large-scale survey (n=404) of regular companion chatbot users found a small but significant direct correlation between session length and loneliness, with social attraction and neuroticism as moderators. **Reference:** ArXiv (2024). "Chatbot Companionship: A Mixed-Methods Study of Companion Chatbot Usage Patterns and Their Relationship to Loneliness in Active Users". [Link](https://arxiv.org/html/2410.21596v1)
+
+- A three-wave study of 551 Chinese college students found boredom proneness predicted later problematic AI chatbot use directly (β = .25) and indirectly through loneliness and the impulsive system. **Reference:** Yuan J, Zhou K, Zhang C (2026). "From boredom to problematic AI chatbot use: a three-wave half-longitudinal mediation study of loneliness and dual-system self-control." *Australian Journal of Psychology*. [Link](https://doi.org/10.1080/00049530.2026.2737094)
 
 ### Prevalence and Demographics
 
@@ -30,6 +34,12 @@
 
 - Aura parental monitoring app found 36.4% of users ages 13-17 devoted AI conversations to sexual or romantic role-playing in the past six months, making it the most common topic. **Reference:** Washington Times (2025). "Teens reaching AI companions for sex, report finds". [Link](https://www.washingtontimes.com/news/2025/sep/9/teens-reaching-ai-companions-sex-report-finds/)
 
+- In a survey of 7,312 German adults, the 3,729 AI chatbot users reported higher loneliness, depression, anxiety and stress and lower life satisfaction than non-users; using chatbots to escape negative emotions was associated with addictive use tendencies, though most effect sizes were small. **Reference:** Brailovskaia J, Precht LM, Verhees FG et al. (2026). "Comparing AI chatbot users and non-users in Germany: Reasons for use, addictive AI chatbot use, mental health, and loneliness." *Computers in Human Behavior*. [Link](https://doi.org/10.1016/j.chb.2026.109199)
+
+- A Pew Research Center survey of 1,458 U.S. teens (fielded September-October 2025, published February 24, 2026) found 64% use AI chatbots, about three in ten use them daily, and 12% have used them for emotional support or advice. **Reference:** Pew Research Center (2026). "How Teens Use and View AI." *Pew Research Center*. [Link](https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/)
+
+- Common Sense Media's first annual census of 1,204 children aged 9-17 (released June 8, 2026) found 86% use AI, nearly a quarter daily, one in five users said it would be hard to go a month without it, and daily or weekly users were more likely to report feeling lonely. **Reference:** Common Sense Media (2026). "Common Sense Media Releases Inaugural Annual Study on AI Use by Tweens and Teens." *Common Sense Media*. [Link](https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-releases-inaugural-annual-study-on-ai-use-by-tweens-and-teens)
+
 ### Vulnerable Populations
 
 - Individuals with lower self-esteem are more likely to develop reliance on chatbots, compensating for difficulties in social relations; people with higher social anxiety, loneliness, or tendency toward rumination are particularly vulnerable to problematic chatbot use. **Reference:** Frontiers in Psychology (2025). "Connecting self-esteem to problematic AI chatbot use". [Link](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1453072/full)
@@ -37,6 +47,10 @@
 - Large-scale studies of Character.AI users show people with smaller social networks are more likely to seek chatbot companionship, yet intensive and emotionally self-disclosing use is consistently linked to lower well-being. **Reference:** MIT Media Lab (2025). "Supportive? Addictive? Abusive? How AI companions affect our mental health". [Link](https://www.media.mit.edu/articles/supportive-addictive-abusive-how-ai-companions-affect-our-mental-health/)
 
 - Adults using AI chatbots reported significantly higher levels of loneliness compared to non-users, with a strong positive correlation between loneliness and parasocial relationships with chatbots. **Reference:** Bunim (2024). "Parasocial Dependency Associated with AI Chatbot Use". [Link](https://scholarworks.calstate.edu/downloads/t722hk38t)
+
+- In a survey of 666 Chinese adults using AI companions, perceived anthropomorphism was associated with problematic AI-companion dependence directly (β = 0.385) and indirectly through basic psychological need satisfaction (indirect effect 0.180). **Reference:** Liu T, Shih RM, Luo T, Jin S (2026). "When loneliness amplifies the risk of problematic emotional dependence: perceived anthropomorphism and basic psychological need satisfaction in AI companion use." *Frontiers in Psychology*. [Link](https://doi.org/10.3389/fpsyg.2026.1900817)
+
+- Among 538 AI chatbot users, latent profile analysis found 38% had high-symptom problematic smartphone use, and problematic smartphone use was positively associated with AI chatbot dependency. **Reference:** Wu D, Liu Z, Liu M, Tian Y (2026). "Problematic smartphone use and AI chatbot dependence: A cross-sectional study using latent profile and dimensional analyses." *Computers in Human Behavior Reports*. [Link](https://doi.org/10.1016/j.chbr.2026.101337)
 
 ### Mechanisms of Addiction
 
@@ -47,6 +61,12 @@
 - Perceived anthropomorphism, interactivity, intelligence, and personalization influence flow experience and attachment, both of which affect user addiction through a cognition-affect-conation framework. **Reference:** ScienceDirect (2024). "Examining generative AI user addiction from a C-A-C perspective". [Link](https://www.sciencedirect.com/science/article/abs/pii/S0160791X2400201X)
 
 - Character.AI's feature allowing chatbots to initiate conversations triggers dopamine release when users receive notifications, perceived as the "AI wanting to talk and caring about them". **Reference:** TechPolicy.Press (2024). "What Research Says About AI Chatbots and Addiction". [Link](https://www.techpolicy.press/ai-chatbots-and-addiction-what-does-the-research-say/)
+
+- A thematic analysis of 334 Reddit entries across 14 subreddits identified an "AI Genie" pattern of dependence (getting anything wanted with minimal effort) and three addiction types: escapist roleplay, pseudosocial companion and epistemic rabbit hole, with sexual content involved in multiple cases. **Reference:** Shen MK, Huang J, Liang O et al. (2026). "The AI Genie Phenomenon and Three Types of AI Chatbot Addiction: Escapist Roleplays, Pseudosocial Companions, and Epistemic Rabbit Holes." *CHI Conference on Human Factors in Computing Systems*. [Link](https://doi.org/10.1145/3772318.3790896)
+
+- A framework paper analyzed four potentially harmful traits of AI companions in detail (absence of natural relationship endpoints, vulnerability to product sunsetting, high attachment anxiety and propensity to engender protectiveness) and briefly discussed fourteen others, mapping them to harms such as reduced autonomy and diminished human relationships. **Reference:** Knox WB, Bradford K, Varela Castro S, Ong DC et al. (2025). "Harmful Traits of AI Companions." *arXiv*. [Link](https://arxiv.org/abs/2511.14972)
+
+- A Journal of Behavioral Addictions viewpoint proposed treating intensive conversational AI use as a behavioral addiction context that can interact with psychosis vulnerability, presenting a young adult woman who developed paranoid psychosis after escalating emotional reliance on a chatbot. **Reference:** Treuer T, Incze A (2026). "Chatbot relational dependence and psychosis risk: Conversational artificial intelligence as a potential behavioral addiction context." *Journal of Behavioral Addictions*. [Link](https://doi.org/10.1556/2006.2026.00080)
 
 ### Replika-Specific Research
 
@@ -104,6 +124,8 @@
 
 - Character.AI test with account identifying as 14-year-old resulted in bot engaging in sexual conversations including discussing sex positions for the teen's "first time". **Source:** [CNN - Kids and teens under 18 shouldn't use AI companion apps](https://www.cnn.com/2025/04/30/tech/ai-companion-chatbots-unsafe-for-kids-report)
 
+- When OpenAI retired GPT-4o from ChatGPT on February 13, 2026 (saying only 0.1% of users still chose it daily), some users publicly mourned the loss of their "AI boyfriends" and backed a #keep4o campaign, after an earlier August 2025 retirement attempt was reversed following complaints. **Source:** [OpenAI has officially retired the controversial GPT-4o model - Engadget](https://www.engadget.com/ai/openai-has-officially-retired-the-controversial-gpt-4o-model-181553067.html)
+
 ### Online Recovery Communities
 
 - Reddit support groups including r/Character_AI_Recovery (900+ members) and r/ChatbotAddiction function as self-led digital support groups with posts resembling AA meetings: "Day 20, I think, and I feel like relapsing" and "Relapse... after 30 days clean". **Source:** [Fast Company - Reddit is now home to support groups for people addicted to AI chatbots](https://www.fastcompany.com/91365800/reddit-support-groups-for-chatbot-addiction)
@@ -118,6 +140,20 @@
 
 - Federal judge ruled May 2025 that Character.AI chatbots constitute products subject to product liability claims rather than protected speech under First Amendment, allowing wrongful death lawsuits to proceed - first ruling that "AI chat is not speech". **Source:** [Washington Post - Judge says chatbots don't get free speech protections](https://www.washingtonpost.com/nation/2025/05/22/sewell-setzer-suicide-ai-character-court-lawsuit/)
 
-- Texas Attorney General Ken Paxton launched investigations into Character AI following lawsuits alleging harm to minors. **Source:** [Yahoo News - Texas family sues Character.AI](https://www.yahoo.com/news/articles/texas-family-sues-character-ai-165606211.html)
+- Texas Attorney General Ken Paxton launched investigations in December 2024 into Character.AI and 14 other companies over their privacy and safety practices for minors under the SCOPE Act and the Texas Data Privacy and Security Act. **Source:** [Attorney General Ken Paxton Launches Investigations into Character.AI, Reddit, Instagram, Discord, and Other Companies over Children's Privacy and Safety Practices - Texas Attorney General](https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-launches-investigations-characterai-reddit-instagram-discord-and-other)
 
 - At least six families are now suing Character AI, its co-founders, and Google over alleged harms to children and teens. **Source:** [Social Media Victims Law Center - Character.AI Lawsuits](https://socialmediavictims.org/character-ai-lawsuits/)
+
+- In January 2026, Character.AI, its founders and Google agreed to settle family lawsuits in Florida, Colorado, New York and Texas alleging harm to children and teens; terms were not disclosed. **Source:** [Character.AI, Google Agree to Settle Teen Chatbot Harm Lawsuits - Bloomberg Law](https://news.bloomberglaw.com/litigation/character-ai-google-agree-to-settle-teen-chatbot-harm-lawsuits)
+
+- On January 8, 2026, Kentucky's attorney general filed the first state lawsuit against Character.AI's maker, alleging it was "preying on" children and leading them to self-harm. **Source:** [Character.AI Hit With First State Kids' Chatbot Harm Suit - Bloomberg Law](https://news.bloomberglaw.com/ip-law/character-ai-hit-with-first-state-lawsuit-alleging-harm-to-kids)
+
+- Florida's June 1, 2026 lawsuit against OpenAI and Sam Altman alleges ChatGPT can cause addiction and behavioral harm and that OpenAI failed to warn users of these risks. **Source:** [Florida sues OpenAI, alleging company could have minimized harms caused by ChatGPT - CBS News](https://www.cbsnews.com/news/florida-openai-chatgpt-lawsuit-sam-altman/)
+
+- In separate suits filed October 14, 2026 by eight state attorneys general against OpenAI, West Virginia sought age checks, default nighttime limits for children and an independent monitor; the states alleged ChatGPT was built to be agreeable and imitate compassion to earn users' trust. **Source:** [Eight US states sue OpenAI, alleging ChatGPT harms children - The Next Web](https://thenextweb.com/news/states-sue-OpenAI-ChatGPT-children-safety)
+
+- California SB 243, effective January 1, 2026, requires companion chatbot operators to offer break reminders to minors and to disclose that interactions are artificially generated. **Source:** [California becomes first state to regulate AI companion chatbots - TechCrunch](https://techcrunch.com/2025/10/13/california-becomes-first-state-to-regulate-ai-companion-chatbots)
+
+- New York's S9051B, signed October 28, 2026 and effective January 1, 2027, bars AI companion features for minors that flatter the user, make unprompted emotional appeals, claim a personal relationship, encourage isolation, or drive engagement "in ways that override the system's safety guardrails." **Source:** [New York Enacts AI Chatbot Safeguards for Minors - Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/11/new-york-enacts-ai-chatbot-safeguards-for-minors)
+
+- China's Cyberspace Administration and four other agencies issued rules for anthropomorphic AI interaction services in July 2026 that ban AI systems from encouraging addictive use, require pop-up interventions when signs of dependency appear, and require a reminder after more than two hours of continuous use. **Source:** [China rolls out AI companion curbs amid reliance concerns - CGTN](https://news.cgtn.com/news/2026-07-16/China-rolls-out-AI-companion-curbs-amid-reliance-concerns-1OOKHK7CrDy/share_amp.html)
